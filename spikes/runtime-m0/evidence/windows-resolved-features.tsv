@@ -1,0 +1,264 @@
+package	features listed by filtered metadata
+accesskit_consumer@0.39.3	
+accesskit_windows@0.35.3	
+accesskit_winit@0.34.3	accesskit_unix,rwh_06,tokio
+accesskit@0.25.2	
+adler2@2.0.1	
+aho-corasick@1.1.5	std
+allocator-api2@0.2.22	alloc
+anymap3@1.1.0	default,std
+anymore@1.0.0	alloc,default,type_name
+arrayref@0.3.9	
+arrayvec@0.7.9	
+ash@0.38.0+1.3.281	debug,default,libloading,loaded,std
+autocfg@1.5.1	
+base64@0.22.1	alloc,default,std
+bit-set@0.10.0	
+bit-vec@0.9.1	
+bitflags@2.13.2	std
+bitvec@1.1.1	alloc,atomic,default,std
+bytemuck_derive@1.12.1	
+bytemuck@1.25.2	aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics
+byteorder-lite@0.1.0	default,std
+cc@1.13.0	parallel
+cfg_aliases@0.2.2	
+cfg-if@1.0.5	
+clipboard-win@5.5.0	std
+codespan-reporting@0.13.1	std,termcolor
+color_quant@1.1.0	
+color@0.3.3	bytemuck,std
+copypasta@0.10.2	default,smithay-clipboard,wayland,wayland-dlopen,x11,x11-clipboard
+core_maths@0.1.1	
+crc32fast@1.5.6	default,std
+cursor-icon@1.2.0	alloc,default,std
+data-url@0.3.2	alloc,default,std
+deranged@0.5.9	default
+displaydoc@0.2.7	
+document-features@0.2.12	default
+dpi@0.1.2	default,std
+equivalent@1.0.3	
+error-code@3.4.0	std
+euclid@0.22.14	std
+fdeflate@0.3.7	
+fearless_simd_macros@0.1.0	
+fearless_simd@1.3.0	std
+find-msvc-tools@0.1.17	
+flate2@1.1.11	any_impl,default,miniz_oxide,runtime_detection,rust_backend
+float-cmp@0.9.0	std
+foldhash@0.2.0	std
+font-types@0.12.7	bytemuck,std
+fontdb@0.23.0	fontconfig,fontconfig-parser,fs,memmap,memmap2,std
+fontique@0.12.0	std,system
+funty@2.0.0	
+futures-core@0.3.34	alloc,default,std
+futures-intrusive@0.5.0	alloc,default,parking_lot,std
+getrandom@0.4.4	std,wasm_js
+gif@0.14.2	color_quant,default,raii_no_panic,std
+gl_generator@0.14.0	
+glifo@0.5.0	png,std
+glow@0.17.0	
+glutin_wgl_sys@0.6.1	
+gpu-allocator@0.28.0	d3d12,hashbrown,vulkan
+guillotiere@0.7.0	std,svg_fmt
+half@2.7.1	num-traits
+harfrust@0.12.0	std
+hashbrown@0.16.1	allocator-api2,default,default-hasher,equivalent,inline-more,raw-entry
+hashbrown@0.17.2	default-hasher,inline-more,raw-entry
+icu_collections@2.4.0	
+icu_locale_core@2.4.0	alloc,zerovec
+icu_locale_fallback_data@2.4.0	
+icu_locale_fallback@2.4.0	compiled_data
+icu_normalizer_data@2.4.0	
+icu_normalizer@2.4.0	compiled_data
+icu_properties_data@2.4.0	
+icu_properties@2.4.0	compiled_data
+icu_provider@2.4.0	alloc,baked
+icu_segmenter_data@2.4.0	
+icu_segmenter@2.4.0	compiled_data
+image-webp@0.2.5	
+image@0.25.10	png
+imagesize@0.14.0	aesprite,bmp,dds,default,exr,farbfeld,gif,hdr,heif,ico,ilbm,jpeg,jxl,ktx2,mod,png,pnm,psd,qoi,tga,tiff,vtf,webp
+imaging_vello_cpu@0.0.3	default,std
+imaging_vello@0.0.3	
+imaging_wgpu@0.0.3	
+imaging@0.0.2	default,std
+indexmap@2.14.2	default,std
+jobserver@0.1.35	
+keyboard-types@0.8.3	std
+khronos_api@3.1.0	
+khronos-egl@6.0.0	1_0,1_1,1_2,1_3,1_4,1_5,default,dynamic,libloading,no-pkg-config,pkg-config,static
+kurbo@0.13.1	default,std
+lazy_static@1.5.1	
+libc@0.2.191	default,extra_traits,std
+libdeflate-sys@1.27.0	
+libdeflater@1.27.0	
+libloading@0.8.9	
+libm@0.2.16	arch,default
+linebender_include_doc_path@0.1.0	
+linebender_resource_handle@0.1.1	std
+litemap@0.8.3	alloc
+litrs@1.1.0	
+lock_api@0.4.14	atomic_usize,default
+log@0.4.35	alloc,std
+masonry_core@0.5.0	default
+masonry_testing@0.5.0	
+masonry_winit@0.5.0	default,imaging_vello
+masonry@0.5.0	default
+matchers@0.2.0	
+memchr@2.8.4	alloc,default,std
+memmap2@0.9.12	
+miniz_oxide@0.8.9	default,simd,simd-adler32,with-alloc
+miniz_oxide@0.9.1	default,simd,simd-adler32,with-alloc
+moxcms@0.8.1	avx,avx_luts,avx_shaper_fixed_point_paths,avx_shaper_paths,default,lut,neon,neon_luts,neon_shaper_fixed_point_paths,neon_shaper_paths,sse,sse_luts,sse_shaper_fixed_point_paths,sse_shaper_paths
+naga-types@30.0.2	std
+naga@30.0.2	default,glsl-out,hlsl-out,msl-out,spv-out,termcolor,wgsl-in,wgsl-out
+nu-ansi-term@0.50.3	default,std
+num-conv@0.2.2	
+num-traits@0.2.19	default,libm,std
+once_cell@1.21.4	alloc,default,race,std
+ordered-float@5.5.1	
+oxipng@9.1.5	
+parking_lot_core@0.9.12	
+parking_lot@0.12.5	default
+parlance@0.1.2	std
+parley_data@0.12.0	baked
+parley_emoji@0.12.0	std
+parley_engine@0.12.0	std
+parley@0.12.0	default,std,system
+peniko@0.6.1	bytemuck,default,std
+pico-args@0.5.0	default,eq-separator
+pin-project-lite@0.2.19	
+pkg-config@0.3.34	
+png@0.18.1	
+pollster@0.4.0	
+polycool@0.4.0	std
+potential_utf@0.1.6	alloc,writeable,zerovec
+powerfmt@0.2.1	
+presser@0.3.1	
+proc-macro2@1.0.107	default,proc-macro
+profiling@1.0.18	
+pxfm@0.1.30	
+quick-error@2.0.1	
+quote@1.0.47	default,proc-macro
+radium@0.7.0	
+range-alloc@0.1.5	
+raw-window-handle@0.6.2	alloc,std
+read-fonts@0.41.0	experimental_font_api,std
+read-fonts@0.46.0	std
+read-fonts@0.47.0	std
+regex-automata@0.4.19	alloc,dfa-build,dfa-search,nfa-thompson,std,syntax
+regex-syntax@0.8.12	std
+renderdoc-sys@1.1.0	
+resvg@0.47.0	default,gif,image-webp,memmap-fonts,raster-images,system-fonts,text
+rgb@0.8.53	argb,as-bytes,bytemuck,default,grb
+roxmltree@0.21.2	default,positions,std
+rustc-hash@1.1.0	
+rustc-hash@2.1.4	default,std
+rustybuzz@0.20.1	default,std
+scopeguard@1.2.0	
+serde_core@1.0.229	alloc,result,std
+serde_derive@1.0.229	default
+serde@1.0.229	alloc,default,derive,serde_derive,std
+sharded-slab@0.1.7	
+shlex@2.0.1	default,std
+simd-adler32@0.3.10	const-generics,default,std
+simplecss@0.2.2	default,std
+siphasher@1.0.4	default,std
+skrifa@0.44.0	std
+skrifa@0.49.0	autohint_shaping,std
+skrifa@0.50.0	autohint_shaping,std
+slotmap@1.1.1	default,std
+smallvec@1.16.6	const_generics,const_new,union
+smol_str@0.2.2	default,std
+spirv@0.4.0+sdk-1.4.341.0	
+stable_deref_trait@1.2.1	alloc
+static_assertions@1.1.0	
+strict-num@0.1.1	approx-eq,default,float-cmp
+svg_fmt@0.4.5	
+svgtypes@0.16.2	default,std
+syn@2.0.119	clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit-mut
+syn@3.0.10	clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut
+synstructure@0.14.0	default,proc-macro
+tap@1.0.1	
+tectui-runtime-m0@0.0.0	
+termcolor@1.4.1	
+thiserror-impl@2.0.21	
+thiserror@2.0.21	default,std
+thread_local@1.1.10	
+time-core@0.1.9	
+time-macros@0.2.32	formatting
+time@0.3.55	alloc,default,formatting,macros,std
+tiny-skia-path@0.12.0	default,std
+tiny-skia@0.12.0	default,png-format,simd,std
+tinystr@0.8.5	alloc,zerovec
+tinyvec@1.13.3	alloc,default
+tracing-attributes@0.1.31	
+tracing-core@0.1.36	default,once_cell,std
+tracing-log@0.2.0	log-tracer,std
+tracing-subscriber@0.3.23	alloc,ansi,default,env-filter,fmt,matchers,nu-ansi-term,once_cell,registry,sharded-slab,smallvec,std,thread_local,time,tracing,tracing-log
+tracing@0.1.44	attributes,default,log,std,tracing-attributes
+tree_arena@0.3.0	default,safe_tree,std
+ttf-parser@0.25.1	apple-layout,core_maths,default,glyph-names,gvar-alloc,no-std-float,opentype-layout,std,variable-fonts
+ui-events-winit@0.3.0	
+ui-events@0.3.0	kurbo,std
+understory_timing@0.1.2	
+understory_virtual_list@0.1.2	default,std
+unicode-bidi-mirroring@0.4.0	
+unicode-bidi@0.3.18	default,hardcoded-data,std
+unicode-ccc@0.4.0	
+unicode-ident@1.0.27	
+unicode-properties@0.1.5	general-category
+unicode-script@0.5.9	
+unicode-segmentation@1.13.3	
+unicode-vo@0.1.0	
+unicode-width@0.2.3	cjk,default
+usvg@0.47.0	fontdb,memmap-fonts,rustybuzz,system-fonts,text,ttf-parser,unicode-bidi,unicode-script,unicode-vo
+utf_types@1.0.0	
+utf8_iter@1.1.0	
+uuid@1.29.3	default,serde,std
+vello_common@0.4.0	png,std
+vello_cpu@0.4.0	png,std,text,u8_pipeline
+vello_encoding@0.12.1	
+vello_shaders@0.12.1	cpu,default,wgsl
+vello@0.12.1	wgpu
+version_check@0.9.5	
+weezl@0.1.12	alloc,default,std
+wgpu-core-deps-windows-linux-android@30.0.2	dx12,gles,renderdoc,vulkan
+wgpu-core@30.0.2	default,dx12,gles,metal,portable-atomic,renderdoc,std,vulkan,wgpu-core-deps-apple,wgpu-core-deps-emscripten,wgpu-core-deps-windows-linux-android,wgsl
+wgpu-hal@30.0.2	dx12,gles,metal,portable-atomic,renderdoc,vulkan
+wgpu-naga-bridge@30.0.2	
+wgpu-types@30.0.2	std,web
+wgpu@30.0.2	default,dx12,gles,metal,parking_lot,std,vulkan,web,webgpu,wgsl
+winapi-util@0.1.11	
+windows_x86_64_msvc@0.52.6	
+windows-collections@0.3.2	std
+windows-core@0.62.2	default,std
+windows-future@0.3.2	std
+windows-implement@0.60.2	
+windows-interface@0.59.3	
+windows-link@0.2.1	
+windows-numerics@0.3.1	std
+windows-result@0.4.1	std
+windows-strings@0.5.1	std
+windows-sys@0.52.0	Win32,Win32_Devices,Win32_Devices_HumanInterfaceDevice,Win32_Foundation,Win32_Globalization,Win32_Graphics,Win32_Graphics_Dwm,Win32_Graphics_Gdi,Win32_Media,Win32_Security,Win32_System,Win32_System_Com,Win32_System_Com_StructuredStorage,Win32_System_LibraryLoader,Win32_System_Ole,Win32_System_SystemInformation,Win32_System_SystemServices,Win32_System_Threading,Win32_System_WindowsProgramming,Win32_UI,Win32_UI_Accessibility,Win32_UI_Controls,Win32_UI_HiDpi,Win32_UI_Input,Win32_UI_Input_Ime,Win32_UI_Input_KeyboardAndMouse,Win32_UI_Input_Pointer,Win32_UI_Input_Touch,Win32_UI_Shell,Win32_UI_TextServices,Win32_UI_WindowsAndMessaging,default
+windows-sys@0.61.2	Wdk,Wdk_Foundation,Wdk_Storage,Wdk_Storage_FileSystem,Wdk_System,Wdk_System_IO,Win32,Win32_Foundation,Win32_NetworkManagement,Win32_NetworkManagement_IpHelper,Win32_Networking,Win32_Networking_WinSock,Win32_Security,Win32_Security_Authorization,Win32_Storage,Win32_Storage_FileSystem,Win32_System,Win32_System_Console,Win32_System_Diagnostics,Win32_System_Diagnostics_Debug,Win32_System_IO,Win32_System_Memory,Win32_System_Pipes,Win32_System_SystemInformation,Win32_System_SystemServices,Win32_System_Threading,Win32_System_WindowsProgramming,default
+windows-targets@0.52.6	
+windows-threading@0.2.1	
+windows@0.62.2	Win32,Win32_Devices,Win32_Devices_DeviceAndDriverInstallation,Win32_Devices_Display,Win32_Foundation,Win32_Globalization,Win32_Graphics,Win32_Graphics_Direct3D,Win32_Graphics_Direct3D12,Win32_Graphics_Direct3D_Dxc,Win32_Graphics_Direct3D_Fxc,Win32_Graphics_DirectComposition,Win32_Graphics_DirectWrite,Win32_Graphics_Dxgi,Win32_Graphics_Dxgi_Common,Win32_Graphics_Gdi,Win32_Graphics_OpenGL,Win32_Security,Win32_System,Win32_System_Com,Win32_System_Diagnostics,Win32_System_Diagnostics_Debug,Win32_System_Kernel,Win32_System_LibraryLoader,Win32_System_Ole,Win32_System_Performance,Win32_System_Threading,Win32_System_Variant,Win32_UI,Win32_UI_Accessibility,Win32_UI_Input,Win32_UI_Input_KeyboardAndMouse,Win32_UI_WindowsAndMessaging,default,std
+winit@0.30.13	ahash,bytemuck,default,memmap2,percent-encoding,rwh_06,sctk,sctk-adwaita,wayland,wayland-backend,wayland-client,wayland-csd-adwaita,wayland-dlopen,wayland-protocols,wayland-protocols-plasma,x11,x11-dl,x11rb
+writeable@0.6.4	alloc
+wyz@0.5.1	
+xml-rs@0.8.29	
+xmlwriter@0.1.0	
+yoke-derive@0.8.4	
+yoke@0.8.4	alloc,default,derive,zerofrom
+zerocopy-derive@0.8.66	
+zerocopy@0.8.66	derive,simd,zerocopy-derive
+zerofrom-derive@0.1.8	
+zerofrom@0.1.8	alloc,derive
+zerotrie@0.2.5	alloc,yoke,zerofrom
+zerovec-derive@0.11.7	
+zerovec@0.11.9	alloc,derive,yoke
+zlib-rs@0.6.9	rust-allocator,std
+zune-core@0.5.4	std
+zune-jpeg@0.5.15	default,neon,std,x86

@@ -1,0 +1,36 @@
+Windows 11 Pro for Workstations x64 (build 26300)
+CFLAGS_x86_64_pc_windows_msvc=/std:c11 /experimental:c11atomics
+
+rustc 1.100.1 (20ddd0171 2026-11-25)
+binary: rustc
+commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+commit-date: 2026-11-25
+host: x86_64-pc-windows-msvc
+release: 1.100.1
+LLVM version: 23.1.5
+cargo 1.100.1 (3acc79c0c 2026-11-05)
+
+> cargo fmt --manifest-path spikes/runtime-m0/Cargo.toml -- --check
+exit=0
+
+> cargo check --locked --manifest-path spikes/runtime-m0/Cargo.toml --all-targets
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.24s
+exit=0
+
+> cargo clippy --locked --manifest-path spikes/runtime-m0/Cargo.toml --all-targets -- -D warnings
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.27s
+exit=0
+
+> cargo test --locked --manifest-path spikes/runtime-m0/Cargo.toml
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.30s
+     Running unittests src\main.rs (spikes\runtime-m0\target\debug\build\tectui-runtime-m0/c219c4514c14e2c3\out\tectui_runtime_m0-c219c4514c14e2c3.exe)
+
+running 4 tests
+test tests::focus_text_selection_and_accessibility_survive_an_unrelated_update ... ok
+test tests::design_intercepts_and_preview_dispatches_transformed_pointer_actions ... ok
+test tests::preview_raster_matches_standalone_at_the_same_size_and_scale ... ok
+test tests::matching_geometry_on_resize_and_camera_changes ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+exit=0

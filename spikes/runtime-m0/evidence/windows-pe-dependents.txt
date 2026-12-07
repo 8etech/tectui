@@ -1,0 +1,47 @@
+Microsoft (R) COFF/PE Dumper Version 14.44.35230.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+
+Dump of file spikes\runtime-m0\target\release-build\release\tectui-runtime-m0.exe
+
+File Type: EXECUTABLE IMAGE
+
+  Image has the following dependencies:
+
+    kernel32.dll
+    advapi32.dll
+    api-ms-win-core-synch-l1-2-0.dll
+    user32.dll
+    opengl32.dll
+    gdi32.dll
+    setupapi.dll
+    dxgi.dll
+    uiautomationcore.dll
+    oleaut32.dll
+    ole32.dll
+    dwrite.dll
+    combase.dll
+    api-ms-win-core-winrt-error-l1-1-0.dll
+    bcryptprimitives.dll
+    KERNEL32.dll
+    USER32.dll
+    SHELL32.dll
+    imm32.dll
+    dwmapi.dll
+    uxtheme.dll
+    ntdll.dll
+    VCRUNTIME140.dll
+    api-ms-win-crt-math-l1-1-0.dll
+    api-ms-win-crt-string-l1-1-0.dll
+    api-ms-win-crt-runtime-l1-1-0.dll
+    api-ms-win-crt-stdio-l1-1-0.dll
+    api-ms-win-crt-locale-l1-1-0.dll
+    api-ms-win-crt-heap-l1-1-0.dll
+
+  Summary
+
+        2000 .data
+       4D000 .pdata
+      2EF000 .rdata
+        C000 .reloc
+      869000 .text

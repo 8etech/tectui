@@ -1,0 +1,409 @@
+foldhash v0.2.0
+└── hashbrown v0.17.2
+    ├── indexmap v2.14.2
+    │   ├── naga v30.0.2
+    │   │   [build-dependencies]
+    │   │   └── vello_shaders v0.12.1
+    │   │       └── vello v0.12.1
+    │   │           └── imaging_vello v0.0.3
+    │   │               ├── masonry_winit v0.5.0
+    │   │               │   └── tectui-runtime-m0 v0.0.0 (H:\git\tectui\spikes\runtime-m0)
+    │   │               └── tectui-runtime-m0 v0.0.0 (H:\git\tectui\spikes\runtime-m0)
+    │   └── naga-types v30.0.2
+    │       └── naga v30.0.2 (*)
+    ├── naga v30.0.2 (*)
+    └── naga-types v30.0.2 (*)
+
+foldhash v0.2.0
+├── glifo v0.5.0
+│   ├── imaging_vello_cpu v0.0.3
+│   │   └── masonry_testing v0.5.0
+│   │       [dev-dependencies]
+│   │       └── tectui-runtime-m0 v0.0.0 (H:\git\tectui\spikes\runtime-m0)
+│   └── vello_cpu v0.4.0
+│       └── imaging_vello_cpu v0.0.3 (*)
+├── hashbrown v0.16.1
+│   └── gpu-allocator v0.28.0
+│       └── wgpu-hal v30.0.2
+│           ├── wgpu v30.0.2
+│           │   ├── imaging_wgpu v0.0.3
+│           │   │   ├── imaging_vello v0.0.3 (*)
+│           │   │   └── masonry_winit v0.5.0 (*)
+│           │   ├── masonry_winit v0.5.0 (*)
+│           │   └── vello v0.12.1 (*)
+│           ├── wgpu-core v30.0.2
+│           │   └── wgpu v30.0.2 (*)
+│           └── wgpu-core-deps-windows-linux-android v30.0.2
+│               └── wgpu-core v30.0.2 (*)
+├── hashbrown v0.17.2
+│   ├── accesskit_consumer v0.39.3
+│   │   ├── accesskit_windows v0.35.3
+│   │   │   └── accesskit_winit v0.34.3
+│   │   │       └── masonry_winit v0.5.0 (*)
+│   │   └── masonry_testing v0.5.0 (*)
+│   ├── accesskit_windows v0.35.3 (*)
+│   ├── fontique v0.12.0
+│   │   ├── parley v0.12.0
+│   │   │   └── masonry_core v0.5.0
+│   │   │       ├── masonry v0.5.0
+│   │   │       │   └── tectui-runtime-m0 v0.0.0 (H:\git\tectui\spikes\runtime-m0)
+│   │   │       ├── masonry_testing v0.5.0 (*)
+│   │   │       └── masonry_winit v0.5.0 (*)
+│   │   └── parley_engine v0.12.0
+│   │       └── parley v0.12.0 (*)
+│   ├── glifo v0.5.0 (*)
+│   ├── indexmap v2.14.2
+│   │   ├── naga v30.0.2
+│   │   │   ├── wgpu-core v30.0.2 (*)
+│   │   │   ├── wgpu-hal v30.0.2 (*)
+│   │   │   └── wgpu-naga-bridge v30.0.2
+│   │   │       ├── wgpu-core v30.0.2 (*)
+│   │   │       └── wgpu-hal v30.0.2 (*)
+│   │   ├── naga-types v30.0.2
+│   │   │   ├── naga v30.0.2 (*)
+│   │   │   ├── wgpu-core v30.0.2 (*)
+│   │   │   ├── wgpu-hal v30.0.2 (*)
+│   │   │   └── wgpu-types v30.0.2
+│   │   │       ├── wgpu v30.0.2 (*)
+│   │   │       ├── wgpu-core v30.0.2 (*)
+│   │   │       ├── wgpu-hal v30.0.2 (*)
+│   │   │       └── wgpu-naga-bridge v30.0.2 (*)
+│   │   ├── oxipng v9.1.5
+│   │   │   └── masonry_testing v0.5.0 (*)
+│   │   └── wgpu-core v30.0.2 (*)
+│   ├── naga v30.0.2 (*)
+│   ├── naga-types v30.0.2 (*)
+│   ├── parley v0.12.0 (*)
+│   ├── parley_engine v0.12.0 (*)
+│   ├── tree_arena v0.3.0
+│   │   └── masonry_core v0.5.0 (*)
+│   ├── vello_cpu v0.4.0 (*)
+│   ├── vello_encoding v0.12.1
+│   │   ├── vello v0.12.1 (*)
+│   │   └── vello_shaders v0.12.1 (*)
+│   ├── wgpu v30.0.2 (*)
+│   ├── wgpu-core v30.0.2 (*)
+│   └── wgpu-hal v30.0.2 (*)
+├── read-fonts v0.46.0
+│   └── skrifa v0.49.0
+│       └── glifo v0.5.0 (*)
+└── read-fonts v0.47.0
+    └── skrifa v0.50.0
+        ├── vello v0.12.1 (*)
+        └── vello_encoding v0.12.1 (*)
+
+hashbrown v0.16.1 (*)
+
+hashbrown v0.17.2 (*)
+
+hashbrown v0.17.2 (*)
+
+indexmap v2.14.2 (*)
+
+indexmap v2.14.2 (*)
+
+log v0.4.35
+├── gl_generator v0.14.0
+│   [build-dependencies]
+│   └── glutin_wgl_sys v0.6.1
+│       └── wgpu-hal v30.0.2 (*)
+└── naga v30.0.2 (*)
+[build-dependencies]
+└── vello_shaders v0.12.1 (*)
+
+log v0.4.35
+├── fontdb v0.23.0
+│   └── usvg v0.47.0
+│       └── resvg v0.47.0
+│           └── masonry v0.5.0 (*)
+├── glifo v0.5.0 (*)
+├── gpu-allocator v0.28.0 (*)
+├── naga v30.0.2 (*)
+├── oxipng v9.1.5 (*)
+├── resvg v0.47.0 (*)
+├── rustybuzz v0.20.1
+│   └── usvg v0.47.0 (*)
+├── simplecss v0.2.2
+│   └── usvg v0.47.0 (*)
+├── tiny-skia v0.12.0
+│   └── resvg v0.47.0 (*)
+├── tracing-log v0.2.0
+│   └── tracing-subscriber v0.3.23
+│       └── masonry_core v0.5.0 (*)
+├── usvg v0.47.0 (*)
+├── vello v0.12.1 (*)
+├── vello_common v0.4.0
+│   ├── glifo v0.5.0 (*)
+│   ├── imaging_vello_cpu v0.0.3 (*)
+│   └── vello_cpu v0.4.0 (*)
+├── wgpu v30.0.2 (*)
+├── wgpu-core v30.0.2 (*)
+├── wgpu-hal v30.0.2 (*)
+└── wgpu-types v30.0.2 (*)
+
+miniz_oxide v0.8.9
+└── png v0.18.1
+    ├── glifo v0.5.0 (*)
+    ├── image v0.25.10
+    │   └── masonry_testing v0.5.0 (*)
+    ├── tiny-skia v0.12.0 (*)
+    ├── vello v0.12.1 (*)
+    ├── vello_common v0.4.0 (*)
+    └── vello_cpu v0.4.0 (*)
+
+miniz_oxide v0.9.1
+└── flate2 v1.1.11
+    ├── png v0.18.1 (*)
+    └── usvg v0.47.0 (*)
+
+naga v30.0.2 (*)
+
+naga v30.0.2 (*)
+
+naga-types v30.0.2 (*)
+
+naga-types v30.0.2 (*)
+
+num-traits v0.2.19
+├── euclid v0.22.14
+│   └── guillotiere v0.7.0
+│       ├── vello_common v0.4.0 (*)
+│       └── vello_encoding v0.12.1 (*)
+├── half v2.7.1
+│   └── naga v30.0.2 (*)
+├── image v0.25.10 (*)
+├── moxcms v0.8.1
+│   └── image v0.25.10 (*)
+├── naga v30.0.2 (*)
+└── ordered-float v5.5.1
+    └── wgpu-hal v30.0.2 (*)
+
+num-traits v0.2.19
+├── half v2.7.1
+│   └── naga v30.0.2 (*)
+└── naga v30.0.2 (*)
+
+once_cell v1.21.4
+├── naga v30.0.2 (*)
+├── read-fonts v0.41.0
+│   ├── fontique v0.12.0 (*)
+│   ├── harfrust v0.12.0
+│   │   └── parley_engine v0.12.0 (*)
+│   └── skrifa v0.44.0
+│       ├── masonry_core v0.5.0 (*)
+│       └── parley_engine v0.12.0 (*)
+├── read-fonts v0.46.0 (*)
+├── read-fonts v0.47.0 (*)
+├── skrifa v0.49.0 (*)
+├── skrifa v0.50.0 (*)
+├── tracing-core v0.1.36
+│   ├── masonry_core v0.5.0 (*)
+│   ├── tracing v0.1.44
+│   │   ├── masonry v0.5.0 (*)
+│   │   ├── masonry_core v0.5.0 (*)
+│   │   ├── masonry_testing v0.5.0 (*)
+│   │   ├── masonry_winit v0.5.0 (*)
+│   │   ├── tracing-subscriber v0.3.23 (*)
+│   │   └── winit v0.30.13
+│   │       ├── accesskit_winit v0.34.3 (*)
+│   │       ├── masonry_winit v0.5.0 (*)
+│   │       └── ui-events-winit v0.3.0
+│   │           └── masonry_winit v0.5.0 (*)
+│   ├── tracing-log v0.2.0 (*)
+│   └── tracing-subscriber v0.3.23 (*)
+├── tracing-log v0.2.0 (*)
+├── tracing-subscriber v0.3.23 (*)
+├── wgpu-core v30.0.2 (*)
+└── wgpu-hal v30.0.2 (*)
+
+once_cell v1.21.4
+└── naga v30.0.2 (*)
+
+read-fonts v0.41.0 (*)
+
+read-fonts v0.46.0 (*)
+
+read-fonts v0.47.0 (*)
+
+rustc-hash v1.1.0
+├── naga v30.0.2 (*)
+└── naga-types v30.0.2 (*)
+
+rustc-hash v1.1.0
+├── naga v30.0.2 (*)
+├── naga-types v30.0.2 (*)
+└── wgpu-core v30.0.2 (*)
+
+rustc-hash v2.1.4
+└── oxipng v9.1.5 (*)
+
+skrifa v0.44.0 (*)
+
+skrifa v0.49.0 (*)
+
+skrifa v0.50.0 (*)
+
+syn v2.0.119
+├── tracing-attributes v0.1.31 (proc-macro)
+│   └── tracing v0.1.44 (*)
+├── windows-implement v0.60.2 (proc-macro)
+│   └── windows-core v0.62.2
+│       ├── accesskit_windows v0.35.3 (*)
+│       ├── fontique v0.12.0 (*)
+│       ├── wgpu-hal v30.0.2 (*)
+│       ├── windows v0.62.2
+│       │   ├── accesskit_windows v0.35.3 (*)
+│       │   ├── fontique v0.12.0 (*)
+│       │   ├── gpu-allocator v0.28.0 (*)
+│       │   └── wgpu-hal v30.0.2 (*)
+│       ├── windows-collections v0.3.2
+│       │   └── windows v0.62.2 (*)
+│       ├── windows-future v0.3.2
+│       │   └── windows v0.62.2 (*)
+│       └── windows-numerics v0.3.1
+│           └── windows v0.62.2 (*)
+├── windows-interface v0.59.3 (proc-macro)
+│   └── windows-core v0.62.2 (*)
+└── zerocopy-derive v0.8.66 (proc-macro)
+    ├── zerocopy v0.8.66
+    │   └── half v2.7.1 (*)
+    └── zerocopy v0.8.66
+        └── half v2.7.1 (*)
+
+syn v3.0.10
+├── bytemuck_derive v1.12.1 (proc-macro)
+│   └── bytemuck v1.25.2
+│       ├── color v0.3.3
+│       │   └── peniko v0.6.1
+│       │       ├── glifo v0.5.0 (*)
+│       │       ├── imaging v0.0.2
+│       │       │   ├── imaging_vello v0.0.3 (*)
+│       │       │   ├── imaging_vello_cpu v0.0.3 (*)
+│       │       │   ├── imaging_wgpu v0.0.3 (*)
+│       │       │   ├── masonry_core v0.5.0 (*)
+│       │       │   └── masonry_winit v0.5.0 (*)
+│       │       ├── imaging_vello v0.0.3 (*)
+│       │       ├── imaging_vello_cpu v0.0.3 (*)
+│       │       ├── masonry_core v0.5.0 (*)
+│       │       ├── vello v0.12.1 (*)
+│       │       ├── vello_common v0.4.0 (*)
+│       │       └── vello_encoding v0.12.1 (*)
+│       ├── font-types v0.12.7
+│       │   ├── read-fonts v0.41.0 (*)
+│       │   ├── read-fonts v0.46.0 (*)
+│       │   └── read-fonts v0.47.0 (*)
+│       ├── glifo v0.5.0 (*)
+│       ├── harfrust v0.12.0 (*)
+│       ├── image v0.25.10 (*)
+│       ├── peniko v0.6.1 (*)
+│       ├── read-fonts v0.41.0 (*)
+│       ├── read-fonts v0.46.0 (*)
+│       ├── read-fonts v0.47.0 (*)
+│       ├── rgb v0.8.53
+│       │   ├── oxipng v9.1.5 (*)
+│       │   └── resvg v0.47.0 (*)
+│       ├── rustybuzz v0.20.1 (*)
+│       ├── skrifa v0.44.0 (*)
+│       ├── skrifa v0.49.0 (*)
+│       ├── skrifa v0.50.0 (*)
+│       ├── tiny-skia v0.12.0 (*)
+│       ├── tiny-skia-path v0.12.0
+│       │   ├── tiny-skia v0.12.0 (*)
+│       │   └── usvg v0.47.0 (*)
+│       ├── vello v0.12.1 (*)
+│       ├── vello_common v0.4.0 (*)
+│       ├── vello_cpu v0.4.0 (*)
+│       ├── vello_encoding v0.12.1 (*)
+│       ├── vello_shaders v0.12.1 (*)
+│       ├── wgpu v30.0.2 (*)
+│       ├── wgpu-core v30.0.2 (*)
+│       ├── wgpu-hal v30.0.2 (*)
+│       └── wgpu-types v30.0.2 (*)
+├── displaydoc v0.2.7 (proc-macro)
+│   ├── icu_collections v2.4.0
+│   │   ├── icu_normalizer v2.4.0
+│   │   │   └── parley_engine v0.12.0 (*)
+│   │   ├── icu_properties v2.4.0
+│   │   │   ├── parley_data v0.12.0
+│   │   │   │   └── parley_engine v0.12.0 (*)
+│   │   │   └── parley_engine v0.12.0 (*)
+│   │   ├── icu_segmenter v2.4.0
+│   │   │   └── parley_engine v0.12.0 (*)
+│   │   └── parley_data v0.12.0 (*)
+│   ├── icu_locale_core v2.4.0
+│   │   ├── icu_locale_fallback v2.4.0
+│   │   │   └── icu_segmenter v2.4.0 (*)
+│   │   ├── icu_properties v2.4.0 (*)
+│   │   ├── icu_provider v2.4.0
+│   │   │   ├── icu_locale_fallback v2.4.0 (*)
+│   │   │   ├── icu_normalizer v2.4.0 (*)
+│   │   │   ├── icu_properties v2.4.0 (*)
+│   │   │   └── icu_segmenter v2.4.0 (*)
+│   │   └── parley_engine v0.12.0 (*)
+│   ├── icu_properties v2.4.0 (*)
+│   ├── icu_provider v2.4.0 (*)
+│   ├── tinystr v0.8.5
+│   │   ├── icu_locale_core v2.4.0 (*)
+│   │   └── icu_locale_fallback v2.4.0 (*)
+│   └── zerotrie v0.2.5
+│       ├── icu_properties v2.4.0 (*)
+│       ├── icu_provider v2.4.0 (*)
+│       └── icu_segmenter v2.4.0 (*)
+├── fearless_simd_macros v0.1.0 (proc-macro)
+│   ├── vello_common v0.4.0 (*)
+│   └── vello_cpu v0.4.0 (*)
+├── synstructure v0.14.0
+│   ├── yoke-derive v0.8.4 (proc-macro)
+│   │   └── yoke v0.8.4
+│   │       ├── icu_collections v2.4.0 (*)
+│   │       ├── icu_provider v2.4.0 (*)
+│   │       ├── read-fonts v0.46.0 (*)
+│   │       ├── read-fonts v0.47.0 (*)
+│   │       ├── skrifa v0.49.0 (*)
+│   │       ├── skrifa v0.50.0 (*)
+│   │       ├── zerotrie v0.2.5 (*)
+│   │       └── zerovec v0.11.9
+│   │           ├── icu_collections v2.4.0 (*)
+│   │           ├── icu_locale_core v2.4.0 (*)
+│   │           ├── icu_locale_fallback v2.4.0 (*)
+│   │           ├── icu_normalizer v2.4.0 (*)
+│   │           ├── icu_properties v2.4.0 (*)
+│   │           ├── icu_provider v2.4.0 (*)
+│   │           ├── icu_segmenter v2.4.0 (*)
+│   │           ├── potential_utf v0.1.6
+│   │           │   ├── icu_collections v2.4.0 (*)
+│   │           │   ├── icu_locale_fallback v2.4.0 (*)
+│   │           │   └── icu_segmenter v2.4.0 (*)
+│   │           └── tinystr v0.8.5 (*)
+│   └── zerofrom-derive v0.1.8 (proc-macro)
+│       └── zerofrom v0.1.8
+│           ├── icu_collections v2.4.0 (*)
+│           ├── icu_provider v2.4.0 (*)
+│           ├── yoke v0.8.4 (*)
+│           ├── zerotrie v0.2.5 (*)
+│           └── zerovec v0.11.9 (*)
+├── thiserror-impl v2.0.21 (proc-macro)
+│   ├── thiserror v2.0.21
+│   │   ├── naga v30.0.2 (*)
+│   │   └── naga-types v30.0.2 (*)
+│   │   [build-dependencies]
+│   │   └── vello_shaders v0.12.1 (*)
+│   └── thiserror v2.0.21
+│       ├── gpu-allocator v0.28.0 (*)
+│       ├── naga v30.0.2 (*)
+│       ├── naga-types v30.0.2 (*)
+│       ├── vello v0.12.1 (*)
+│       ├── vello_common v0.4.0 (*)
+│       ├── wgpu-core v30.0.2 (*)
+│       └── wgpu-hal v30.0.2 (*)
+├── yoke-derive v0.8.4 (proc-macro) (*)
+├── zerofrom-derive v0.1.8 (proc-macro) (*)
+└── zerovec-derive v0.11.7 (proc-macro)
+    └── zerovec v0.11.9 (*)
+
+windows-sys v0.52.0
+└── winit v0.30.13 (*)
+
+windows-sys v0.61.2
+└── nu-ansi-term v0.50.3
+    └── tracing-subscriber v0.3.23 (*)

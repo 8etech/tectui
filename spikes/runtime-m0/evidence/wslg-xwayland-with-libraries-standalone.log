@@ -1,0 +1,26 @@
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+started TectUI M0 - Standalone
+TU: error: ../src/freedreno/vulkan/tu_knl.cc:395: failed to open device /dev/dri/renderD128 (VK_ERROR_INCOMPATIBLE_DRIVER)
+adapter AdapterInfo { name: "llvmpipe (LLVM 22.1.2, 256 bits)", vendor: 65541, device: 0, device_type: Cpu, device_pci_bus_id: "", driver: "llvmpipe", driver_info: "Mesa 26.2.4-1ubuntu1~26.04.1 (LLVM 22.1.2)", backend: Vulkan, subgroup_min_size: 8, subgroup_max_size: 8, transient_saves_memory: Some(false), limit_bucket: None }
+os_ime Disabled
+redraw 1 elapsed_ms=318 handler_us=7095
+geometry scale=1 viewport=None [("prompt", Rect { x0: 16.0, y0: 16.0, x1: 464.0, y1: 34.0 }), ("username_input", Rect { x0: 16.0, y0: 62.0, x1: 464.0, y1: 94.0 }), ("remember_check", Rect { x0: 16.0, y0: 128.0, x1: 340.0, y1: 148.0 }), ("connect_button", Rect { x0: 368.0, y0: 122.0, x1: 464.0, y1: 154.0 }), ("status_label", Rect { x0: 16.0, y0: 182.0, x1: 464.0, y1: 200.0 }), ("form", Rect { x0: 0.0, y0: 0.0, x1: 480.0, y1: 320.0 })]
+dpi 1.0833333333333333
+physical_resize 480x320
+os_focus false
+redraw 2 elapsed_ms=328 handler_us=7162
+geometry scale=1.0833333333333333 viewport=None [("prompt", Rect { x0: 16.0, y0: 16.0, x1: 427.0, y1: 34.0 }), ("username_input", Rect { x0: 16.0, y0: 62.0, x1: 427.0, y1: 94.0 }), ("remember_check", Rect { x0: 16.0, y0: 128.0, x1: 303.0, y1: 148.0 }), ("connect_button", Rect { x0: 331.0, y0: 122.0, x1: 427.0, y1: 154.0 }), ("status_label", Rect { x0: 16.0, y0: 182.0, x1: 427.0, y1: 200.0 }), ("form", Rect { x0: 0.0, y0: 0.0, x1: 443.0, y1: 295.0 })]
+redraw 3 elapsed_ms=335 handler_us=5985
+physical_resize 520x347
+os_focus true
+os_pointer_position -30886 -32587
+redraw 4 elapsed_ms=371 handler_us=12448
+geometry scale=1.0833333333333333 viewport=None [("prompt", Rect { x0: 16.0, y0: 16.0, x1: 464.0, y1: 34.0 }), ("username_input", Rect { x0: 16.0, y0: 62.0, x1: 464.0, y1: 94.0 }), ("remember_check", Rect { x0: 16.0, y0: 128.0, x1: 340.0, y1: 148.0 }), ("connect_button", Rect { x0: 368.0, y0: 122.0, x1: 464.0, y1: 154.0 }), ("status_label", Rect { x0: 16.0, y0: 182.0, x1: 464.0, y1: 200.0 }), ("form", Rect { x0: 0.0, y0: 0.0, x1: 480.0, y1: 320.0 })]
+dpi 1
+physical_resize 520x347
+physical_resize 480x320
+redraw 5 elapsed_ms=387 handler_us=9847
+geometry scale=1 viewport=None [("prompt", Rect { x0: 16.0, y0: 16.0, x1: 464.0, y1: 34.0 }), ("username_input", Rect { x0: 16.0, y0: 62.0, x1: 464.0, y1: 94.0 }), ("remember_check", Rect { x0: 16.0, y0: 128.0, x1: 340.0, y1: 148.0 }), ("connect_button", Rect { x0: 368.0, y0: 122.0, x1: 464.0, y1: 154.0 }), ("status_label", Rect { x0: 16.0, y0: 182.0, x1: 464.0, y1: 200.0 }), ("form", Rect { x0: 0.0, y0: 0.0, x1: 480.0, y1: 320.0 })]
+redraw 6 elapsed_ms=395 handler_us=7617
+os_focus false

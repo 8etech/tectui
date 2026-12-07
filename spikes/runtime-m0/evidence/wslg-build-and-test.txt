@@ -1,0 +1,136 @@
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+LOGO=ubuntu-logo
+6.18.58.1-microsoft-standard-WSL2
+rustc 1.100.1 (20ddd0171 2026-11-25)
+binary: rustc
+commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+commit-date: 2026-11-25
+host: x86_64-unknown-linux-gnu
+release: 1.100.1
+LLVM version: 23.1.5
+cargo 1.100.1 (3acc79c0c 2026-11-05)
+
+> cargo +1.100.1 build --locked
+    Finished `dev` profile [unoptimized] target(s) in 0.18s
+
+> cargo +1.100.1 test --locked
+ Downloading crates ...
+  Downloaded funty v2.0.0
+  Downloaded rustc-hash v2.1.4
+  Downloaded radium v0.7.0
+  Downloaded fearless_simd_macros v0.1.0
+  Downloaded libdeflater v1.27.0
+  Downloaded tap v1.0.1
+  Downloaded wyz v0.5.1
+  Downloaded imaging_vello_cpu v0.0.3
+  Downloaded masonry_testing v0.5.0
+  Downloaded glifo v0.5.0
+  Downloaded oxipng v9.1.5
+  Downloaded vello_cpu v0.4.0
+  Downloaded vello_common v0.4.0
+  Downloaded moxcms v0.8.1
+  Downloaded bitvec v1.1.1
+  Downloaded libdeflate-sys v1.27.0
+  Downloaded image v0.25.10
+  Downloaded skrifa v0.49.0
+  Downloaded fearless_simd v1.3.0
+  Downloaded pxfm v0.1.30
+  Downloaded read-fonts v0.46.0
+   Compiling foldhash v0.2.0
+   Compiling num-traits v0.2.19
+   Compiling color v0.3.3
+   Compiling libdeflate-sys v1.27.0
+   Compiling hashbrown v0.17.2
+   Compiling peniko v0.6.1
+   Compiling hashbrown v0.16.1
+   Compiling imaging v0.0.2
+   Compiling indexmap v2.14.2
+   Compiling euclid v0.22.14
+   Compiling half v2.7.1
+   Compiling naga-types v30.0.2
+   Compiling wgpu-types v30.0.2
+   Compiling naga v30.0.2
+   Compiling gpu-allocator v0.28.0
+   Compiling guillotiere v0.7.0
+   Compiling ordered-float v5.5.1
+   Compiling fontique v0.12.0
+   Compiling read-fonts v0.47.0
+   Compiling parley_engine v0.12.0
+   Compiling accesskit_consumer v0.39.3
+   Compiling read-fonts v0.46.0
+   Compiling fearless_simd_macros v0.1.0
+   Compiling radium v0.7.0
+   Compiling fearless_simd v1.3.0
+   Compiling wgpu-naga-bridge v30.0.2
+   Compiling wgpu-hal v30.0.2
+   Compiling skrifa v0.50.0
+   Compiling vello_encoding v0.12.1
+   Compiling wgpu-core-deps-windows-linux-android v30.0.2
+   Compiling wgpu-core v30.0.2
+   Compiling skrifa v0.49.0
+   Compiling vello_common v0.4.0
+   Compiling parley v0.12.0
+   Compiling tree_arena v0.3.0
+   Compiling tap v1.0.1
+   Compiling masonry_core v0.5.0
+   Compiling wyz v0.5.1
+   Compiling vello_shaders v0.12.1
+   Compiling accesskit_atspi_common v0.21.2
+   Compiling glifo v0.5.0
+   Compiling pxfm v0.1.30
+   Compiling funty v2.0.0
+   Compiling wgpu v30.0.2
+   Compiling bitvec v1.1.1
+   Compiling vello v0.12.1
+   Compiling imaging_wgpu v0.0.3
+   Compiling moxcms v0.8.1
+   Compiling accesskit_unix v0.24.2
+   Compiling libdeflater v1.27.0
+   Compiling vello_cpu v0.4.0
+   Compiling rustc-hash v2.1.4
+   Compiling oxipng v9.1.5
+   Compiling imaging_vello v0.0.3
+   Compiling imaging_vello_cpu v0.0.3
+   Compiling masonry v0.5.0
+   Compiling accesskit_winit v0.34.3
+   Compiling image v0.25.10
+   Compiling masonry_winit v0.5.0
+   Compiling masonry_testing v0.5.0
+   Compiling tectui-runtime-m0 v0.0.0 (/tmp/tectui-m0.Q6wx6d)
+    Finished `test` profile [unoptimized] target(s) in 18.13s
+     Running unittests src/main.rs (target/debug/build/tectui-runtime-m0/5bb8ae39885abc63/out/tectui_runtime_m0-5bb8ae39885abc63)
+
+running 4 tests
+test tests::focus_text_selection_and_accessibility_survive_an_unrelated_update ... ok
+test tests::design_intercepts_and_preview_dispatches_transformed_pointer_actions ... ok
+test tests::preview_raster_matches_standalone_at_the_same_size_and_scale ... ok
+test tests::matching_geometry_on_resize_and_camera_changes ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+
+> ldd target/debug/tectui-runtime-m0
+	linux-vdso.so.1 (0x000079a42ea0a000)
+	libfontconfig.so.1 => /usr/lib/x86_64-linux-gnu/libfontconfig.so.1 (0x000079a42c225000)
+	libgcc_s.so.1 => /usr/lib/x86_64-linux-gnu/libgcc_s.so.1 (0x000079a42c1f7000)
+	libm.so.6 => /usr/lib/x86_64-linux-gnu/libm.so.6 (0x000079a42c0d1000)
+	libc.so.6 => /usr/lib/x86_64-linux-gnu/libc.so.6 (0x000079a42be00000)
+	/lib64/ld-linux-x86-64.so.2 (0x000079a42ea0c000)
+	libfreetype.so.6 => /usr/lib/x86_64-linux-gnu/libfreetype.so.6 (0x000079a42bd2b000)
+	libexpat.so.1 => /usr/lib/x86_64-linux-gnu/libexpat.so.1 (0x000079a42c0a0000)
+	libz.so.1 => /usr/lib/x86_64-linux-gnu/libz.so.1 (0x000079a42c082000)
+	libbz2.so.1.0 => /usr/lib/x86_64-linux-gnu/libbz2.so.1.0 (0x000079a42c06d000)
+	libpng16.so.16 => /usr/lib/x86_64-linux-gnu/libpng16.so.16 (0x000079a42c033000)
+	libbrotlidec.so.1 => /usr/lib/x86_64-linux-gnu/libbrotlidec.so.1 (0x000079a42c024000)
+	libbrotlicommon.so.1 => /usr/lib/x86_64-linux-gnu/libbrotlicommon.so.1 (0x000079a42bd08000)

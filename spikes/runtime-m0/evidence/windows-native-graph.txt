@@ -1,0 +1,301 @@
+accesskit v0.25.2	
+accesskit v0.25.2	 (*)
+accesskit_consumer v0.39.3	
+accesskit_windows v0.35.3	
+accesskit_winit v0.34.3	accesskit_unix,rwh_06,tokio
+adler2 v2.0.1	
+allocator-api2 v0.2.22	alloc
+anymap3 v1.1.0	default,std
+anymore v1.0.0	alloc,default,type_name
+arrayref v0.3.9	
+arrayvec v0.7.9	
+ash v0.38.0+1.3.281	debug,default,libloading,loaded,std
+ash v0.38.0+1.3.281	debug,default,libloading,loaded,std (*)
+autocfg v1.5.1	
+base64 v0.22.1	alloc,default,std
+bit-set v0.10.0	
+bit-set v0.10.0	 (*)
+bit-vec v0.9.1	
+bitflags v2.13.2	
+bytemuck v1.25.2	aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics
+bytemuck v1.25.2	aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+bytemuck_derive v1.12.1 (proc-macro)	
+byteorder-lite v0.1.0	default,std
+cfg_aliases v0.2.2	
+cfg-if v1.0.5	
+clipboard-win v5.5.0	std
+codespan-reporting v0.13.1	
+color v0.3.3	std
+color_quant v1.1.0	
+copypasta v0.10.2	default,smithay-clipboard,wayland,wayland-dlopen,x11,x11-clipboard
+core_maths v0.1.1	
+core_maths v0.1.1	 (*)
+crc32fast v1.5.6	default,std
+crc32fast v1.5.6	default,std (*)
+cursor-icon v1.2.0	alloc,default,std
+data-url v0.3.2	alloc,default,std
+deranged v0.5.9	default
+displaydoc v0.2.7 (proc-macro)	
+displaydoc v0.2.7 (proc-macro)	 (*)
+document-features v0.2.12 (proc-macro)	default
+document-features v0.2.12 (proc-macro)	default (*)
+dpi v0.1.2	default,std
+equivalent v1.0.3	
+error-code v3.4.0	std
+euclid v0.22.14	
+fdeflate v0.3.7	
+flate2 v1.1.11	any_impl,default,miniz_oxide,runtime_detection,rust_backend
+flate2 v1.1.11	any_impl,default,miniz_oxide,runtime_detection,rust_backend (*)
+float-cmp v0.9.0	std
+foldhash v0.2.0	
+font-types v0.12.7	bytemuck,std
+font-types v0.12.7	bytemuck,std (*)
+fontdb v0.23.0	fontconfig,fontconfig-parser,fs,memmap,memmap2,std
+fontique v0.12.0	std,system
+fontique v0.12.0	std,system (*)
+futures-core v0.3.34	alloc
+futures-intrusive v0.5.0	alloc,default,parking_lot,std
+gif v0.14.2	color_quant,default,raii_no_panic,std
+gl_generator v0.14.0	
+glow v0.17.0	
+glutin_wgl_sys v0.6.1	
+gpu-allocator v0.28.0	d3d12,hashbrown,vulkan
+guillotiere v0.7.0	std,svg_fmt
+half v2.7.1	num-traits
+harfrust v0.12.0	std
+hashbrown v0.16.1	allocator-api2,default,default-hasher,equivalent,inline-more,raw-entry
+hashbrown v0.17.2	default-hasher,inline-more
+hashbrown v0.17.2	default-hasher,inline-more (*)
+hashbrown v0.17.2	default-hasher,inline-more,raw-entry
+hashbrown v0.17.2	default-hasher,inline-more,raw-entry (*)
+icu_collections v2.4.0	
+icu_collections v2.4.0	 (*)
+icu_locale_core v2.4.0	alloc,zerovec
+icu_locale_core v2.4.0	alloc,zerovec (*)
+icu_locale_fallback v2.4.0	compiled_data
+icu_locale_fallback_data v2.4.0	
+icu_normalizer v2.4.0	compiled_data
+icu_normalizer_data v2.4.0	
+icu_properties v2.4.0	compiled_data
+icu_properties v2.4.0	compiled_data (*)
+icu_properties_data v2.4.0	
+icu_provider v2.4.0	alloc,baked
+icu_provider v2.4.0	alloc,baked (*)
+icu_segmenter v2.4.0	compiled_data
+icu_segmenter_data v2.4.0	
+image-webp v0.2.5	
+imagesize v0.14.0	aesprite,bmp,dds,default,exr,farbfeld,gif,hdr,heif,ico,ilbm,jpeg,jxl,ktx2,mod,png,pnm,psd,qoi,tga,tiff,vtf,webp
+imaging v0.0.2	default,std
+imaging v0.0.2	default,std (*)
+imaging_vello v0.0.3	
+imaging_vello v0.0.3	 (*)
+imaging_wgpu v0.0.3	
+imaging_wgpu v0.0.3	 (*)
+indexmap v2.14.2	
+indexmap v2.14.2	 (*)
+keyboard-types v0.8.3	std
+khronos_api v3.1.0	
+khronos-egl v6.0.0	1_0,1_1,1_2,1_3,1_4,1_5,default,dynamic,libloading
+kurbo v0.13.1	default,std
+kurbo v0.13.1	default,std (*)
+lazy_static v1.5.1	
+libc v0.2.191	default,std
+libloading v0.8.9	
+libloading v0.8.9	 (*)
+libm v0.2.16	arch,default
+linebender_include_doc_path v0.1.0 (proc-macro)	
+linebender_resource_handle v0.1.1	std
+litemap v0.8.3	alloc
+litrs v1.1.0	
+lock_api v0.4.14	atomic_usize,default
+lock_api v0.4.14	atomic_usize,default (*)
+log v0.4.35	
+log v0.4.35	alloc,std
+masonry v0.5.0	default
+masonry_core v0.5.0	default
+masonry_core v0.5.0	default (*)
+masonry_winit v0.5.0	default,imaging_vello
+matchers v0.2.0	
+memchr v2.8.4	alloc,std
+memmap2 v0.9.12	
+miniz_oxide v0.8.9	default,simd,simd-adler32,with-alloc
+miniz_oxide v0.9.1	default,simd,simd-adler32,with-alloc
+naga v30.0.2	default,glsl-out,hlsl-out,spv-out,wgsl-in
+naga v30.0.2	default,glsl-out,hlsl-out,spv-out,wgsl-in (*)
+naga v30.0.2	wgsl-in
+naga-types v30.0.2	
+naga-types v30.0.2	std
+naga-types v30.0.2	std (*)
+nu-ansi-term v0.50.3	default,std
+num-conv v0.2.2	
+num-traits v0.2.19	libm
+num-traits v0.2.19	libm (*)
+once_cell v1.21.4	alloc,default,race,std
+once_cell v1.21.4	alloc,race
+ordered-float v5.5.1	
+parking_lot v0.12.5	default
+parking_lot v0.12.5	default (*)
+parking_lot_core v0.9.12	
+parlance v0.1.2	std
+parley v0.12.0	default,std,system
+parley_data v0.12.0	baked
+parley_emoji v0.12.0	std
+parley_engine v0.12.0	std
+peniko v0.6.1	default,std
+peniko v0.6.1	default,std (*)
+pico-args v0.5.0	default,eq-separator
+pin-project-lite v0.2.19	
+png v0.18.1	
+png v0.18.1	 (*)
+pollster v0.4.0	
+polycool v0.4.0	std
+potential_utf v0.1.6	alloc,writeable,zerovec
+potential_utf v0.1.6	alloc,writeable,zerovec (*)
+powerfmt v0.2.1	
+presser v0.3.1	
+proc-macro2 v1.0.107	default,proc-macro
+proc-macro2 v1.0.107	default,proc-macro (*)
+profiling v1.0.18	
+quick-error v2.0.1	
+quote v1.0.47	default,proc-macro
+quote v1.0.47	default,proc-macro (*)
+range-alloc v0.1.5	
+raw-window-handle v0.6.2	alloc,std
+read-fonts v0.41.0	experimental_font_api,std
+read-fonts v0.41.0	experimental_font_api,std (*)
+read-fonts v0.47.0	std
+regex-automata v0.4.19	alloc,dfa-build,dfa-search,nfa-thompson,std,syntax
+regex-automata v0.4.19	alloc,dfa-build,dfa-search,nfa-thompson,std,syntax (*)
+regex-syntax v0.8.12	std
+renderdoc-sys v1.1.0	
+resvg v0.47.0	default,gif,image-webp,memmap-fonts,raster-images,system-fonts,text
+rgb v0.8.53	argb,as-bytes,bytemuck,default,grb
+roxmltree v0.21.2	default,positions,std
+rustc-hash v1.1.0	
+rustybuzz v0.20.1	default,std
+scopeguard v1.2.0	
+sharded-slab v0.1.7	
+simd-adler32 v0.3.10	const-generics,default,std
+simplecss v0.2.2	default,std
+siphasher v1.0.4	default,std
+skrifa v0.44.0	std
+skrifa v0.44.0	std (*)
+skrifa v0.50.0	autohint_shaping,std
+skrifa v0.50.0	autohint_shaping,std (*)
+slotmap v1.1.1	
+smallvec v1.16.6	const_generics,const_new,union
+smol_str v0.2.2	default,std
+spirv v0.4.0+sdk-1.4.341.0	
+stable_deref_trait v1.2.1	alloc
+static_assertions v1.1.0	
+strict-num v0.1.1	approx-eq,default,float-cmp
+strict-num v0.1.1	approx-eq,default,float-cmp (*)
+svg_fmt v0.4.5	
+svgtypes v0.16.2	default,std
+svgtypes v0.16.2	default,std (*)
+syn v2.0.119	clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit-mut
+syn v2.0.119	clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit-mut (*)
+syn v3.0.10	clone-impls,default,derive,extra-traits,fold,parsing,printing,proc-macro,visit
+syn v3.0.10	clone-impls,default,derive,extra-traits,fold,parsing,printing,proc-macro,visit (*)
+synstructure v0.14.0	default,proc-macro
+synstructure v0.14.0	default,proc-macro (*)
+tectui-runtime-m0 v0.0.0 (H:\git\tectui\spikes\runtime-m0)	
+thiserror v2.0.21	
+thiserror v2.0.21	 (*)
+thiserror-impl v2.0.21 (proc-macro)	
+thiserror-impl v2.0.21 (proc-macro)	 (*)
+thread_local v1.1.10	
+time v0.3.55	alloc,default,formatting,macros,std
+time v0.3.55	alloc,default,formatting,macros,std (*)
+time-core v0.1.9	
+time-macros v0.2.32 (proc-macro)	formatting
+tiny-skia v0.12.0	default,png-format,simd,std
+tiny-skia-path v0.12.0	default,std
+tiny-skia-path v0.12.0	default,std (*)
+tinystr v0.8.5	alloc,zerovec
+tinystr v0.8.5	alloc,zerovec (*)
+tinyvec v1.13.3	alloc,default
+tracing v0.1.44	attributes,default,std,tracing-attributes
+tracing v0.1.44	attributes,default,std,tracing-attributes (*)
+tracing-attributes v0.1.31 (proc-macro)	
+tracing-core v0.1.36	default,once_cell,std
+tracing-core v0.1.36	default,once_cell,std (*)
+tracing-log v0.2.0	log-tracer,std
+tracing-subscriber v0.3.23	alloc,ansi,default,env-filter,fmt,matchers,nu-ansi-term,once_cell,registry,sharded-slab,smallvec,std,thread_local,time,tracing,tracing-log
+tree_arena v0.3.0	default,safe_tree,std
+ttf-parser v0.25.1	apple-layout,core_maths,default,glyph-names,gvar-alloc,no-std-float,opentype-layout,std,variable-fonts
+ttf-parser v0.25.1	apple-layout,core_maths,default,glyph-names,gvar-alloc,no-std-float,opentype-layout,std,variable-fonts (*)
+ui-events v0.3.0	kurbo,std
+ui-events v0.3.0	kurbo,std (*)
+ui-events-winit v0.3.0	
+understory_timing v0.1.2	
+understory_virtual_list v0.1.2	default,std
+unicode-bidi v0.3.18	default,hardcoded-data,std
+unicode-bidi-mirroring v0.4.0	
+unicode-ccc v0.4.0	
+unicode-ident v1.0.27	
+unicode-properties v0.1.5	general-category
+unicode-script v0.5.9	
+unicode-segmentation v1.13.3	
+unicode-vo v0.1.0	
+unicode-width v0.2.3	cjk,default
+usvg v0.47.0	fontdb,memmap-fonts,rustybuzz,system-fonts,text,ttf-parser,unicode-bidi,unicode-script,unicode-vo
+utf_types v1.0.0	
+utf8_iter v1.1.0	
+utf8_iter v1.1.0	 (*)
+uuid v1.29.3	
+vello v0.12.1	wgpu
+vello_encoding v0.12.1	
+vello_encoding v0.12.1	 (*)
+vello_shaders v0.12.1	cpu,default,wgsl
+version_check v0.9.5	
+weezl v0.1.12	alloc,default,std
+wgpu v30.0.2	default,dx12,gles,metal,parking_lot,std,vulkan,web,webgpu,wgsl
+wgpu v30.0.2	default,dx12,gles,metal,parking_lot,std,vulkan,web,webgpu,wgsl (*)
+wgpu-core v30.0.2	default,dx12,gles,metal,portable-atomic,renderdoc,std,vulkan,wgpu-core-deps-windows-linux-android,wgsl
+wgpu-core-deps-windows-linux-android v30.0.2	dx12,gles,renderdoc,vulkan
+wgpu-hal v30.0.2	dx12,gles,portable-atomic,renderdoc,vulkan
+wgpu-hal v30.0.2	dx12,gles,portable-atomic,renderdoc,vulkan (*)
+wgpu-naga-bridge v30.0.2	
+wgpu-naga-bridge v30.0.2	 (*)
+wgpu-types v30.0.2	std,web
+wgpu-types v30.0.2	std,web (*)
+windows v0.62.2	Win32,Win32_Devices,Win32_Devices_DeviceAndDriverInstallation,Win32_Devices_Display,Win32_Foundation,Win32_Globalization,Win32_Graphics,Win32_Graphics_Direct3D,Win32_Graphics_Direct3D12,Win32_Graphics_Direct3D_Dxc,Win32_Graphics_Direct3D_Fxc,Win32_Graphics_DirectComposition,Win32_Graphics_DirectWrite,Win32_Graphics_Dxgi,Win32_Graphics_Dxgi_Common,Win32_Graphics_Gdi,Win32_Graphics_OpenGL,Win32_Security,Win32_System,Win32_System_Com,Win32_System_Diagnostics,Win32_System_Diagnostics_Debug,Win32_System_Kernel,Win32_System_LibraryLoader,Win32_System_Ole,Win32_System_Performance,Win32_System_Threading,Win32_System_Variant,Win32_UI,Win32_UI_Accessibility,Win32_UI_Input,Win32_UI_Input_KeyboardAndMouse,Win32_UI_WindowsAndMessaging,default,std
+windows v0.62.2	Win32,Win32_Devices,Win32_Devices_DeviceAndDriverInstallation,Win32_Devices_Display,Win32_Foundation,Win32_Globalization,Win32_Graphics,Win32_Graphics_Direct3D,Win32_Graphics_Direct3D12,Win32_Graphics_Direct3D_Dxc,Win32_Graphics_Direct3D_Fxc,Win32_Graphics_DirectComposition,Win32_Graphics_DirectWrite,Win32_Graphics_Dxgi,Win32_Graphics_Dxgi_Common,Win32_Graphics_Gdi,Win32_Graphics_OpenGL,Win32_Security,Win32_System,Win32_System_Com,Win32_System_Diagnostics,Win32_System_Diagnostics_Debug,Win32_System_Kernel,Win32_System_LibraryLoader,Win32_System_Ole,Win32_System_Performance,Win32_System_Threading,Win32_System_Variant,Win32_UI,Win32_UI_Accessibility,Win32_UI_Input,Win32_UI_Input_KeyboardAndMouse,Win32_UI_WindowsAndMessaging,default,std (*)
+windows_x86_64_msvc v0.52.6	
+windows-collections v0.3.2	std
+windows-core v0.62.2	default,std
+windows-core v0.62.2	default,std (*)
+windows-future v0.3.2	std
+windows-implement v0.60.2 (proc-macro)	
+windows-interface v0.59.3 (proc-macro)	
+windows-link v0.2.1	
+windows-numerics v0.3.1	std
+windows-result v0.4.1	std
+windows-result v0.4.1	std (*)
+windows-strings v0.5.1	std
+windows-sys v0.52.0	Win32,Win32_Devices,Win32_Devices_HumanInterfaceDevice,Win32_Foundation,Win32_Globalization,Win32_Graphics,Win32_Graphics_Dwm,Win32_Graphics_Gdi,Win32_Media,Win32_Security,Win32_System,Win32_System_Com,Win32_System_Com_StructuredStorage,Win32_System_LibraryLoader,Win32_System_Ole,Win32_System_SystemInformation,Win32_System_SystemServices,Win32_System_Threading,Win32_System_WindowsProgramming,Win32_UI,Win32_UI_Accessibility,Win32_UI_Controls,Win32_UI_HiDpi,Win32_UI_Input,Win32_UI_Input_Ime,Win32_UI_Input_KeyboardAndMouse,Win32_UI_Input_Pointer,Win32_UI_Input_Touch,Win32_UI_Shell,Win32_UI_TextServices,Win32_UI_WindowsAndMessaging,default
+windows-sys v0.61.2	Win32,Win32_Foundation,Win32_Security,Win32_Storage,Win32_Storage_FileSystem,Win32_System,Win32_System_Console,default
+windows-targets v0.52.6	
+windows-threading v0.2.1	
+winit v0.30.13	ahash,bytemuck,default,memmap2,percent-encoding,rwh_06,sctk,sctk-adwaita,wayland,wayland-backend,wayland-client,wayland-csd-adwaita,wayland-dlopen,wayland-protocols,wayland-protocols-plasma,x11,x11-dl,x11rb
+winit v0.30.13	ahash,bytemuck,default,memmap2,percent-encoding,rwh_06,sctk,sctk-adwaita,wayland,wayland-backend,wayland-client,wayland-csd-adwaita,wayland-dlopen,wayland-protocols,wayland-protocols-plasma,x11,x11-dl,x11rb (*)
+writeable v0.6.4	alloc
+xml-rs v0.8.29	
+xmlwriter v0.1.0	
+yoke v0.8.4	alloc,default,derive,zerofrom
+yoke v0.8.4	alloc,default,derive,zerofrom (*)
+yoke-derive v0.8.4 (proc-macro)	
+zerocopy v0.8.66	derive,simd,zerocopy-derive
+zerocopy-derive v0.8.66 (proc-macro)	
+zerocopy-derive v0.8.66 (proc-macro)	 (*)
+zerofrom v0.1.8	alloc,derive
+zerofrom v0.1.8	alloc,derive (*)
+zerofrom-derive v0.1.8 (proc-macro)	
+zerotrie v0.2.5	alloc,yoke,zerofrom
+zerotrie v0.2.5	alloc,yoke,zerofrom (*)
+zerovec v0.11.9	alloc,derive,yoke
+zerovec v0.11.9	alloc,derive,yoke (*)
+zerovec-derive v0.11.7 (proc-macro)	
+zune-core v0.5.4	std
+zune-jpeg v0.5.15	default,neon,std,x86

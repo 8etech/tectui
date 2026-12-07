@@ -1,0 +1,949 @@
+tectui-runtime-m0 v0.0.0 (/tmp/tectui-m0.Q6wx6d) | 
+imaging_vello v0.0.3 | 
+imaging v0.0.2 | default,std
+kurbo v0.13.1 | default,std
+arrayvec v0.7.9 | 
+polycool v0.4.0 | std
+arrayvec v0.7.9 | 
+smallvec v1.16.6 | const_generics,const_new,union
+peniko v0.6.1 | default,std
+color v0.3.3 | std
+kurbo v0.13.1 | default,std (*)
+linebender_resource_handle v0.1.1 | std
+smallvec v1.16.6 | const_generics,const_new,union
+imaging_wgpu v0.0.3 | 
+imaging v0.0.2 | default,std (*)
+wgpu v30.0.2 | default,dx12,gles,metal,parking_lot,std,vulkan,web,webgpu,wgsl
+arrayvec v0.7.9 | 
+bitflags v2.13.2 | std
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics
+bytemuck_derive v1.12.1 (proc-macro) | 
+proc-macro2 v1.0.107 | default,proc-macro
+unicode-ident v1.0.27 | 
+quote v1.0.47 | default,proc-macro
+proc-macro2 v1.0.107 | default,proc-macro (*)
+syn v3.0.10 | clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+unicode-ident v1.0.27 | 
+cfg-if v1.0.5 | 
+document-features v0.2.12 (proc-macro) | default
+litrs v1.1.0 | 
+hashbrown v0.17.2 | default-hasher,inline-more,raw-entry
+foldhash v0.2.0 | 
+log v0.4.35 | alloc,std
+parking_lot v0.12.5 | default
+lock_api v0.4.14 | atomic_usize,default
+scopeguard v1.2.0 | 
+parking_lot_core v0.9.12 | 
+cfg-if v1.0.5 | 
+libc v0.2.191 | default,std
+smallvec v1.16.6 | const_generics,const_new,union
+profiling v1.0.18 | 
+raw-window-handle v0.6.2 | alloc,std
+smallvec v1.16.6 | const_generics,const_new,union
+static_assertions v1.1.0 | 
+wgpu-core v30.0.2 | default,dx12,gles,metal,portable-atomic,renderdoc,std,vulkan,wgpu-core-deps-windows-linux-android,wgsl
+arrayvec v0.7.9 | 
+bit-set v0.10.0 | 
+bit-vec v0.9.1 | 
+bit-vec v0.9.1 | 
+bitflags v2.13.2 | std
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+document-features v0.2.12 (proc-macro) | default (*)
+hashbrown v0.17.2 | default-hasher,inline-more,raw-entry (*)
+indexmap v2.14.2 | 
+equivalent v1.0.3 | 
+hashbrown v0.17.2 | default-hasher,inline-more,raw-entry (*)
+log v0.4.35 | alloc,std
+naga v30.0.2 | default,glsl-out,hlsl-out,spv-out,wgsl-in
+arrayvec v0.7.9 | 
+bit-set v0.10.0 |  (*)
+bitflags v2.13.2 | std
+cfg-if v1.0.5 | 
+codespan-reporting v0.13.1 | 
+unicode-width v0.2.3 | cjk,default
+half v2.7.1 | num-traits
+cfg-if v1.0.5 | 
+num-traits v0.2.19 | libm
+libm v0.2.16 | arch,default
+autocfg v1.5.1 | 
+zerocopy v0.8.66 | derive,simd,zerocopy-derive
+zerocopy-derive v0.8.66 (proc-macro) | 
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v2.0.119 | clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit-mut
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+unicode-ident v1.0.27 | 
+hashbrown v0.17.2 | default-hasher,inline-more,raw-entry (*)
+indexmap v2.14.2 |  (*)
+libm v0.2.16 | arch,default
+log v0.4.35 | alloc,std
+naga-types v30.0.2 | std
+hashbrown v0.17.2 | default-hasher,inline-more,raw-entry (*)
+indexmap v2.14.2 |  (*)
+rustc-hash v1.1.0 | 
+thiserror v2.0.21 | default,std
+thiserror-impl v2.0.21 (proc-macro) | 
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v3.0.10 | clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+num-traits v0.2.19 | libm (*)
+once_cell v1.21.4 | alloc,default,race,std
+rustc-hash v1.1.0 | 
+spirv v0.4.0+sdk-1.4.341.0 | 
+bitflags v2.13.2 | std
+thiserror v2.0.21 | default,std (*)
+unicode-ident v1.0.27 | 
+cfg_aliases v0.2.2 | 
+naga-types v30.0.2 | std (*)
+once_cell v1.21.4 | alloc,default,race,std
+parking_lot v0.12.5 | default (*)
+profiling v1.0.18 | 
+raw-window-handle v0.6.2 | alloc,std
+rustc-hash v1.1.0 | 
+smallvec v1.16.6 | const_generics,const_new,union
+thiserror v2.0.21 | default,std (*)
+wgpu-core-deps-windows-linux-android v30.0.2 | dx12,gles,renderdoc,vulkan
+wgpu-hal v30.0.2 | dx12,gles,portable-atomic,renderdoc,vulkan
+arrayvec v0.7.9 | 
+ash v0.38.0+1.3.281 | debug,default,libloading,loaded,std
+libloading v0.8.9 | 
+cfg-if v1.0.5 | 
+bitflags v2.13.2 | std
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+cfg-if v1.0.5 | 
+glow v0.17.0 | 
+gpu-allocator v0.28.0 | d3d12,hashbrown,vulkan
+ash v0.38.0+1.3.281 | debug,default,libloading,loaded,std (*)
+hashbrown v0.16.1 | allocator-api2,default,default-hasher,equivalent,inline-more,raw-entry
+allocator-api2 v0.2.22 | alloc
+equivalent v1.0.3 | 
+foldhash v0.2.0 | 
+log v0.4.35 | alloc,std
+presser v0.3.1 | 
+thiserror v2.0.21 | default,std (*)
+hashbrown v0.17.2 | default-hasher,inline-more,raw-entry (*)
+khronos-egl v6.0.0 | 1_0,1_1,1_2,1_3,1_4,1_5,default,dynamic,libloading
+libc v0.2.191 | default,std
+libloading v0.8.9 |  (*)
+libc v0.2.191 | default,std
+libloading v0.8.9 |  (*)
+log v0.4.35 | alloc,std
+naga v30.0.2 | default,glsl-out,hlsl-out,spv-out,wgsl-in (*)
+naga-types v30.0.2 | std (*)
+ordered-float v5.5.1 | 
+num-traits v0.2.19 | libm (*)
+parking_lot v0.12.5 | default (*)
+profiling v1.0.18 | 
+raw-window-handle v0.6.2 | alloc,std
+renderdoc-sys v1.1.0 | 
+smallvec v1.16.6 | const_generics,const_new,union
+static_assertions v1.1.0 | 
+thiserror v2.0.21 | default,std (*)
+wayland-sys v0.31.11 | client,dlopen,egl,once_cell
+dlib v0.5.3 | 
+libloading v0.8.9 |  (*)
+log v0.4.35 | alloc,std
+once_cell v1.21.4 | alloc,default,race,std
+pkg-config v0.3.34 | 
+wgpu-naga-bridge v30.0.2 | 
+naga v30.0.2 | default,glsl-out,hlsl-out,spv-out,wgsl-in (*)
+wgpu-types v30.0.2 | std,web
+bitflags v2.13.2 | std
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+log v0.4.35 | alloc,std
+naga-types v30.0.2 | std (*)
+raw-window-handle v0.6.2 | alloc,std
+static_assertions v1.1.0 | 
+wgpu-types v30.0.2 | std,web (*)
+cfg_aliases v0.2.2 | 
+wgpu-hal v30.0.2 | dx12,gles,portable-atomic,renderdoc,vulkan (*)
+wgpu-naga-bridge v30.0.2 |  (*)
+wgpu-types v30.0.2 | std,web (*)
+cfg_aliases v0.2.2 | 
+wgpu-hal v30.0.2 | dx12,gles,portable-atomic,renderdoc,vulkan (*)
+wgpu-types v30.0.2 | std,web (*)
+cfg_aliases v0.2.2 | 
+kurbo v0.13.1 | default,std (*)
+peniko v0.6.1 | default,std (*)
+vello v0.12.1 | wgpu
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+futures-intrusive v0.5.0 | alloc,default,parking_lot,std
+futures-core v0.3.34 | alloc,default,std
+lock_api v0.4.14 | atomic_usize,default (*)
+parking_lot v0.12.5 | default (*)
+log v0.4.35 | alloc,std
+peniko v0.6.1 | default,std (*)
+png v0.18.1 | 
+bitflags v2.13.2 | std
+crc32fast v1.5.6 | default,std
+cfg-if v1.0.5 | 
+fdeflate v0.3.7 | 
+simd-adler32 v0.3.10 | const-generics,default,std
+flate2 v1.1.11 | any_impl,default,miniz_oxide,runtime_detection,rust_backend
+crc32fast v1.5.6 | default,std (*)
+miniz_oxide v0.9.1 | default,simd,simd-adler32,with-alloc
+adler2 v2.0.1 | 
+simd-adler32 v0.3.10 | const-generics,default,std
+miniz_oxide v0.8.9 | default,simd,simd-adler32,with-alloc
+adler2 v2.0.1 | 
+simd-adler32 v0.3.10 | const-generics,default,std
+skrifa v0.50.0 | autohint_shaping,std
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+once_cell v1.21.4 | alloc,default,race,std
+read-fonts v0.47.0 | std
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+foldhash v0.2.0 | 
+font-types v0.12.7 | bytemuck,std
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+once_cell v1.21.4 | alloc,default,race,std
+smallvec v1.16.6 | const_generics,const_new,union
+yoke v0.8.4 | alloc,default,derive,zerofrom
+stable_deref_trait v1.2.1 | alloc
+yoke-derive v0.8.4 (proc-macro) | 
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v3.0.10 | clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+synstructure v0.14.0 | default,proc-macro
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v3.0.10 | clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+zerofrom v0.1.8 | alloc,derive
+zerofrom-derive v0.1.8 (proc-macro) | 
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v3.0.10 | clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+synstructure v0.14.0 | default,proc-macro (*)
+smallvec v1.16.6 | const_generics,const_new,union
+yoke v0.8.4 | alloc,default,derive,zerofrom (*)
+static_assertions v1.1.0 | 
+thiserror v2.0.21 | default,std (*)
+vello_encoding v0.12.1 | 
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+guillotiere v0.7.0 | std,svg_fmt
+euclid v0.22.14 | 
+num-traits v0.2.19 | libm (*)
+svg_fmt v0.4.5 | 
+hashbrown v0.17.2 | default-hasher,inline-more,raw-entry (*)
+peniko v0.6.1 | default,std (*)
+skrifa v0.50.0 | autohint_shaping,std (*)
+smallvec v1.16.6 | const_generics,const_new,union
+vello_shaders v0.12.1 | cpu,default,wgsl
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+vello_encoding v0.12.1 |  (*)
+log v0.4.35 | 
+naga v30.0.2 | wgsl-in
+arrayvec v0.7.9 | 
+bit-set v0.10.0 | 
+bit-vec v0.9.1 | 
+bitflags v2.13.2 | 
+cfg-if v1.0.5 | 
+codespan-reporting v0.13.1 | 
+unicode-width v0.2.3 | cjk,default
+half v2.7.1 | num-traits
+cfg-if v1.0.5 | 
+num-traits v0.2.19 | libm
+libm v0.2.16 | arch,default
+autocfg v1.5.1 | 
+zerocopy v0.8.66 | derive,simd,zerocopy-derive
+zerocopy-derive v0.8.66 (proc-macro) |  (*)
+hashbrown v0.17.2 | default-hasher,inline-more
+foldhash v0.2.0 | 
+indexmap v2.14.2 | default,std
+equivalent v1.0.3 | 
+hashbrown v0.17.2 | default-hasher,inline-more (*)
+libm v0.2.16 | arch,default
+log v0.4.35 | 
+naga-types v30.0.2 | 
+hashbrown v0.17.2 | default-hasher,inline-more (*)
+indexmap v2.14.2 | default,std (*)
+rustc-hash v1.1.0 | 
+thiserror v2.0.21 | 
+thiserror-impl v2.0.21 (proc-macro) |  (*)
+num-traits v0.2.19 | libm (*)
+once_cell v1.21.4 | alloc,race
+rustc-hash v1.1.0 | 
+thiserror v2.0.21 |  (*)
+unicode-ident v1.0.27 | 
+cfg_aliases v0.2.2 | 
+thiserror v2.0.21 |  (*)
+wgpu v30.0.2 | default,dx12,gles,metal,parking_lot,std,vulkan,web,webgpu,wgsl (*)
+masonry v0.5.0 | default
+accesskit v0.25.2 | 
+uuid v1.29.3 | default,serde,std
+serde_core v1.0.229 | result,std
+linebender_include_doc_path v0.1.0 (proc-macro) | 
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+masonry_core v0.5.0 | default
+accesskit v0.25.2 |  (*)
+anymap3 v1.1.0 | default,std
+anymore v1.0.0 | alloc,default,type_name
+cursor-icon v1.2.0 | alloc,default,std
+dpi v0.1.2 | default,std
+imaging v0.0.2 | default,std (*)
+kurbo v0.13.1 | default,std (*)
+parley v0.12.0 | default,std,system
+fontique v0.12.0 | std,system
+hashbrown v0.17.2 | default-hasher,inline-more,raw-entry (*)
+linebender_resource_handle v0.1.1 | std
+memmap2 v0.9.12 | 
+libc v0.2.191 | default,std
+parlance v0.1.2 | std
+read-fonts v0.41.0 | experimental_font_api,std
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+font-types v0.12.7 | bytemuck,std (*)
+once_cell v1.21.4 | alloc,default,race,std
+smallvec v1.16.6 | const_generics,const_new,union
+yeslogic-fontconfig-sys v6.0.2 | 
+dlib v0.5.3 |  (*)
+once_cell v1.21.4 | alloc,default,race,std
+pkg-config v0.3.34 | 
+hashbrown v0.17.2 | default-hasher,inline-more,raw-entry (*)
+linebender_resource_handle v0.1.1 | std
+parlance v0.1.2 | std
+parley_engine v0.12.0 | std
+fontique v0.12.0 | std,system (*)
+harfrust v0.12.0 | std
+bitflags v2.13.2 | std
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+read-fonts v0.41.0 | experimental_font_api,std (*)
+smallvec v1.16.6 | const_generics,const_new,union
+hashbrown v0.17.2 | default-hasher,inline-more,raw-entry (*)
+icu_locale_core v2.4.0 | alloc,zerovec
+displaydoc v0.2.7 (proc-macro) | 
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v3.0.10 | clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+litemap v0.8.3 | alloc
+tinystr v0.8.5 | alloc,zerovec
+displaydoc v0.2.7 (proc-macro) |  (*)
+zerovec v0.11.9 | alloc,derive,yoke
+yoke v0.8.4 | alloc,default,derive,zerofrom (*)
+zerofrom v0.1.8 | alloc,derive (*)
+zerovec-derive v0.11.7 (proc-macro) | 
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v3.0.10 | clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+writeable v0.6.4 | alloc
+zerovec v0.11.9 | alloc,derive,yoke (*)
+icu_normalizer v2.4.0 | compiled_data
+icu_collections v2.4.0 | 
+displaydoc v0.2.7 (proc-macro) |  (*)
+potential_utf v0.1.6 | alloc,writeable,zerovec
+writeable v0.6.4 | alloc
+zerovec v0.11.9 | alloc,derive,yoke (*)
+utf8_iter v1.1.0 | 
+utf_types v1.0.0 | 
+yoke v0.8.4 | alloc,default,derive,zerofrom (*)
+zerofrom v0.1.8 | alloc,derive (*)
+zerovec v0.11.9 | alloc,derive,yoke (*)
+icu_normalizer_data v2.4.0 | 
+icu_provider v2.4.0 | alloc,baked
+displaydoc v0.2.7 (proc-macro) |  (*)
+icu_locale_core v2.4.0 | alloc,zerovec (*)
+stable_deref_trait v1.2.1 | alloc
+writeable v0.6.4 | alloc
+yoke v0.8.4 | alloc,default,derive,zerofrom (*)
+zerofrom v0.1.8 | alloc,derive (*)
+zerotrie v0.2.5 | alloc,yoke,zerofrom
+displaydoc v0.2.7 (proc-macro) |  (*)
+yoke v0.8.4 | alloc,default,derive,zerofrom (*)
+zerofrom v0.1.8 | alloc,derive (*)
+zerovec v0.11.9 | alloc,derive,yoke (*)
+smallvec v1.16.6 | const_generics,const_new,union
+zerovec v0.11.9 | alloc,derive,yoke (*)
+icu_properties v2.4.0 | compiled_data
+displaydoc v0.2.7 (proc-macro) |  (*)
+icu_collections v2.4.0 |  (*)
+icu_locale_core v2.4.0 | alloc,zerovec (*)
+icu_properties_data v2.4.0 | 
+icu_provider v2.4.0 | alloc,baked (*)
+zerotrie v0.2.5 | alloc,yoke,zerofrom (*)
+zerovec v0.11.9 | alloc,derive,yoke (*)
+icu_segmenter v2.4.0 | compiled_data
+icu_collections v2.4.0 |  (*)
+icu_locale_fallback v2.4.0 | compiled_data
+icu_locale_core v2.4.0 | alloc,zerovec (*)
+icu_locale_fallback_data v2.4.0 | 
+icu_provider v2.4.0 | alloc,baked (*)
+potential_utf v0.1.6 | alloc,writeable,zerovec (*)
+tinystr v0.8.5 | alloc,zerovec (*)
+zerovec v0.11.9 | alloc,derive,yoke (*)
+icu_provider v2.4.0 | alloc,baked (*)
+icu_segmenter_data v2.4.0 | 
+potential_utf v0.1.6 | alloc,writeable,zerovec (*)
+smallvec v1.16.6 | const_generics,const_new,union
+utf8_iter v1.1.0 |  (*)
+zerotrie v0.2.5 | alloc,yoke,zerofrom (*)
+zerovec v0.11.9 | alloc,derive,yoke (*)
+linebender_resource_handle v0.1.1 | std
+parlance v0.1.2 | std
+parley_data v0.12.0 | baked
+icu_collections v2.4.0 |  (*)
+icu_properties v2.4.0 | compiled_data (*)
+parley_emoji v0.12.0 | std
+skrifa v0.44.0 | std
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+read-fonts v0.41.0 | experimental_font_api,std (*)
+smallvec v1.16.6 | const_generics,const_new,union
+peniko v0.6.1 | default,std (*)
+skrifa v0.44.0 | std (*)
+smallvec v1.16.6 | const_generics,const_new,union
+time v0.3.55 | alloc,default,formatting,macros,std
+deranged v0.5.9 | default
+num-conv v0.2.2 | 
+powerfmt v0.2.1 | 
+time-core v0.1.9 | 
+time-macros v0.2.32 (proc-macro) | formatting
+num-conv v0.2.2 | 
+time-core v0.1.9 | 
+tracing v0.1.44 | attributes,default,log,std,tracing-attributes
+log v0.4.35 | alloc,std
+pin-project-lite v0.2.19 | 
+tracing-attributes v0.1.31 (proc-macro) | 
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v2.0.119 | clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit-mut (*)
+tracing-core v0.1.36 | default,once_cell,std
+once_cell v1.21.4 | alloc,default,race,std
+tracing-core v0.1.36 | default,once_cell,std (*)
+tracing-subscriber v0.3.23 | alloc,ansi,default,env-filter,fmt,matchers,nu-ansi-term,once_cell,registry,sharded-slab,smallvec,std,thread_local,time,tracing,tracing-log
+matchers v0.2.0 | 
+regex-automata v0.4.19 | alloc,dfa-build,dfa-search,nfa-thompson,std,syntax
+regex-syntax v0.8.12 | std
+nu-ansi-term v0.50.3 | default,std
+once_cell v1.21.4 | alloc,default,race,std
+regex-automata v0.4.19 | alloc,dfa-build,dfa-search,nfa-thompson,std,syntax (*)
+sharded-slab v0.1.7 | 
+lazy_static v1.5.1 | 
+smallvec v1.16.6 | const_generics,const_new,union
+thread_local v1.1.10 | 
+cfg-if v1.0.5 | 
+time v0.3.55 | alloc,default,formatting,macros,std (*)
+tracing v0.1.44 | attributes,default,log,std,tracing-attributes (*)
+tracing-core v0.1.36 | default,once_cell,std (*)
+tracing-log v0.2.0 | log-tracer,std
+log v0.4.35 | alloc,std
+once_cell v1.21.4 | alloc,default,race,std
+tracing-core v0.1.36 | default,once_cell,std (*)
+tree_arena v0.3.0 | default,safe_tree,std
+hashbrown v0.17.2 | default-hasher,inline-more,raw-entry (*)
+ui-events v0.3.0 | kurbo,std
+dpi v0.1.2 | default,std
+keyboard-types v0.8.3 | std
+bitflags v2.13.2 | std
+kurbo v0.13.1 | default,std (*)
+understory_timing v0.1.2 | 
+resvg v0.47.0 | default,gif,image-webp,memmap-fonts,raster-images,system-fonts,text
+gif v0.14.2 | color_quant,default,raii_no_panic,std
+color_quant v1.1.0 | 
+weezl v0.1.12 | alloc,default,std
+image-webp v0.2.5 | 
+byteorder-lite v0.1.0 | default,std
+quick-error v2.0.1 | 
+log v0.4.35 | alloc,std
+pico-args v0.5.0 | default,eq-separator
+rgb v0.8.53 | argb,as-bytes,bytemuck,default,grb
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+svgtypes v0.16.2 | default,std
+kurbo v0.13.1 | default,std (*)
+siphasher v1.0.4 | default,std
+tiny-skia v0.12.0 | default,png-format,simd,std
+arrayref v0.3.9 | 
+arrayvec v0.7.9 | 
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+cfg-if v1.0.5 | 
+log v0.4.35 | alloc,std
+png v0.18.1 |  (*)
+tiny-skia-path v0.12.0 | default,std
+arrayref v0.3.9 | 
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+strict-num v0.1.1 | approx-eq,default,float-cmp
+float-cmp v0.9.0 | std
+usvg v0.47.0 | fontdb,memmap-fonts,rustybuzz,system-fonts,text,ttf-parser,unicode-bidi,unicode-script,unicode-vo
+base64 v0.22.1 | alloc,default,std
+data-url v0.3.2 | alloc,default,std
+flate2 v1.1.11 | any_impl,default,miniz_oxide,runtime_detection,rust_backend (*)
+fontdb v0.23.0 | fontconfig,fontconfig-parser,fs,memmap,memmap2,std
+fontconfig-parser v0.5.9 | 
+roxmltree v0.21.2 | default,positions,std
+memchr v2.8.4 | alloc,std
+log v0.4.35 | alloc,std
+memmap2 v0.9.12 |  (*)
+slotmap v1.1.1 | 
+version_check v0.9.5 | 
+tinyvec v1.13.3 | alloc,default
+ttf-parser v0.25.1 | apple-layout,core_maths,default,glyph-names,gvar-alloc,no-std-float,opentype-layout,std,variable-fonts
+core_maths v0.1.1 | 
+libm v0.2.16 | arch,default
+imagesize v0.14.0 | aesprite,bmp,dds,default,exr,farbfeld,gif,hdr,heif,ico,ilbm,jpeg,jxl,ktx2,mod,png,pnm,psd,qoi,tga,tiff,vtf,webp
+kurbo v0.13.1 | default,std (*)
+log v0.4.35 | alloc,std
+pico-args v0.5.0 | default,eq-separator
+roxmltree v0.21.2 | default,positions,std (*)
+rustybuzz v0.20.1 | default,std
+bitflags v2.13.2 | std
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+core_maths v0.1.1 |  (*)
+log v0.4.35 | alloc,std
+smallvec v1.16.6 | const_generics,const_new,union
+ttf-parser v0.25.1 | apple-layout,core_maths,default,glyph-names,gvar-alloc,no-std-float,opentype-layout,std,variable-fonts (*)
+unicode-bidi-mirroring v0.4.0 | 
+unicode-ccc v0.4.0 | 
+unicode-properties v0.1.5 | general-category
+unicode-script v0.5.9 | 
+simplecss v0.2.2 | default,std
+log v0.4.35 | alloc,std
+siphasher v1.0.4 | default,std
+strict-num v0.1.1 | approx-eq,default,float-cmp (*)
+svgtypes v0.16.2 | default,std (*)
+tiny-skia-path v0.12.0 | default,std (*)
+ttf-parser v0.25.1 | apple-layout,core_maths,default,glyph-names,gvar-alloc,no-std-float,opentype-layout,std,variable-fonts (*)
+unicode-bidi v0.3.18 | default,hardcoded-data,std
+unicode-script v0.5.9 | 
+unicode-vo v0.1.0 | 
+xmlwriter v0.1.0 | 
+zune-jpeg v0.5.15 | default,neon,std,x86
+zune-core v0.5.4 | std
+smallvec v1.16.6 | const_generics,const_new,union
+tracing v0.1.44 | attributes,default,log,std,tracing-attributes (*)
+understory_virtual_list v0.1.2 | default,std
+masonry_winit v0.5.0 | default,imaging_vello
+accesskit_winit v0.34.3 | accesskit_unix,rwh_06,tokio
+accesskit v0.25.2 |  (*)
+accesskit_unix v0.24.2 | tokio
+accesskit v0.25.2 |  (*)
+accesskit_atspi_common v0.21.2 | 
+accesskit v0.25.2 |  (*)
+accesskit_consumer v0.39.3 | 
+accesskit v0.25.2 |  (*)
+hashbrown v0.17.2 | default-hasher,inline-more,raw-entry (*)
+atspi-common v0.13.0 | default,wrappers,zbus
+enumflags2 v0.7.12 | serde
+enumflags2_derive v0.7.12 (proc-macro) | 
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v2.0.119 | clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit-mut (*)
+serde v1.0.229 | default,derive,serde_derive,std
+serde_core v1.0.229 | result,std
+serde_derive v1.0.229 (proc-macro) | default
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v3.0.10 | clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+serde v1.0.229 | default,derive,serde_derive,std (*)
+static_assertions v1.1.0 | 
+zbus v5.19.0 | async-executor,async-fs,async-io,async-lock,async-process,async-task,blocking
+async-broadcast v0.7.2 | 
+event-listener v5.4.2 | default,parking,std
+parking v2.2.1 | 
+pin-project-lite v0.2.19 | 
+event-listener-strategy v0.5.4 | default,std
+event-listener v5.4.2 | default,parking,std (*)
+pin-project-lite v0.2.19 | 
+futures-core v0.3.34 | alloc,default,std
+pin-project-lite v0.2.19 | 
+async-executor v1.14.1 | 
+async-task v4.8.0 | default,std
+concurrent-queue v2.5.0 | default,std
+crossbeam-utils v0.8.23 | 
+fastrand v2.5.0 | alloc,default,std
+futures-lite v2.7.0 | alloc,default,fastrand,futures-io,parking,race,std
+fastrand v2.5.0 | alloc,default,std
+futures-core v0.3.34 | alloc,default,std
+futures-io v0.3.34 | default,std
+parking v2.2.1 | 
+pin-project-lite v0.2.19 | 
+pin-project-lite v0.2.19 | 
+slab v0.4.12 | default,std
+async-io v2.6.0 | 
+cfg-if v1.0.5 | 
+concurrent-queue v2.5.0 | default,std (*)
+futures-io v0.3.34 | default,std
+futures-lite v2.7.0 | alloc,default,fastrand,futures-io,parking,race,std (*)
+parking v2.2.1 | 
+polling v3.12.0 | 
+cfg-if v1.0.5 | 
+rustix v1.1.6 | alloc,default,event,fs,net,pipe,process,shm,std,system,time
+bitflags v2.13.2 | std
+linux-raw-sys v0.12.1 | auxvec,elf,errno,general,if_ether,ioctl,net,netlink,no_std,prctl,system,xdp
+rustix v1.1.6 | alloc,default,event,fs,net,pipe,process,shm,std,system,time (*)
+slab v0.4.12 | default,std
+autocfg v1.5.1 | 
+async-lock v3.5.0 | default,std
+event-listener v5.4.2 | default,parking,std (*)
+event-listener-strategy v0.5.4 | default,std (*)
+pin-project-lite v0.2.19 | 
+async-process v2.6.0 | 
+async-channel v2.5.0 | default,std
+concurrent-queue v2.5.0 | default,std (*)
+event-listener-strategy v0.5.4 | default,std (*)
+futures-core v0.3.34 | alloc,default,std
+pin-project-lite v0.2.19 | 
+async-io v2.6.0 |  (*)
+async-lock v3.5.0 | default,std (*)
+async-signal v0.2.15 | 
+async-io v2.6.0 |  (*)
+cfg-if v1.0.5 | 
+futures-core v0.3.34 | alloc,default,std
+futures-io v0.3.34 | default,std
+rustix v1.1.6 | alloc,default,event,fs,net,pipe,process,shm,std,system,time (*)
+signal-hook-registry v1.4.9 | 
+errno v0.3.15 | default,std
+libc v0.2.191 | default,std
+libc v0.2.191 | default,std
+async-task v4.8.0 | default,std
+cfg-if v1.0.5 | 
+event-listener v5.4.2 | default,parking,std (*)
+futures-lite v2.7.0 | alloc,default,fastrand,futures-io,parking,race,std (*)
+rustix v1.1.6 | alloc,default,event,fs,net,pipe,process,shm,std,system,time (*)
+async-recursion v1.2.0 (proc-macro) | 
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v3.0.10 | clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+async-task v4.8.0 | default,std
+async-trait v0.1.92 (proc-macro) | 
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v3.0.10 | clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+blocking v1.7.0 | 
+async-channel v2.5.0 | default,std (*)
+async-task v4.8.0 | default,std
+futures-io v0.3.34 | default,std
+futures-lite v2.7.0 | alloc,default,fastrand,futures-io,parking,race,std (*)
+piper v0.2.5 | default,futures-io,std
+atomic-waker v1.1.2 | 
+fastrand v2.5.0 | alloc,default,std
+futures-io v0.3.34 | default,std
+enumflags2 v0.7.12 | serde (*)
+event-listener v5.4.2 | default,parking,std (*)
+futures-core v0.3.34 | alloc,default,std
+futures-lite v2.7.0 | alloc,default,fastrand,futures-io,parking,race,std (*)
+hex v0.4.3 | alloc,default,std
+libc v0.2.191 | default,std
+ordered-stream v0.2.0 | 
+futures-core v0.3.34 | alloc,default,std
+pin-project-lite v0.2.19 | 
+rustix v1.1.6 | alloc,default,event,fs,net,pipe,process,shm,std,system,time (*)
+serde v1.0.229 | default,derive,serde_derive,std (*)
+serde_repr v0.1.21 (proc-macro) | 
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v3.0.10 | clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+tracing v0.1.44 | attributes,default,log,std,tracing-attributes (*)
+uuid v1.29.3 | default,serde,std (*)
+winnow v1.0.5 | alloc,ascii,binary,default,parser,std
+zbus_macros v5.19.0 (proc-macro) | default
+proc-macro-crate v3.5.0 | 
+toml_edit v0.25.21+spec-1.1.0 | parse
+indexmap v2.14.2 | default,std (*)
+toml_datetime v1.1.3+spec-1.1.0 | alloc,default,std
+toml_parser v1.1.7+spec-1.1.0 | alloc,default,std
+winnow v1.0.5 | alloc,ascii,binary,default,parser,std
+winnow v1.0.5 | alloc,ascii,binary,default,parser,std
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v3.0.10 | clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+zbus_names v4.3.5 | 
+serde v1.0.229 | default,derive,serde_derive,std
+serde_core v1.0.229 | result,std
+serde_derive v1.0.229 (proc-macro) | default (*)
+winnow v1.0.5 | alloc,ascii,binary,default,parser,std
+zvariant v5.15.1 | default,enumflags2
+endi v1.1.1 | default,std
+enumflags2 v0.7.12 | serde
+enumflags2_derive v0.7.12 (proc-macro) |  (*)
+serde v1.0.229 | default,derive,serde_derive,std (*)
+serde v1.0.229 | default,derive,serde_derive,std (*)
+winnow v1.0.5 | alloc,ascii,binary,default,parser,std
+zcheapstr v1.4.0 | default,serde
+serde v1.0.229 | default,derive,serde_derive,std (*)
+zvariant_derive v5.15.1 (proc-macro) | default
+proc-macro-crate v3.5.0 |  (*)
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v3.0.10 | clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+zvariant_utils v4.2.0 | default
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+serde v1.0.229 | default,derive,serde_derive,std (*)
+syn v3.0.10 | clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+winnow v1.0.5 | alloc,ascii,binary,default,parser,std
+zvariant_utils v4.2.0 | default (*)
+zvariant v5.15.1 | default,enumflags2 (*)
+zvariant_utils v4.2.0 | default (*)
+zbus_names v4.3.5 | 
+serde v1.0.229 | default,derive,serde_derive,std (*)
+winnow v1.0.5 | alloc,ascii,binary,default,parser,std
+zvariant v5.15.1 | default,enumflags2
+endi v1.1.1 | default,std
+enumflags2 v0.7.12 | serde (*)
+serde v1.0.229 | default,derive,serde_derive,std (*)
+winnow v1.0.5 | alloc,ascii,binary,default,parser,std
+zcheapstr v1.4.0 | default,serde
+serde v1.0.229 | default,derive,serde_derive,std (*)
+zvariant_derive v5.15.1 (proc-macro) | default (*)
+zvariant_utils v4.2.0 | default
+proc-macro2 v1.0.107 | default,proc-macro
+unicode-ident v1.0.27 | 
+quote v1.0.47 | default,proc-macro
+proc-macro2 v1.0.107 | default,proc-macro (*)
+serde v1.0.229 | default,derive,serde_derive,std (*)
+syn v3.0.10 | clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+unicode-ident v1.0.27 | 
+winnow v1.0.5 | alloc,ascii,binary,default,parser,std
+zvariant v5.15.1 | default,enumflags2 (*)
+zbus-lockstep v0.5.2 | 
+zbus_xml v5.2.1 | 
+serde v1.0.229 | default,derive,serde_derive,std (*)
+winnow v1.0.5 | alloc,ascii,binary,default,parser,std
+zbus_names v4.3.5 |  (*)
+zvariant v5.15.1 | default,enumflags2 (*)
+zvariant v5.15.1 | default,enumflags2 (*)
+zbus-lockstep-macros v0.5.2 (proc-macro) | 
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v2.0.119 | clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit-mut (*)
+zbus-lockstep v0.5.2 | 
+zbus_xml v5.2.1 | 
+serde v1.0.229 | default,derive,serde_derive,std (*)
+winnow v1.0.5 | alloc,ascii,binary,default,parser,std
+zbus_names v4.3.5 |  (*)
+zvariant v5.15.1 | default,enumflags2 (*)
+zvariant v5.15.1 | default,enumflags2 (*)
+zbus_xml v5.2.1 |  (*)
+zvariant v5.15.1 | default,enumflags2 (*)
+zbus_names v4.3.5 |  (*)
+zvariant v5.15.1 | default,enumflags2 (*)
+phf v0.14.0 | default,macros,phf_macros,std
+phf_macros v0.14.0 (proc-macro) | 
+phf_generator v0.14.0 | 
+fastrand v2.5.0 | 
+phf_shared v0.14.0 | 
+siphasher v1.0.4 | default,std
+phf_shared v0.14.0 |  (*)
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v2.0.119 | clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit-mut (*)
+phf_shared v0.14.0 | std
+siphasher v1.0.4 | default,std
+serde v1.0.229 | default,derive,serde_derive,std (*)
+zvariant v5.15.1 | default,enumflags2 (*)
+atspi v0.29.0 | proxies
+atspi-common v0.13.0 | default,wrappers,zbus (*)
+atspi-proxies v0.13.0 | default,wrappers
+atspi-common v0.13.0 | default,wrappers,zbus (*)
+serde v1.0.229 | default,derive,serde_derive,std (*)
+zbus v5.19.0 | async-executor,async-fs,async-io,async-lock,async-process,async-task,blocking (*)
+futures-lite v2.7.0 | alloc,default,fastrand,futures-io,parking,race,std (*)
+serde v1.0.229 | default,derive,serde_derive,std (*)
+tokio v1.54.1 | default,libc,macros,mio,net,rt,socket2,sync,time,tokio-macros
+libc v0.2.191 | default,std
+mio v1.2.5 | net,os-ext,os-poll
+libc v0.2.191 | default,std
+pin-project-lite v0.2.19 | 
+socket2 v0.6.5 | all
+libc v0.2.191 | default,std
+tokio-macros v2.7.2 (proc-macro) | 
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v3.0.10 | clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+tokio-stream v0.1.19 | default,time
+futures-core v0.3.34 | alloc,default,std
+pin-project-lite v0.2.19 | 
+tokio v1.54.1 | default,libc,macros,mio,net,rt,socket2,sync,time,tokio-macros (*)
+zbus v5.19.0 | async-executor,async-fs,async-io,async-lock,async-process,async-task,blocking (*)
+raw-window-handle v0.6.2 | alloc,std
+winit v0.30.13 | ahash,bytemuck,default,memmap2,percent-encoding,rwh_06,sctk,sctk-adwaita,wayland,wayland-backend,wayland-client,wayland-csd-adwaita,wayland-dlopen,wayland-protocols,wayland-protocols-plasma,x11,x11-dl,x11rb
+ahash v0.8.16 | default,getrandom,no-rng,runtime-rng,std
+cfg-if v1.0.5 | 
+getrandom v0.4.4 | 
+cfg-if v1.0.5 | 
+libc v0.2.191 | default,std
+once_cell v1.21.4 | alloc,default,race,std
+zerocopy v0.8.66 | derive,simd,zerocopy-derive (*)
+version_check v0.9.5 | 
+bitflags v2.13.2 | std
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+calloop v0.13.0 | 
+bitflags v2.13.2 | std
+log v0.4.35 | alloc,std
+polling v3.12.0 |  (*)
+rustix v0.38.44 | alloc,default,event,fs,libc-extra-traits,pipe,process,shm,std,system,thread,use-libc-auxv
+bitflags v2.13.2 | std
+linux-raw-sys v0.4.15 | elf,errno,general,ioctl,no_std,prctl,system
+slab v0.4.12 | default,std
+thiserror v1.0.69 | 
+thiserror-impl v1.0.69 (proc-macro) | 
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quote v1.0.47 | default,proc-macro (*)
+syn v2.0.119 | clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit-mut (*)
+cursor-icon v1.2.0 | alloc,default,std
+dpi v0.1.2 | default,std
+libc v0.2.191 | default,std
+memmap2 v0.9.12 |  (*)
+percent-encoding v2.3.2 | alloc,default,std
+raw-window-handle v0.6.2 | alloc,std
+rustix v0.38.44 | alloc,default,event,fs,libc-extra-traits,pipe,process,shm,std,system,thread,use-libc-auxv (*)
+sctk-adwaita v0.10.1 | ab_glyph,memmap2
+ab_glyph v0.2.32 | default,gvar-alloc,std,variable-fonts
+ab_glyph_rasterizer v0.1.10 | default,std
+owned_ttf_parser v0.25.1 | apple-layout,default,glyph-names,gvar-alloc,opentype-layout,std,variable-fonts
+ttf-parser v0.25.1 | apple-layout,core_maths,default,glyph-names,gvar-alloc,no-std-float,opentype-layout,std,variable-fonts (*)
+log v0.4.35 | alloc,std
+memmap2 v0.9.12 |  (*)
+smithay-client-toolkit v0.19.2 | calloop,calloop-wayland-source
+bitflags v2.13.2 | std
+calloop v0.13.0 |  (*)
+calloop-wayland-source v0.3.0 | 
+calloop v0.13.0 |  (*)
+rustix v0.38.44 | alloc,default,event,fs,libc-extra-traits,pipe,process,shm,std,system,thread,use-libc-auxv (*)
+wayland-backend v0.3.17 | client_system,dlopen
+downcast-rs v1.2.1 | default,std
+rustix v1.1.6 | alloc,default,event,fs,net,pipe,process,shm,std,system,time (*)
+scoped-tls v1.0.1 | 
+smallvec v1.16.6 | const_generics,const_new,union
+wayland-sys v0.31.11 | client,dlopen,egl,once_cell (*)
+cc v1.13.0 | 
+find-msvc-tools v0.1.17 | 
+shlex v2.0.1 | default,std
+wayland-client v0.31.15 | 
+bitflags v2.13.2 | std
+rustix v1.1.6 | alloc,default,event,fs,net,pipe,process,shm,std,system,time (*)
+wayland-backend v0.3.17 | client_system,dlopen (*)
+wayland-scanner v0.31.11 (proc-macro) | 
+proc-macro2 v1.0.107 | default,proc-macro (*)
+quick-xml v0.41.0 | default
+memchr v2.8.4 | alloc,default,std
+quote v1.0.47 | default,proc-macro (*)
+cursor-icon v1.2.0 | alloc,default,std
+libc v0.2.191 | default,std
+log v0.4.35 | alloc,std
+memmap2 v0.9.12 |  (*)
+rustix v0.38.44 | alloc,default,event,fs,libc-extra-traits,pipe,process,shm,std,system,thread,use-libc-auxv (*)
+thiserror v1.0.69 |  (*)
+wayland-backend v0.3.17 | client_system,dlopen (*)
+wayland-client v0.31.15 |  (*)
+wayland-csd-frame v0.3.0 | 
+bitflags v2.13.2 | std
+cursor-icon v1.2.0 | alloc,default,std
+wayland-backend v0.3.17 | client_system,dlopen (*)
+wayland-cursor v0.31.14 | 
+rustix v1.1.6 | alloc,default,event,fs,net,pipe,process,shm,std,system,time (*)
+wayland-client v0.31.15 |  (*)
+xcursor v0.3.12 | 
+wayland-protocols v0.32.13 | client,staging,unstable,wayland-client
+bitflags v2.13.2 | std
+wayland-backend v0.3.17 | client_system,dlopen (*)
+wayland-client v0.31.15 |  (*)
+wayland-scanner v0.31.11 (proc-macro) |  (*)
+wayland-protocols-wlr v0.3.12 | client,wayland-client
+bitflags v2.13.2 | std
+wayland-backend v0.3.17 | client_system,dlopen (*)
+wayland-client v0.31.15 |  (*)
+wayland-protocols v0.32.13 | client,staging,unstable,wayland-client (*)
+wayland-scanner v0.31.11 (proc-macro) |  (*)
+wayland-scanner v0.31.11 (proc-macro) |  (*)
+xkeysym v0.2.1 | 
+tiny-skia v0.11.4 | simd,std
+arrayref v0.3.9 | 
+arrayvec v0.7.9 | 
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+cfg-if v1.0.5 | 
+log v0.4.35 | alloc,std
+tiny-skia-path v0.11.4 | std
+arrayref v0.3.9 | 
+bytemuck v1.25.2 | aarch64_simd,bytemuck_derive,derive,extern_crate_alloc,min_const_generics (*)
+strict-num v0.1.1 | approx-eq,default,float-cmp (*)
+smithay-client-toolkit v0.19.2 | calloop,calloop-wayland-source (*)
+smol_str v0.2.2 | default,std
+tracing v0.1.44 | attributes,default,log,std,tracing-attributes (*)
+wayland-backend v0.3.17 | client_system,dlopen (*)
+wayland-client v0.31.15 |  (*)
+wayland-protocols v0.32.13 | client,staging,unstable,wayland-client (*)
+wayland-protocols-plasma v0.3.12 | client,wayland-client
+bitflags v2.13.2 | std
+wayland-backend v0.3.17 | client_system,dlopen (*)
+wayland-client v0.31.15 |  (*)
+wayland-protocols v0.32.13 | client,staging,unstable,wayland-client (*)
+wayland-scanner v0.31.11 (proc-macro) |  (*)
+x11-dl v2.21.0 | 
+libc v0.2.191 | default,std
+once_cell v1.21.4 | alloc,default,race,std
+pkg-config v0.3.34 | 
+x11rb v0.13.2 | allow-unsafe-code,as-raw-xcb-connection,dl-libxcb,libc,libloading,once_cell,randr,render,resource_manager,shape,xfixes,xinput,xkb
+as-raw-xcb-connection v1.0.1 | alloc,default
+gethostname v1.1.0 | 
+rustix v1.1.6 | alloc,default,event,fs,net,pipe,process,shm,std,system,time (*)
+libc v0.2.191 | default,std
+libloading v0.8.9 |  (*)
+once_cell v1.21.4 | alloc,default,race,std
+rustix v1.1.6 | alloc,default,event,fs,net,pipe,process,shm,std,system,time (*)
+x11rb-protocol v0.13.2 | randr,render,resource_manager,shape,std,xfixes,xinput,xkb
+xkbcommon-dl v0.4.2 | x11
+bitflags v2.13.2 | std
+dlib v0.5.3 |  (*)
+log v0.4.35 | alloc,std
+once_cell v1.21.4 | alloc,default,race,std
+xkeysym v0.2.1 | 
+cfg_aliases v0.2.2 | 
+copypasta v0.10.2 | default,smithay-clipboard,wayland,wayland-dlopen,x11,x11-clipboard
+smithay-clipboard v0.7.3 | dlopen
+libc v0.2.191 | default,std
+smithay-client-toolkit v0.20.0 | calloop,calloop-wayland-source
+bitflags v2.13.2 | std
+calloop v0.14.5 | 
+bitflags v2.13.2 | std
+polling v3.12.0 |  (*)
+rustix v1.1.6 | alloc,default,event,fs,net,pipe,process,shm,std,system,time (*)
+tracing v0.1.44 | attributes,default,log,std,tracing-attributes (*)
+calloop-wayland-source v0.4.1 | 
+calloop v0.14.5 |  (*)
+rustix v1.1.6 | alloc,default,event,fs,net,pipe,process,shm,std,system,time (*)
+wayland-backend v0.3.17 | client_system,dlopen (*)
+wayland-client v0.31.15 |  (*)
+cursor-icon v1.2.0 | alloc,default,std
+libc v0.2.191 | default,std
+log v0.4.35 | alloc,std
+memmap2 v0.9.12 |  (*)
+rustix v1.1.6 | alloc,default,event,fs,net,pipe,process,shm,std,system,time (*)
+thiserror v2.0.21 | default,std (*)
+wayland-backend v0.3.17 | client_system,dlopen (*)
+wayland-client v0.31.15 |  (*)
+wayland-csd-frame v0.3.0 |  (*)
+wayland-cursor v0.31.14 |  (*)
+wayland-protocols v0.32.13 | client,staging,unstable,wayland-client (*)
+wayland-protocols-experimental v20250721.0.1 | client,wayland-client
+bitflags v2.13.2 | std
+wayland-backend v0.3.17 | client_system,dlopen (*)
+wayland-client v0.31.15 |  (*)
+wayland-protocols v0.32.13 | client,staging,unstable,wayland-client (*)
+wayland-scanner v0.31.11 (proc-macro) |  (*)
+wayland-protocols-misc v0.3.12 | client,wayland-client
+bitflags v2.13.2 | std
+wayland-backend v0.3.17 | client_system,dlopen (*)
+wayland-client v0.31.15 |  (*)
+wayland-protocols v0.32.13 | client,staging,unstable,wayland-client (*)
+wayland-scanner v0.31.11 (proc-macro) |  (*)
+wayland-protocols-wlr v0.3.12 | client,wayland-client (*)
+wayland-scanner v0.31.11 (proc-macro) |  (*)
+xkeysym v0.2.1 | 
+wayland-backend v0.3.17 | client_system,dlopen (*)
+x11-clipboard v0.9.3 | 
+libc v0.2.191 | default,std
+x11rb v0.13.2 | allow-unsafe-code,as-raw-xcb-connection,dl-libxcb,libc,libloading,once_cell,randr,render,resource_manager,shape,xfixes,xinput,xkb (*)
+imaging v0.0.2 | default,std (*)
+imaging_vello v0.0.3 |  (*)
+imaging_wgpu v0.0.3 |  (*)
+masonry_core v0.5.0 | default (*)
+pollster v0.4.0 | 
+tracing v0.1.44 | attributes,default,log,std,tracing-attributes (*)
+ui-events-winit v0.3.0 | 
+ui-events v0.3.0 | kurbo,std (*)
+winit v0.30.13 | ahash,bytemuck,default,memmap2,percent-encoding,rwh_06,sctk,sctk-adwaita,wayland,wayland-backend,wayland-client,wayland-csd-adwaita,wayland-dlopen,wayland-protocols,wayland-protocols-plasma,x11,x11-dl,x11rb (*)
+wgpu v30.0.2 | default,dx12,gles,metal,parking_lot,std,vulkan,web,webgpu,wgsl (*)
+winit v0.30.13 | ahash,bytemuck,default,memmap2,percent-encoding,rwh_06,sctk,sctk-adwaita,wayland,wayland-backend,wayland-client,wayland-csd-adwaita,wayland-dlopen,wayland-protocols,wayland-protocols-plasma,x11,x11-dl,x11rb (*)

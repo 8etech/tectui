@@ -1,0 +1,16 @@
+MESA-EGL: warning: failed to get driver name for fd -1
+MESA-EGL: warning: MESA-LOADER: failed to retrieve device information
+MESA-EGL: warning: failed to get driver name for fd -1
+TU: error: ../src/freedreno/vulkan/tu_knl.cc:395: failed to open device /dev/dri/renderD128 (VK_ERROR_INCOMPATIBLE_DRIVER)
+MESA: error: ZINK: failed to choose pdev
+MESA-EGL: warning: egl: failed to create dri2 screen
+started TectUI M0 - Hosted
+TU: error: ../src/freedreno/vulkan/tu_knl.cc:395: failed to open device /dev/dri/renderD128 (VK_ERROR_INCOMPATIBLE_DRIVER)
+adapter AdapterInfo { name: "llvmpipe (LLVM 22.1.2, 256 bits)", vendor: 65541, device: 0, device_type: Cpu, device_pci_bus_id: "", driver: "llvmpipe", driver_info: "Mesa 26.2.4-1ubuntu1~26.04.1 (LLVM 22.1.2)", backend: Vulkan, subgroup_min_size: 8, subgroup_max_size: 8, transient_saves_memory: Some(false), limit_bucket: None }
+physical_resize 1060x650
+os_focus true
+redraw 1 elapsed_ms=363 handler_us=11598
+geometry scale=1 viewport=Some(Rect { x0: 166.0, y0: 110.0, x1: 862.0, y1: 642.0 }) [("prompt", Rect { x0: 202.0, y0: 150.0, x1: 650.0, y1: 168.0 }), ("username_input", Rect { x0: 202.0, y0: 196.0, x1: 650.0, y1: 228.0 }), ("remember_check", Rect { x0: 202.0, y0: 262.0, x1: 526.0, y1: 282.0 }), ("connect_button", Rect { x0: 554.0, y0: 256.0, x1: 650.0, y1: 288.0 }), ("status_label", Rect { x0: 202.0, y0: 316.0, x1: 650.0, y1: 334.0 }), ("form", Rect { x0: 186.0, y0: 134.0, x1: 666.0, y1: 454.0 })]
+redraw 2 elapsed_ms=432 handler_us=10277
+os_focus false
+redraw 3 elapsed_ms=1489 handler_us=9176
