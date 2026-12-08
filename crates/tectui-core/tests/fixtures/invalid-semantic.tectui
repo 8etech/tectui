@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "name": "Invalid form",
+  "interface": {
+    "properties": {"username":"string","remember":"bool"},
+    "actions": {"connect":{"arguments":["string"]}}
+  },
+  "resources": {"icon":{"path":"../private.png"}},
+  "extensions": {"org.example":{"required":true,"data":null}},
+  "root": {
+    "id": "main",
+    "type": "Window",
+    "properties": {"icon":"absent"},
+    "children": [{
+      "id":"form",
+      "type":"Column",
+      "layout":{"min_width":10,"max_width":5},
+      "children":[
+        {"id":"form","type":"Label","properties":{"text":true},"bindings":{"text":{"property":"username","mode":"two_way"}}},
+        {"id":"unknown","type":"WebView"},
+        {"id":"button","type":"Button","properties":{"invalid":"field"},"events":{"clicked":{"action":"connect","arguments":[{"property":"remember"},{"event":"missing"}]}}},
+        {"id":"input","type":"TextInput","properties":{"labelled_by":"button"},"bindings":{"value":{"property":"remember"}}},
+        {"id":"check","type":"Checkbox","bindings":{"checked":{"property":"missing"}}},
+        {"id":"nested","type":"Window"},
+        {"id":"label","type":"Label","children":[{"id":"orphan","type":"Button"}]}
+      ]
+    }]
+  }
+}

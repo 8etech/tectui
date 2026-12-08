@@ -1,0 +1,32 @@
+=== standalone ===
+adapter AdapterInfo { name: "NVIDIA GeForce RTX 4090", vendor: 4318, device: 9860, device_type: DiscreteGpu, device_pci_bus_id: "0000:01:00.0", driver: "NVIDIA", driver_info: "621.47", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }
+physical_resize 480x320
+physical_resize 480x320
+physical_resize 720x480
+connect destination=standalone_fixture count=1 utf8=5465637455492065cc8120f09f91a9e2808df09f92bb text="TectUI e\u{301} 👩\u{200d}💻"
+connect destination=standalone_fixture count=2 utf8=5465637455492065cc8120f09f91a9e2808df09f92bb text="TectUI e\u{301} 👩\u{200d}💻"
+connect destination=standalone_fixture count=3 utf8=5465637455492065cc8120f09f91a9e2808df09f92bb text="TectUI e\u{301} 👩\u{200d}💻"
+remember true
+remember false
+=== hosted ===
+adapter AdapterInfo { name: "NVIDIA GeForce RTX 4090", vendor: 4318, device: 9860, device_type: DiscreteGpu, device_pci_bus_id: "0000:01:00.0", driver: "NVIDIA", driver_info: "621.47", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }
+physical_resize 1060x650
+physical_resize 1060x650
+mode preview
+camera zoom=1.25 pan=Vec2 { x: 0.0, y: 0.0 }
+mode design
+design_select point=(709.0, 305.0) key=Some("connect_button")
+mode preview
+connect destination=preview_mock count=1 utf8=5465637455492065cc8120f09f91a9e2808df09f92bb text="TectUI e\u{301} 👩\u{200d}💻"
+connect destination=preview_mock count=2 utf8=5465637455492065cc8120f09f91a9e2808df09f92bb text="TectUI e\u{301} 👩\u{200d}💻"
+connect destination=preview_mock count=3 utf8=5465637455492065cc8120f09f91a9e2808df09f92bb text="TectUI e\u{301} 👩\u{200d}💻"
+remember true
+remember false
+physical_resize 915x550
+physical_resize 850x550
+connect destination=preview_mock count=4 utf8=5465637455492065cc8120f09f91a9e2808df09f92bb text="TectUI e\u{301} 👩\u{200d}💻"
+connect destination=preview_mock count=5 utf8=5465637455492065cc8120f09f91a9e2808df09f92bb text="TectUI e\u{301} 👩\u{200d}💻"
+physical_resize 1060x650
+mode design
+camera zoom=1.25 pan=Vec2 { x: 285.0, y: 0.0 }
+mode preview

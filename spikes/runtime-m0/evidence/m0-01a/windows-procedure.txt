@@ -1,0 +1,35 @@
+mode=standalone dpi=96
+UIA root 'TectUI M0 - Standalone' class='Window Class' bounds=32,40,496,359
+Requested client 720x480 logical, 720x480 physical at DPI 96
+UIA edit name='' help='Username' bounds=69,140,662,18
+UIA Connect bounds=655,193,89,32 checkbox='Remember username'
+PASS standalone UIA Connect is actionable
+idle elapsed_ms=10006 redraw_before=6 redraw_after=6
+PASS standalone Unicode paste, selection, and clipboard copy
+PASS standalone keyboard traversal
+PASS standalone native UIA Invoke dispatch
+PASS standalone keyboard activation
+PASS standalone pointer, keyboard and UIA submit exactly once each
+PASS standalone native procedure
+mode=hosted dpi=96
+UIA root 'TectUI M0 - Hosted' class='Window Class' bounds=32,40,1076,689
+UIA edit name='' help='Username' bounds=262,291,527,22
+UIA Connect bounds=694,357,111,40 checkbox='Remember username'
+PASS hosted UIA Connect is actionable
+PASS Design pointer does not submit
+idle elapsed_ms=10016 redraw_before=12 redraw_after=12
+PASS hosted Unicode paste, selection, and clipboard copy
+PASS hosted keyboard traversal
+PASS hosted native UIA Invoke dispatch
+PASS hosted keyboard activation
+PASS hosted pointer, keyboard and UIA submit exactly once each
+Connect case=zoomed-visible offscreen=False provider_value=False focusable=True bounds=694,357,111,40
+Requested client 915x550 logical, 915x550 physical at DPI 96
+Connect case=zoomed-partial offscreen=False provider_value=False focusable=True bounds=694,357,111,40
+Requested client 850x550 logical, 850x550 physical at DPI 96
+PASS host resize changes clipping while zoomed form layout stays fixed
+Connect case=zoomed-full-clip offscreen=False provider_value=False focusable=True bounds=694,357,111,40
+PASS clipped Connect stays in keyboard navigation and accepts Enter and UIA Invoke
+Requested client 1060x650 logical, 1060x650 physical at DPI 96
+Connect case=zoomed-panned offscreen=False provider_value=False focusable=True bounds=979,357,111,40
+PASS hosted native procedure

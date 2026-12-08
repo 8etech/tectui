@@ -1,0 +1,13 @@
+
+$ <run>\build\debug\tectui-runtime-m0.exe --mode hosted
+platform_backend=windows
+started TectUI M0 - Hosted
+adapter "NVIDIA GeForce RTX 4090" backend=Vulkan driver="NVIDIA"
+physical_resize 1060x650
+physical_resize 1060x650
+redraw 1 elapsed_ms=476 handler_us=3959
+connect_geometry unclipped=Rect { x0: 561.0, y0: 256.0, x1: 650.0, y1: 288.0 } visible=Rect { x0: 561.0, y0: 256.0, x1: 650.0, y1: 288.0 }
+geometry scale=1 viewport=Some(Rect { x0: 166.0, y0: 110.0, x1: 862.0, y1: 642.0 }) [("prompt", Rect { x0: 202.0, y0: 150.0, x1: 650.0, y1: 168.0 }), ("username_input", Rect { x0: 202.0, y0: 196.0, x1: 650.0, y1: 228.0 }), ("remember_check", Rect { x0: 202.0, y0: 262.0, x1: 533.0, y1: 282.0 }), ("connect_button", Rect { x0: 561.0, y0: 256.0, x1: 650.0, y1: 288.0 }), ("status_label", Rect { x0: 202.0, y0: 316.0, x1: 650.0, y1: 334.0 }), ("form", Rect { x0: 186.0, y0: 134.0, x1: 666.0, y1: 454.0 })]
+frame_state mode=design logical=1060x650 physical=1060x650 scale=1 zoom=1 pan=0,0 focus=None actions=0
+redraw 2 elapsed_ms=478 handler_us=2306
+connect_geometry unclipped=Rect { x0: 561.0, y0: 256.0, x1: 650.0, y1: 288.0 } visible=Rect { x0: 561.0, y0: 256.0, x1: 650.0, y1: 288.0 }

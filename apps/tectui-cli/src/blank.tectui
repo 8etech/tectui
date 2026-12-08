@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "name": "Untitled",
+  "root": {
+    "id": "root",
+    "type": "Window"
+  }
+}

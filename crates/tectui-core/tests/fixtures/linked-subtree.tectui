@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "name": "Linked subtree",
+  "root": {
+    "id": "window",
+    "type": "Window",
+    "children": [
+      {
+        "id": "form",
+        "type": "Column",
+        "children": [
+          {"id": "outside", "type": "Label"},
+          {
+            "id": "template",
+            "type": "Column",
+            "children": [
+              {"id": "local", "type": "Label"},
+              {"id": "local_input", "type": "TextInput", "properties": {"labelled_by": "local"}},
+              {"id": "other_input", "type": "TextInput", "properties": {"labelled_by": "outside"}}
+            ]
+          },
+          {"id": "observer", "type": "TextInput", "properties": {"labelled_by": "local"}}
+        ]
+      }
+    ]
+  }
+}

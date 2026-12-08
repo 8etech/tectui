@@ -1,0 +1,32 @@
+
+$ powershell.exe -NoProfile -STA -File <spike>\examples\inspect-uia-probe.ps1 -Exe <run>\build\debug\examples\accesskit_uia.exe -VerifyTransitions
+name='Username' (semantic label association)
+name='' help='Placeholder only' (placeholder only)
+case='Fully visible' offscreen=False provider_value=True bounds=340,373,30,30
+case='Partially clipped' offscreen=False provider_value=True bounds=410,373,40,30
+case='Fully clipped' offscreen=False provider_value=True bounds=460,373,30,30
+PASS transition=1 offscreen=False event_count=0 stable_id=42,1246130,4,0,8,0,0 bounds=460,373,30,30
+PASS transition=2 offscreen=True event_count=1 stable_id=42,1246130,4,0,8,0,0 bounds=460,373,30,30
+PASS transition=3 offscreen=False event_count=2 stable_id=42,1246130,4,0,8,0,0 bounds=460,373,30,30
+PASS transition=4 offscreen=True event_count=3 stable_id=42,1246130,4,0,8,0,0 bounds=505,373,30,30
+PASS transition=5 offscreen=False event_count=4 stable_id=42,1246130,4,0,8,0,0 bounds=460,373,30,30
+PASS transition=6 offscreen=False event_count=4 stable_id=42,1246130,4,0,8,0,0 bounds=460,373,30,30
+PASS exactly four events for the target, zero duplicate or unaffected-node events
+ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+transition 1
+ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+transition 2
+ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+transition 3
+ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+transition 4
+ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+transition 5
+ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+transition 6

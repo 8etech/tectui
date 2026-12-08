@@ -1,0 +1,17 @@
+{
+  "architecture": "AMD64",
+  "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+  "display_variables_present": {
+    "DISPLAY": false,
+    "WAYLAND_DISPLAY": false,
+    "WAYLAND_SOCKET": false
+  },
+  "kernel_release": "10",
+  "os": "Windows",
+  "os_version": "10.0.26300",
+  "platform_requested": "windows",
+  "requested_os_scale_percent": 100,
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)\nbinary: rustc\ncommit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf\ncommit-date: 2026-11-25\nhost: x86_64-pc-windows-msvc\nrelease: 1.100.1\nLLVM version: 23.1.5",
+  "session_type": "",
+  "toolchain_required": "1.100.1"
+}

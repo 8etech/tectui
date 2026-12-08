@@ -1,0 +1,63 @@
+started TectUI M0 - Standalone
+adapter AdapterInfo { name: "NVIDIA GeForce RTX 4090", vendor: 4318, device: 9860, device_type: DiscreteGpu, device_pci_bus_id: "0000:01:00.0", driver: "NVIDIA", driver_info: "621.47", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }
+physical_resize 480x320
+os_focus true
+physical_resize 480x320
+redraw 1 elapsed_ms=440 handler_us=2027
+geometry scale=1 viewport=None [("prompt", Rect { x0: 16.0, y0: 16.0, x1: 464.0, y1: 34.0 }), ("username_input", Rect { x0: 16.0, y0: 62.0, x1: 464.0, y1: 94.0 }), ("remember_check", Rect { x0: 16.0, y0: 128.0, x1: 347.0, y1: 148.0 }), ("connect_button", Rect { x0: 375.0, y0: 122.0, x1: 464.0, y1: 154.0 }), ("status_label", Rect { x0: 16.0, y0: 182.0, x1: 464.0, y1: 200.0 }), ("form", Rect { x0: 0.0, y0: 0.0, x1: 480.0, y1: 320.0 })]
+redraw 2 elapsed_ms=445 handler_us=1539
+os_access InitialTreeRequested
+redraw 3 elapsed_ms=451 handler_us=1283
+redraw 4 elapsed_ms=452 handler_us=939
+physical_resize 720x480
+redraw 5 elapsed_ms=531 handler_us=7658
+geometry scale=1 viewport=None [("prompt", Rect { x0: 16.0, y0: 16.0, x1: 704.0, y1: 34.0 }), ("username_input", Rect { x0: 16.0, y0: 62.0, x1: 704.0, y1: 94.0 }), ("remember_check", Rect { x0: 16.0, y0: 128.0, x1: 587.0, y1: 148.0 }), ("connect_button", Rect { x0: 615.0, y0: 122.0, x1: 704.0, y1: 154.0 }), ("status_label", Rect { x0: 16.0, y0: 182.0, x1: 704.0, y1: 200.0 }), ("form", Rect { x0: 0.0, y0: 0.0, x1: 720.0, y1: 480.0 })]
+redraw 6 elapsed_ms=532 handler_us=898
+os_access ActionRequested(ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #1, data: None })
+redraw 7 elapsed_ms=10598 handler_us=2789
+redraw 8 elapsed_ms=10601 handler_us=2370
+redraw 9 elapsed_ms=10662 handler_us=2966
+redraw 10 elapsed_ms=10665 handler_us=2172
+redraw 11 elapsed_ms=10688 handler_us=2820
+redraw 12 elapsed_ms=10691 handler_us=2029
+redraw 13 elapsed_ms=10715 handler_us=2464
+redraw 14 elapsed_ms=10718 handler_us=2095
+redraw 15 elapsed_ms=10748 handler_us=4673
+redraw 16 elapsed_ms=10751 handler_us=2041
+redraw 17 elapsed_ms=10778 handler_us=2381
+redraw 18 elapsed_ms=10780 handler_us=1991
+redraw 19 elapsed_ms=10822 handler_us=2380
+redraw 20 elapsed_ms=10828 handler_us=5231
+redraw 21 elapsed_ms=10891 handler_us=7127
+redraw 22 elapsed_ms=10897 handler_us=4637
+redraw 23 elapsed_ms=10950 handler_us=6690
+redraw 24 elapsed_ms=10957 handler_us=5766
+redraw 25 elapsed_ms=11072 handler_us=4459
+redraw 26 elapsed_ms=11078 handler_us=5738
+redraw 27 elapsed_ms=11120 handler_us=4312
+redraw 28 elapsed_ms=11127 handler_us=6380
+os_access ActionRequested(ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #7, data: None })
+os_access ActionRequested(ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #7, data: None })
+connect destination=standalone_fixture count=1 utf8=5465637455492065cc8120f09f91a9e2808df09f92bb text="TectUI e\u{301} 👩\u{200d}💻"
+redraw 29 elapsed_ms=11178 handler_us=7057
+os_access ActionRequested(ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #7, data: None })
+redraw 30 elapsed_ms=11184 handler_us=4931
+connect destination=standalone_fixture count=2 utf8=5465637455492065cc8120f09f91a9e2808df09f92bb text="TectUI e\u{301} 👩\u{200d}💻"
+redraw 31 elapsed_ms=11273 handler_us=6886
+redraw 32 elapsed_ms=11278 handler_us=5004
+os_pointer_position 659 138
+os_pointer_button Pressed Left
+redraw 33 elapsed_ms=11343 handler_us=5078
+os_pointer_button Released Left
+connect destination=standalone_fixture count=3 utf8=5465637455492065cc8120f09f91a9e2808df09f92bb text="TectUI e\u{301} 👩\u{200d}💻"
+redraw 34 elapsed_ms=11349 handler_us=4931
+redraw 35 elapsed_ms=11357 handler_us=8121
+os_pointer_position 301 138
+redraw 36 elapsed_ms=11409 handler_us=6737
+os_pointer_button Pressed Left
+redraw 37 elapsed_ms=11415 handler_us=5070
+redraw 38 elapsed_ms=11423 handler_us=7055
+os_pointer_button Released Left
+remember true
+redraw 39 elapsed_ms=11467 handler_us=6154
+redraw 40 elapsed_ms=11474 handler_us=6269

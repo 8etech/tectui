@@ -1,0 +1,54 @@
+Windows desktop
+
+Caption     : Microsoft Windows 11 Pro for Workstations
+BuildNumber : 26300
+
+
+
+DeviceName : \\.\DISPLAY1
+Primary    : False
+Bounds     : {X=-1920,Y=0,Width=1920,Height=1080}
+
+DeviceName : \\.\DISPLAY2
+Primary    : True
+Bounds     : {X=0,Y=0,Width=2560,Height=1440}
+
+
+
+LanguageTag     : 
+InputMethodTips : 
+
+
+rustc 1.100.1 (20ddd0171 2026-11-25)
+cargo 1.100.1 (3acc79c0c 2026-11-05)
+Published versions and licenses (latest non-yanked)
+masonry 0.5.0 Apache-2.0
+masonry_core 0.5.0 Apache-2.0
+masonry_winit 0.5.0 Apache-2.0
+masonry_testing 0.5.0 Apache-2.0
+accesskit 0.25.2 MIT OR Apache-2.0
+accesskit_consumer 0.39.3 MIT OR Apache-2.0
+accesskit_winit 0.34.3 Apache-2.0
+accesskit_windows 0.35.3 MIT OR Apache-2.0
+Upstream main heads, UTC commit dates
+07621435189ae95f8cb0513066d745ef700b1774 2026-12-02T15:41:35Z Bump version to 0.5.0 (#1898)
+6d0a5fef47a2b4a4395b8689eb6db9d35874f7f8 2026-12-06T19:06:16+01:00 chore: release main (#850)
+Main source matches for supported label association and off-screen property
+label search exit=1
+off-screen search exit=1
+Crates.io source provenance
+{
+  "git": {
+    "sha1": "f6fd36d7086ec0bbb434dc39ffe66d000a42c753"
+  },
+  "path_in_vcs": "masonry"
+}
+{
+  "git": {
+    "sha1": "6d0a5fef47a2b4a4395b8689eb6db9d35874f7f8"
+  },
+  "path_in_vcs": "adapters/windows"
+}
+4E35166B63A90F235A70E7DE4510989A66F85D6A480D572F5A4EC8682014A00B
+GetScaleFactorForMonitor: secondary [-1920,0 to 0,1080] 100%, primary [0,0 to 2560,1440] 100%; both calls S_OK.
+Get-WinUserLanguageList in Windows PowerShell: en-US 0409:00000409.

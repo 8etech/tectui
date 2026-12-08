@@ -1,6 +1,6 @@
 # M0-01 Masonry feasibility experiment
 
-This isolated Cargo package runs the same Connection Form in a native window and inside a clipped region of a mock editor. Read the [results](../../docs/planning/M0-01-REPORT.md) and the [licensing policy](../../LICENSES/README.md). The mock shell exists to test one candidate host.
+This isolated Cargo package runs the same Connection Form in a native window and inside a clipped region of a mock editor. Read the [original report](../../docs/planning/M0-01-REPORT.md), the [M0-01A follow-up](../../docs/planning/M0-01A-REPORT.md), and the [licensing policy](../../LICENSES/README.md). The mock shell exists to test one candidate host.
 
 ## Build and run
 
@@ -40,7 +40,21 @@ powershell.exe -NoProfile -STA -File spikes/runtime-m0/native-windows.ps1 -Exe s
 
 For manual checks, start the standalone window at 480×320 and resize it toward 720×480 and the 260×200 minimum. In the hosted window, use the View tab and the Resize form and Toggle zoom buttons. In Design, right-drag to pan and click a widget to select it. Confirm the inspector and selection outline agree. In Preview, click and focus the same mapped control, then type, edit, copy and paste. Only Preview should log a hosted submit. Switch back to Design and verify shell focus and that the form is inert. Try panning a control partly outside the clip and resize the host. In Preview, check that the clipped part is neither painted nor hit.
 
-For genuine IME verification, choose an already configured composition input method. In both modes that accept form input, focus Username, type a sequence that shows a candidate window, move and resize the host, and verify candidate placement near the caret. Commit one sequence and cancel another. Verify exact committed text and the corresponding native `os_ime` preedit/commit trace. Repeat hosted with zoom/pan and a non-unit OS scale. Switch out of Preview while composing and confirm the composition stays out of the shell. Record the input method, OS scale, screenshots if helpful, and observed events. The automated Windows procedure does not activate a composition input method.
+The procedure queries the provider's raw `IsOffscreen` value and UIA's defaulted value separately. It checks visible, partial, full and right-drag panned clipping, then observes whether Tab, Enter and Invoke can still reach the fully clipped widget. See the [upstream reproductions](examples/README.md) for the isolated label proof and the AccessKit-only comparison.
+
+M0-03 extends the provider reproduction with ancestor-only clip changes and supports a disposable two-override candidate. Its run verifies live naming, bounds, and raw off-screen reads and probes UIA notifications. The checked-in package still selects the published graph. [M0-03 native procedures](examples/m0_03/NATIVE-VERIFICATION.md) · [Results](../../docs/planning/M0-03-REPORT.md)
+
+Use the external verification suite for new native Windows, Wayland, X11 and Apple Silicon runs. It adds the descendant-event experiment, pinned preparation, backend checks and a review archive with tester-entered results. [External verification instructions](../../docs/planning/M0-EXTERNAL-VERIFICATION.md)
+
+### Genuine Windows IME
+
+Use an unlocked desktop with Microsoft Japanese IME already configured. Record `Get-WinUserLanguageList`, OS build, monitor scales, and input method. Run each mode with `*> path-to-mode.log` on the Cargo command above. Use physical input for this procedure.
+
+1. Start in standalone at 100% display scale. Tab into Username, type `seed ` in direct input, then use the taskbar input indicator to switch the Japanese IME to Hiragana. Type `nihon` and watch the underlined intermediate text. Use Left or Right to try moving within the composition. Record the native `os_ime` preedit and UI caret.
+2. Press Space to convert, open the candidate list if needed, and choose `日本` using the candidate navigation and Enter. Verify that the candidate window tracks the caret rather than the window origin. Click Connect and verify the local action carries exactly `seed 日本`. Record the selected candidate and the native commit trace.
+3. Start another composition such as `kanji`. Open conversion and cancel it using Escape as needed to clear both the candidate list and the preedit. Verify there is no new committed text and the original value still submits. Capture the observed cancellation events and value.
+4. Repeat in hosted Preview. In Design first use Toggle zoom and right-drag to pan the form. Return to Preview, position the caret within the existing value, and repeat conversion while noting actual candidate-window placement. With another composition active, click Design to transfer focus, then return to Preview. Capture whether the OS commits or cancels during focus transfer, whether the transient preedit clears, and whether the shell receives unintended text or actions. Repeat a focus transfer in standalone by clicking the checkbox while composing.
+5. Repeat both modes on a monitor set to 150% display scale or move between configured 100% and 150% monitors while composing. Retain native preedit/commit/DPI traces, the actual placement relative to the input caret and a captured candidate window if available. Keep the hosted 125% canvas zoom separate from OS scale. Mark any individual check BLOCKED if its physical environment is unavailable.
 
 On Linux use separate native Wayland and X11 sessions. On macOS use a native desktop and an available accessibility client. Run the same pointer, key, clipboard, composition, accessibility action and size checks. Record native dependency requirements like clipboard services, display server and graphics drivers on those systems before claiming support.
 

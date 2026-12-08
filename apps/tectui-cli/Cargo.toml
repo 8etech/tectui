@@ -1,0 +1,20 @@
+[package]
+name = "tectui-cli"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+description = "Local command-line tool for TectUI interface documents"
+publish = false
+# Standalone CLI licensing is pending project-owner approval.
+
+[[bin]]
+name = "tectui"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.157"
+tectui-core = { path = "../../crates/tectui-core", default-features = false, features = ["editing"] }
+
+[dev-dependencies]
+tempfile = "3.27.0"

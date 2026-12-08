@@ -1,0 +1,26 @@
+{
+  "files": {
+    "Cargo.lock": "4e35166b63a90f235a70e7de4510989a66f85d6a480d572f5a4ec8682014a00b",
+    "Cargo.toml": "43eae626fbcf466a2bc4bac68957719cf03eeb5a93ae881eb59e8c8d7d710a4c",
+    "examples/README.md": "71e9cc40b76b23726332a63240c20e9f85904ae51d47344e0b6c2e3e2258b3ed",
+    "examples/accesskit_uia.rs": "0eb40767f25e8b3e39c6f26ea2febfa68557afc363b34b8a16bfa691321b123d",
+    "examples/inspect-uia-probe.ps1": "4e5cad77ddae1b70afb7025904a95b568f7f7d94cc2f6220af6ff17ad85755aa",
+    "examples/m0_03/NATIVE-VERIFICATION.md": "f581a1ed10464c3dfeeb59f80fe85c4073a9035b8875962b7f9611d649ecfa60",
+    "examples/m0_03/build_candidate.py": "593f5a6b93c05e87373d73ecff385f216957f154260c3325e11cc0fee6e0262f",
+    "examples/m0_03/candidate_tests.rs": "c561b5f1723fa02a8ddc3856d22e4d3c77e660d9417f5b73551ce333bd790924",
+    "examples/masonry_username.rs": "ddeeee3549a626d23f9e215927f9bca48673e9cde48cb5a5c388e6232bfdcd84",
+    "examples/try_masonry_label.py": "21b9c7345e878e8bae5ef172933cd506ab70252a2f0e490480bac97dab857334",
+    "examples/uia-events.cs": "8d8b32e20bc2203a942689b5c27be9240e0d1896fc272d0935870114870f739d",
+    "native-windows.ps1": "c5899aad902a4aa6cd6adfc56bcfb690af2046bc88125491009c807d176eff47",
+    "src/canvas.rs": "03467373d75c79044765dcf6f20218965dd04afde6bb5cc49fee4a57abc354e7",
+    "src/form.rs": "965e08afb7b4c81e78367be46f8e04a1e4e2ed4a3d441df1882ccbb8974cc9b6",
+    "src/main.rs": "f2f84264bb53f73d9bcf144646f6ffce144cb384b7b2f99f7dbdc3334d57770e",
+    "src/native.rs": "efad9989acc5a8510d4d2945e019b7a07e83907494014db069a559d3496ed18e",
+    "src/shell.rs": "b9c792495307b5e8ee1d607247230b096d139818146db8ecd143052fa4fa9193",
+    "src/tests.rs": "5be371ebc3d26793c075856550c7f076ae2b64912c76cc13e3de7345fb28e59b",
+    "verification/verify.py": "4c9fac54e0021fbfd88f1c91d74bc26320298fe878bef4ffbbe81f10629aad97"
+  },
+  "git_revision": "58a3bcb74e304b215e672aef9302c0a55554435b",
+  "source_sha256": "71415f7777f17801558ac22f8d81288c6c26be8bd94f7a3923a14eb7c49c4cb7",
+  "spike_has_local_changes": true
+}

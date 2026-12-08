@@ -1,0 +1,26 @@
+{
+  "environment": {
+    "detail": "Host prerequisites detected. Native run evidence is separate",
+    "status": "PASS"
+  },
+  "headless_tests": {
+    "detail": "Locked candidate tests completed, cargo exit 0",
+    "status": "PASS"
+  },
+  "hosted_launch": {
+    "detail": "Process exit 0, expected backend windows, observed ['windows']; frame scales ['1']. Manual checks are separate",
+    "status": "PASS"
+  },
+  "pinned_build": {
+    "detail": "Locked candidate binaries and examples compiled, cargo exit 0",
+    "status": "PASS"
+  },
+  "standalone_launch": {
+    "detail": "Process exit 0, expected backend windows, observed ['windows']; frame scales ['1']. Manual checks are separate",
+    "status": "PASS"
+  },
+  "windows_regressions": {
+    "detail": "Notification probe exit 0, native procedure exit 0, measured DPI ['96', '96'], requested scale 100%. This does not exercise IME",
+    "status": "PASS"
+  }
+}

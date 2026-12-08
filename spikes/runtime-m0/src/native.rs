@@ -14,6 +14,7 @@ use masonry_winit::app::{
 use masonry_winit::winit::application::ApplicationHandler;
 use masonry_winit::winit::event::{DeviceEvent, DeviceId, StartCause, WindowEvent};
 use masonry_winit::winit::event_loop::{ActiveEventLoop, ControlFlow};
+use masonry_winit::winit::raw_window_handle::{HasDisplayHandle, RawDisplayHandle};
 use masonry_winit::winit::window::{Window, WindowId as HandleId};
 
 use crate::canvas::Gesture;
@@ -28,7 +29,11 @@ struct Driver {
 
 impl AppDriver for Driver {
     fn on_wgpu_ready(&mut self, wgpu: &WgpuContext<'_>) {
-        println!("adapter {:?}", wgpu.adapter.get_info());
+        let adapter = wgpu.adapter.get_info();
+        println!(
+            "adapter {:?} backend={:?} driver={:?}",
+            adapter.name, adapter.backend, adapter.driver
+        );
     }
 
     fn on_action(
@@ -89,6 +94,7 @@ struct Runner {
     start: Instant,
     frames: u64,
     geometry: String,
+    frame_state: String,
 }
 
 impl ApplicationHandler<MasonryUserEvent> for Runner {
@@ -136,6 +142,13 @@ impl ApplicationHandler<MasonryUserEvent> for Runner {
                     let cx = canvas.ctx();
                     cx.window_transform().transform_rect_bbox(cx.border_box())
                 });
+                if let Some(clip) = viewport {
+                    let bounds = self.driver.form.bounds(root)[3].1;
+                    println!(
+                        "connect_geometry unclipped={bounds:?} visible={:?}",
+                        bounds.intersect(clip)
+                    );
+                }
                 let geometry = format!(
                     "geometry scale={} viewport={viewport:?} {:?}",
                     root.scale_factor(),
@@ -144,6 +157,34 @@ impl ApplicationHandler<MasonryUserEvent> for Runner {
                 if geometry != self.geometry {
                     println!("{geometry}");
                     self.geometry = geometry;
+                }
+                let physical = root.size();
+                let scale = root.scale_factor();
+                let logical = physical.to_logical::<f64>(scale);
+                let (mode, zoom, pan) = self.driver.shell.as_ref().map_or(
+                    ("standalone", 1.0, masonry::kurbo::Vec2::ZERO),
+                    |shell| {
+                        (
+                            if shell.preview { "preview" } else { "design" },
+                            shell.zoom,
+                            shell.pan,
+                        )
+                    },
+                );
+                let frame_state = format!(
+                    "frame_state mode={mode} logical={}x{} physical={}x{} scale={scale} zoom={zoom} pan={},{} focus={:?} actions={}",
+                    logical.width,
+                    logical.height,
+                    physical.width,
+                    physical.height,
+                    pan.x,
+                    pan.y,
+                    root.focused_widget(),
+                    self.driver.count,
+                );
+                if frame_state != self.frame_state {
+                    println!("{frame_state}");
+                    self.frame_state = frame_state;
                 }
             }
         }
@@ -207,6 +248,14 @@ pub fn run(hosted: bool) -> Result<(), Box<dyn Error>> {
         .with_inner_size(LogicalSize::<f64>::from(size))
         .with_min_inner_size(LogicalSize::<f64>::from(minimum));
     let event_loop = EventLoop::with_user_event().build()?;
+    let backend = match event_loop.display_handle()?.as_raw() {
+        RawDisplayHandle::Windows(_) => "windows",
+        RawDisplayHandle::Wayland(_) => "wayland",
+        RawDisplayHandle::Xlib(_) | RawDisplayHandle::Xcb(_) => "x11",
+        RawDisplayHandle::AppKit(_) => "macos",
+        _ => "other",
+    };
+    println!("platform_backend={backend}");
     let mut runner = Runner {
         state: MasonryState::new::<imaging_vello::VelloRenderer>(
             event_loop.create_proxy(),
@@ -222,6 +271,7 @@ pub fn run(hosted: bool) -> Result<(), Box<dyn Error>> {
         start: Instant::now(),
         frames: 0,
         geometry: String::new(),
+        frame_state: String::new(),
     };
     println!("started {title}");
     event_loop.run_app(&mut runner)?;

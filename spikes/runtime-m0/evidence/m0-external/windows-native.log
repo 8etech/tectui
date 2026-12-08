@@ -1,0 +1,70 @@
+
+$ powershell.exe -NoProfile -STA -File <spike>\native-windows.ps1 -Exe <run>\build\debug\tectui-runtime-m0.exe -EvidenceDirectory <run>\windows-scratch -RequireClipEvents
+mode=standalone dpi=96
+UIA root 'TectUI M0 - Standalone' class='Window Class' bounds=32,40,496,359
+Requested client 720x480 logical, 720x480 physical at DPI 96
+UIA edit name='Username' help='Username' bounds=69,140,662,18
+PASS standalone Edit has the Username accessible name
+UIA Connect bounds=655,193,89,32 checkbox='Remember username'
+PASS standalone UIA Connect is actionable
+idle elapsed_ms=10011 redraw_before=6 redraw_after=6
+PASS standalone Unicode paste, selection, and clipboard copy
+PASS standalone keyboard traversal
+PASS standalone native UIA Invoke dispatch
+PASS standalone keyboard activation
+PASS standalone pointer, keyboard and UIA submit exactly once each
+PASS standalone renamed Edit keeps its UIA runtime ID
+PASS standalone label rename preserves the Edit value
+PASS standalone restored Edit name keeps its UIA runtime ID
+PASS standalone Edit Name Username -> Account name -> Username, retained ID 42,1245832,4,0,2,0,0
+PASS standalone native procedure
+mode=hosted dpi=96
+UIA root 'TectUI M0 - Hosted' class='Window Class' bounds=32,40,1076,689
+Connect case=unzoomed-visible offscreen=False provider_value=True focusable=True bounds=601,327,89,32
+PASS unzoomed-visible raw IsOffscreen = False
+PASS unzoomed-visible provider retains Connect's nonempty full bounds
+PASS unzoomed-visible screen bounds are fully inside the viewport
+Connect case=unzoomed-visible viewport=206,181,696,532 visible=601,327,89,32
+UIA edit name='Username' help='Username' bounds=262,291,527,22
+PASS hosted Edit has the Username accessible name
+UIA Connect bounds=694,357,111,40 checkbox='Remember username'
+PASS hosted UIA Connect is actionable
+PASS Design pointer does not submit
+idle elapsed_ms=10013 redraw_before=12 redraw_after=12
+PASS hosted Unicode paste, selection, and clipboard copy
+PASS hosted keyboard traversal
+PASS hosted native UIA Invoke dispatch
+PASS hosted keyboard activation
+PASS hosted pointer, keyboard and UIA submit exactly once each
+PASS hosted renamed Edit keeps its UIA runtime ID
+PASS hosted label rename preserves the Edit value
+PASS hosted restored Edit name keeps its UIA runtime ID
+PASS hosted Edit Name Username -> Account name -> Username, retained ID 42,21761196,4,0,34,0,0
+Connect case=zoomed-visible offscreen=False provider_value=True focusable=True bounds=694,357,111,40
+PASS zoomed-visible raw IsOffscreen = False
+PASS zoomed-visible provider retains Connect's nonempty full bounds
+PASS zoomed-visible screen bounds are fully inside the viewport
+Connect case=zoomed-visible viewport=206,181,696,532 visible=694,357,111,40
+Requested client 915x550 logical, 915x550 physical at DPI 96
+Connect case=zoomed-partial offscreen=False provider_value=True focusable=True bounds=694,357,111,40
+PASS zoomed-partial raw IsOffscreen = False
+PASS zoomed-partial provider retains Connect's nonempty full bounds
+PASS zoomed-partial screen bounds cross only the viewport edge
+Connect case=zoomed-partial viewport=206,181,551,432 visible=694,357,63,40
+PASS Partial visibility leaves Connect IsOffscreen unchanged
+Requested client 850x550 logical, 850x550 physical at DPI 96
+PASS host resize changes clipping while zoomed form layout stays fixed
+Connect case=zoomed-full-clip offscreen=True provider_value=True focusable=True bounds=694,357,111,40
+PASS zoomed-full-clip raw IsOffscreen = True
+PASS zoomed-full-clip provider retains Connect's nonempty full bounds
+PASS zoomed-full-clip screen bounds lie outside the effective viewport
+Connect case=zoomed-full-clip viewport=206,181,486,432 visible=Empty
+PASS clipped Connect stays in keyboard navigation and accepts Enter and UIA Invoke
+Requested client 1060x650 logical, 1060x650 physical at DPI 96
+PASS Hosted resize emitted exactly two ordered notifications for the same Connect (42,21761196,4,0,40,0,0:False>True;42,21761196,4,0,40,0,0:True>False)
+Connect case=zoomed-panned offscreen=True provider_value=True focusable=True bounds=979,357,111,40
+PASS zoomed-panned raw IsOffscreen = True
+PASS zoomed-panned provider retains Connect's nonempty full bounds
+PASS zoomed-panned screen bounds lie outside the effective viewport
+Connect case=zoomed-panned viewport=206,181,696,532 visible=Empty
+PASS hosted native procedure

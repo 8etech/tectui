@@ -1,0 +1,5 @@
+{ "root":{"type":"Window","id":"w","children":[]},
+  "extensions":{"org.example":{"required":false,"data":{"z":[3,null,true],"a":123456789012345678901234567890,"$serde_json::private::Number":{"value":0.12345678901234567890123456789}}}},
+  "resources":{"icon":{"path":"assets/icon.png"}},
+  "interface":{"properties":{},"actions":{}},
+  "name":"Extension fixture", "version":1 }

@@ -1,0 +1,199 @@
+started TectUI M0 - Hosted
+adapter AdapterInfo { name: "NVIDIA GeForce RTX 4090", vendor: 4318, device: 9860, device_type: DiscreteGpu, device_pci_bus_id: "0000:01:00.0", driver: "NVIDIA", driver_info: "621.47", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }
+physical_resize 1060x650
+os_focus true
+physical_resize 1060x650
+os_access InitialTreeRequested
+os_pointer_position 301 138
+redraw 1 elapsed_ms=522 handler_us=2424
+connect_geometry unclipped=Rect { x0: 561.0, y0: 256.0, x1: 650.0, y1: 288.0 } visible=Rect { x0: 561.0, y0: 256.0, x1: 650.0, y1: 288.0 }
+geometry scale=1 viewport=Some(Rect { x0: 166.0, y0: 110.0, x1: 862.0, y1: 642.0 }) [("prompt", Rect { x0: 202.0, y0: 150.0, x1: 650.0, y1: 168.0 }), ("username_input", Rect { x0: 202.0, y0: 196.0, x1: 650.0, y1: 228.0 }), ("remember_check", Rect { x0: 202.0, y0: 262.0, x1: 533.0, y1: 282.0 }), ("connect_button", Rect { x0: 561.0, y0: 256.0, x1: 650.0, y1: 288.0 }), ("status_label", Rect { x0: 202.0, y0: 316.0, x1: 650.0, y1: 334.0 }), ("form", Rect { x0: 186.0, y0: 134.0, x1: 666.0, y1: 454.0 })]
+redraw 2 elapsed_ms=529 handler_us=1575
+connect_geometry unclipped=Rect { x0: 561.0, y0: 256.0, x1: 650.0, y1: 288.0 } visible=Rect { x0: 561.0, y0: 256.0, x1: 650.0, y1: 288.0 }
+os_access ActionRequested(ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #4, data: None })
+os_access ActionRequested(ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #4, data: None })
+redraw 3 elapsed_ms=548 handler_us=1868
+connect_geometry unclipped=Rect { x0: 561.0, y0: 256.0, x1: 650.0, y1: 288.0 } visible=Rect { x0: 561.0, y0: 256.0, x1: 650.0, y1: 288.0 }
+redraw 4 elapsed_ms=549 handler_us=1000
+connect_geometry unclipped=Rect { x0: 561.0, y0: 256.0, x1: 650.0, y1: 288.0 } visible=Rect { x0: 561.0, y0: 256.0, x1: 650.0, y1: 288.0 }
+os_access ActionRequested(ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #12, data: None })
+os_access ActionRequested(ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #12, data: None })
+camera zoom=1.25 pan=Vec2 { x: 0.0, y: 0.0 }
+os_access ActionRequested(ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None })
+os_access ActionRequested(ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None })
+mode preview
+redraw 5 elapsed_ms=556 handler_us=1808
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+geometry scale=1 viewport=Some(Rect { x0: 166.0, y0: 110.0, x1: 862.0, y1: 642.0 }) [("prompt", Rect { x0: 206.0, y0: 154.0, x1: 766.0, y1: 176.5 }), ("username_input", Rect { x0: 206.0, y0: 211.5, x1: 766.0, y1: 251.5 }), ("remember_check", Rect { x0: 206.0, y0: 294.0, x1: 619.75, y1: 319.0 }), ("connect_button", Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }), ("status_label", Rect { x0: 206.0, y0: 361.5, x1: 766.0, y1: 384.0 }), ("form", Rect { x0: 186.0, y0: 134.0, x1: 786.0, y1: 534.0 })]
+redraw 6 elapsed_ms=560 handler_us=3604
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+os_access ActionRequested(ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #6, data: None })
+os_access ActionRequested(ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #6, data: None })
+mode design
+redraw 7 elapsed_ms=667 handler_us=1705
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+os_pointer_position 709 305
+redraw 8 elapsed_ms=670 handler_us=1234
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+os_pointer_button Pressed Left
+design_select point=(709.0, 305.0) key=Some("connect_button")
+redraw 9 elapsed_ms=715 handler_us=1525
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+os_pointer_button Released Left
+redraw 10 elapsed_ms=717 handler_us=1026
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+os_access ActionRequested(ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None })
+os_access ActionRequested(ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None })
+mode preview
+redraw 11 elapsed_ms=749 handler_us=1811
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 12 elapsed_ms=751 handler_us=1071
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+os_access ActionRequested(ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #33, data: None })
+redraw 13 elapsed_ms=10870 handler_us=3178
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 14 elapsed_ms=10874 handler_us=2684
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 15 elapsed_ms=10937 handler_us=5617
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 16 elapsed_ms=10940 handler_us=2505
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 17 elapsed_ms=10964 handler_us=2797
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 18 elapsed_ms=10968 handler_us=2533
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 19 elapsed_ms=10999 handler_us=6150
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 20 elapsed_ms=11002 handler_us=2584
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 21 elapsed_ms=11029 handler_us=4620
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 22 elapsed_ms=11036 handler_us=5305
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 23 elapsed_ms=11059 handler_us=2857
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 24 elapsed_ms=11063 handler_us=3444
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 25 elapsed_ms=11105 handler_us=2818
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 26 elapsed_ms=11109 handler_us=2467
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 27 elapsed_ms=11174 handler_us=6218
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 28 elapsed_ms=11188 handler_us=4694
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 29 elapsed_ms=11233 handler_us=4957
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 30 elapsed_ms=11239 handler_us=4598
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 31 elapsed_ms=11356 handler_us=6774
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 32 elapsed_ms=11361 handler_us=4636
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 33 elapsed_ms=11390 handler_us=4877
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 34 elapsed_ms=11401 handler_us=9741
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+os_access ActionRequested(ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #39, data: None })
+os_access ActionRequested(ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #39, data: None })
+connect destination=preview_mock count=1 utf8=5465637455492065cc8120f09f91a9e2808df09f92bb text="TectUI e\u{301} 👩\u{200d}💻"
+redraw 35 elapsed_ms=11443 handler_us=6819
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 36 elapsed_ms=11450 handler_us=6347
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+os_access ActionRequested(ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #39, data: None })
+connect destination=preview_mock count=2 utf8=5465637455492065cc8120f09f91a9e2808df09f92bb text="TectUI e\u{301} 👩\u{200d}💻"
+redraw 37 elapsed_ms=11520 handler_us=9522
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 38 elapsed_ms=11526 handler_us=5140
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+os_pointer_button Pressed Left
+redraw 39 elapsed_ms=11551 handler_us=6470
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+os_pointer_button Released Left
+connect destination=preview_mock count=3 utf8=5465637455492065cc8120f09f91a9e2808df09f92bb text="TectUI e\u{301} 👩\u{200d}💻"
+redraw 40 elapsed_ms=11558 handler_us=5285
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 41 elapsed_ms=11566 handler_us=7900
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+os_pointer_position 411 306
+redraw 42 elapsed_ms=11632 handler_us=6134
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+os_pointer_button Pressed Left
+redraw 43 elapsed_ms=11639 handler_us=5380
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 44 elapsed_ms=11647 handler_us=7467
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+os_pointer_button Released Left
+remember true
+redraw 45 elapsed_ms=11707 handler_us=5517
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 46 elapsed_ms=11715 handler_us=7868
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+physical_resize 915x550
+redraw 47 elapsed_ms=11760 handler_us=13642
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 717.0, y1: 326.5 }
+geometry scale=1 viewport=Some(Rect { x0: 166.0, y0: 110.0, x1: 717.0, y1: 542.0 }) [("prompt", Rect { x0: 206.0, y0: 154.0, x1: 766.0, y1: 176.5 }), ("username_input", Rect { x0: 206.0, y0: 211.5, x1: 766.0, y1: 251.5 }), ("remember_check", Rect { x0: 206.0, y0: 294.0, x1: 619.75, y1: 319.0 }), ("connect_button", Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }), ("status_label", Rect { x0: 206.0, y0: 361.5, x1: 766.0, y1: 384.0 }), ("form", Rect { x0: 186.0, y0: 134.0, x1: 786.0, y1: 534.0 })]
+redraw 48 elapsed_ms=11768 handler_us=6974
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 717.0, y1: 326.5 }
+physical_resize 850x550
+redraw 49 elapsed_ms=11858 handler_us=13851
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 654.75, y1: 326.5 }
+geometry scale=1 viewport=Some(Rect { x0: 166.0, y0: 110.0, x1: 652.0, y1: 542.0 }) [("prompt", Rect { x0: 206.0, y0: 154.0, x1: 766.0, y1: 176.5 }), ("username_input", Rect { x0: 206.0, y0: 211.5, x1: 766.0, y1: 251.5 }), ("remember_check", Rect { x0: 206.0, y0: 294.0, x1: 619.75, y1: 319.0 }), ("connect_button", Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }), ("status_label", Rect { x0: 206.0, y0: 361.5, x1: 766.0, y1: 384.0 }), ("form", Rect { x0: 186.0, y0: 134.0, x1: 786.0, y1: 534.0 })]
+redraw 50 elapsed_ms=11868 handler_us=8383
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 654.75, y1: 326.5 }
+os_access ActionRequested(ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #37, data: None })
+redraw 51 elapsed_ms=11896 handler_us=7313
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 654.75, y1: 326.5 }
+redraw 52 elapsed_ms=11902 handler_us=5145
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 654.75, y1: 326.5 }
+redraw 53 elapsed_ms=11972 handler_us=5532
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 654.75, y1: 326.5 }
+redraw 54 elapsed_ms=11988 handler_us=6392
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 654.75, y1: 326.5 }
+connect destination=preview_mock count=4 utf8=5465637455492065cc8120f09f91a9e2808df09f92bb text="TectUI e\u{301} 👩\u{200d}💻"
+redraw 55 elapsed_ms=12020 handler_us=6479
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 654.75, y1: 326.5 }
+redraw 56 elapsed_ms=12026 handler_us=5304
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 654.75, y1: 326.5 }
+os_access ActionRequested(ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #39, data: None })
+os_access ActionRequested(ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #39, data: None })
+connect destination=preview_mock count=5 utf8=5465637455492065cc8120f09f91a9e2808df09f92bb text="TectUI e\u{301} 👩\u{200d}💻"
+redraw 57 elapsed_ms=12038 handler_us=6364
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 654.75, y1: 326.5 }
+redraw 58 elapsed_ms=12044 handler_us=5072
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 654.75, y1: 326.5 }
+physical_resize 1060x650
+redraw 59 elapsed_ms=12064 handler_us=16751
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+geometry scale=1 viewport=Some(Rect { x0: 166.0, y0: 110.0, x1: 862.0, y1: 642.0 }) [("prompt", Rect { x0: 206.0, y0: 154.0, x1: 766.0, y1: 176.5 }), ("username_input", Rect { x0: 206.0, y0: 211.5, x1: 766.0, y1: 251.5 }), ("remember_check", Rect { x0: 206.0, y0: 294.0, x1: 619.75, y1: 319.0 }), ("connect_button", Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }), ("status_label", Rect { x0: 206.0, y0: 361.5, x1: 766.0, y1: 384.0 }), ("form", Rect { x0: 186.0, y0: 134.0, x1: 786.0, y1: 534.0 })]
+redraw 60 elapsed_ms=12070 handler_us=5139
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+os_access ActionRequested(ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #6, data: None })
+os_access ActionRequested(ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #6, data: None })
+mode design
+redraw 61 elapsed_ms=12088 handler_us=5532
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 62 elapsed_ms=12096 handler_us=6928
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+os_pointer_position 235 215
+os_pointer_button Pressed Right
+redraw 63 elapsed_ms=12184 handler_us=6686
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+redraw 64 elapsed_ms=12190 handler_us=5255
+connect_geometry unclipped=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 } visible=Rect { x0: 654.75, y0: 286.5, x1: 766.0, y1: 326.5 }
+os_pointer_position 520 215
+camera zoom=1.25 pan=Vec2 { x: 285.0, y: 0.0 }
+redraw 65 elapsed_ms=12200 handler_us=8346
+connect_geometry unclipped=Rect { x0: 939.75, y0: 286.5, x1: 1051.0, y1: 326.5 } visible=Rect { x0: 939.75, y0: 286.5, x1: 939.75, y1: 326.5 }
+geometry scale=1 viewport=Some(Rect { x0: 166.0, y0: 110.0, x1: 862.0, y1: 642.0 }) [("prompt", Rect { x0: 491.0, y0: 154.0, x1: 1051.0, y1: 176.5 }), ("username_input", Rect { x0: 491.0, y0: 211.5, x1: 1051.0, y1: 251.5 }), ("remember_check", Rect { x0: 491.0, y0: 294.0, x1: 904.75, y1: 319.0 }), ("connect_button", Rect { x0: 939.75, y0: 286.5, x1: 1051.0, y1: 326.5 }), ("status_label", Rect { x0: 491.0, y0: 361.5, x1: 1051.0, y1: 384.0 }), ("form", Rect { x0: 471.0, y0: 134.0, x1: 1071.0, y1: 534.0 })]
+redraw 66 elapsed_ms=12206 handler_us=5579
+connect_geometry unclipped=Rect { x0: 939.75, y0: 286.5, x1: 1051.0, y1: 326.5 } visible=Rect { x0: 939.75, y0: 286.5, x1: 939.75, y1: 326.5 }
+os_pointer_button Released Right
+os_access ActionRequested(ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None })
+os_access ActionRequested(ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None })
+mode preview
+redraw 67 elapsed_ms=12239 handler_us=7962
+connect_geometry unclipped=Rect { x0: 939.75, y0: 286.5, x1: 1051.0, y1: 326.5 } visible=Rect { x0: 939.75, y0: 286.5, x1: 939.75, y1: 326.5 }
+redraw 68 elapsed_ms=12248 handler_us=7686
+connect_geometry unclipped=Rect { x0: 939.75, y0: 286.5, x1: 1051.0, y1: 326.5 } visible=Rect { x0: 939.75, y0: 286.5, x1: 939.75, y1: 326.5 }

@@ -2,10 +2,17 @@
 param(
     [Parameter(Mandatory)][string]$Exe,
     [Parameter(Mandatory)][string]$EvidenceDirectory,
-    [ValidateSet('standalone','hosted')][string[]]$Modes = @('standalone','hosted')
+    [ValidateSet('standalone','hosted')][string[]]$Modes = @('standalone','hosted'),
+    [switch]$RequireUsername,
+    [switch]$RequireM003,
+    [switch]$RequireClipEvents
 )
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes, System.Windows.Forms, System.Drawing
+if ($RequireClipEvents) {
+    $RequireM003 = $true
+    Add-Type -ReferencedAssemblies UIAutomationClient, UIAutomationTypes -Path (Join-Path $PSScriptRoot 'examples/uia-events.cs')
+}
 Add-Type @'
 using System;
 using System.Runtime.InteropServices;
@@ -76,7 +83,7 @@ function Invoke-Control($Element) {
     $Element.GetCurrentPattern([Windows.Automation.InvokePattern]::Pattern).Invoke()
 }
 
-function Click-Point($Point, $Window, [string]$Log) {
+function Move-Point($Point, $Window, [string]$Log) {
     [void][M0Window]::SetForegroundWindow($Window)
     Wait-Observation 'fixture covers the target point' { [M0Window]::RootAt([int]$Point.X, [int]$Point.Y) -eq $Window } | Out-Null
     $desktop = [Windows.Forms.SystemInformation]::VirtualScreen
@@ -93,6 +100,10 @@ function Click-Point($Point, $Window, [string]$Log) {
             [Math]::Abs([double]$match.Groups[2].Value + $origin.Y - $Point.Y) -le 6
         }
     } 10 | Out-Null
+}
+
+function Click-Point($Point, $Window, [string]$Log) {
+    Move-Point $Point $Window $Log
     $pressed = @(Select-String -Path $Log -Pattern '^os_pointer_button Pressed Left').Count
     [M0Window]::mouse_event(2, 0, 0, 0, [UIntPtr]::Zero)
     try {
@@ -136,6 +147,31 @@ function Read-Geometry([string]$Log) {
     }
 }
 
+function Read-ConnectUia($Root, [string]$Case) {
+    $button = Find-Control $Root 'Connect' ([Windows.Automation.ControlType]::Button)
+    if (!$button) { throw "Connect missing from UIA in $Case" }
+    $property = $button.GetCurrentPropertyValue([Windows.Automation.AutomationElement]::IsOffscreenProperty, $true)
+    $provided = ![object]::ReferenceEquals($property, [Windows.Automation.AutomationElement]::NotSupported)
+    Note "Connect case=$Case offscreen=$($button.Current.IsOffscreen) provider_value=$provided focusable=$($button.Current.IsKeyboardFocusable) bounds=$($button.Current.BoundingRectangle)"
+    if ($RequireM003) {
+        $viewport = (Find-Control $Root 'Form viewport').Current.BoundingRectangle
+        $full = $button.Current.BoundingRectangle
+        $visible = [Windows.Rect]::Intersect($full, $viewport)
+        $offscreen = $Case -in @('zoomed-full-clip', 'zoomed-panned')
+        Check ($provided -and $property -is [bool] -and $property -eq $offscreen) "$Case raw IsOffscreen = $offscreen"
+        Check ($full.Width -gt 0 -and $full.Height -gt 0) "$Case provider retains Connect's nonempty full bounds"
+        if ($Case -eq 'zoomed-partial') {
+            Check (!$visible.IsEmpty -and $visible.Width -gt 0 -and $visible.Width -lt $full.Width) "$Case screen bounds cross only the viewport edge"
+        } elseif ($offscreen) {
+            Check ($visible.IsEmpty -or $visible.Width -eq 0 -or $visible.Height -eq 0) "$Case screen bounds lie outside the effective viewport"
+        } else {
+            Check ($viewport.Contains($full)) "$Case screen bounds are fully inside the viewport"
+        }
+        Note "Connect case=$Case viewport=$viewport visible=$visible"
+    }
+    return $button
+}
+
 function Idle-Sample([string]$Log) {
     $before = @(Get-Content -LiteralPath $Log | Where-Object { $_ -match '^redraw ' }).Count
     $clock = [Diagnostics.Stopwatch]::StartNew()
@@ -164,6 +200,8 @@ function Test-Mode([string]$Mode) {
     $log = Join-Path $evidence "$Mode.log"
     $errorLog = Join-Path $evidence "$Mode.stderr.log"
     $process = Start-Process -FilePath $exePath -ArgumentList '--mode', $Mode -PassThru -RedirectStandardOutput $log -RedirectStandardError $errorLog -WindowStyle Hidden
+    $changes = $null
+    $eventTarget = $null
     try {
         $title = if ($Mode -eq 'hosted') { 'TectUI M0 - Hosted' } else { 'TectUI M0 - Standalone' }
         $hwnd = Wait-Observation "$Mode window" {
@@ -186,8 +224,13 @@ function Test-Mode([string]$Mode) {
         if ($Mode -eq 'hosted') {
             $preview = Wait-Observation 'Preview ribbon control' { Find-Control $root 'Preview' }
             Invoke-Control (Find-Control $root 'View')
+            if ($RequireM003) {
+                Invoke-Control $preview
+                Wait-Observation 'unzoomed Connect' { Find-Control $root 'Connect' } | Out-Null
+                Read-ConnectUia $root 'unzoomed-visible' | Out-Null
+            }
             Invoke-Control (Find-Control $root 'Toggle zoom')
-            Invoke-Control $preview
+            if (!$RequireM003) { Invoke-Control $preview }
         } else {
             Native-Size $hwnd 720 480 | Out-Null
         }
@@ -199,6 +242,9 @@ function Test-Mode([string]$Mode) {
         $edit = Wait-Observation 'native UIA edit' { Find-Control $root '' $editRole }
         $remember = Wait-Observation 'native UIA checkbox' { Find-Control $root 'Remember username' $checkRole }
         Note "UIA edit name='$($edit.Current.Name)' help='$($edit.Current.HelpText)' bounds=$($edit.Current.BoundingRectangle)"
+        if ($RequireUsername -or $RequireM003) {
+            Check ($edit.Current.Name -ceq 'Username') "$Mode Edit has the Username accessible name"
+        }
         Note "UIA Connect bounds=$($connect.Current.BoundingRectangle) checkbox='$($remember.Current.Name)'"
         Check $connect.Current.IsEnabled "$Mode UIA Connect is actionable"
 
@@ -257,9 +303,41 @@ function Test-Mode([string]$Mode) {
         Check (@(Select-String -Path $log -Pattern '^connect ').Count -eq 3) "$Mode pointer, keyboard and UIA submit exactly once each"
         Click-Point (Center $remember) $hwnd $log
         Wait-Observation 'native checkbox event' { Select-String -Path $log -Pattern '^remember true' -Quiet } | Out-Null
+        if ($RequireM003) {
+            $runtimeId = $edit.GetRuntimeId() -join ','
+            $renamed = Wait-Observation 'editable control resolves the renamed label' {
+                Find-Control $root 'Account name' $editRole
+            }
+            Check (($renamed.GetRuntimeId() -join ',') -eq $runtimeId) "$Mode renamed Edit keeps its UIA runtime ID"
+            Check ($valuePattern.Current.Value -ceq $fixture) "$Mode label rename preserves the Edit value"
+            Click-Point (Center $remember) $hwnd $log
+            Wait-Observation 'native checkbox restores label' { Select-String -Path $log -Pattern '^remember false' -Quiet } | Out-Null
+            $restoredName = Wait-Observation 'editable control resolves the restored label' {
+                Find-Control $root 'Username' $editRole
+            }
+            Check (($restoredName.GetRuntimeId() -join ',') -eq $runtimeId) "$Mode restored Edit name keeps its UIA runtime ID"
+            Note "PASS $Mode Edit Name Username -> Account name -> Username, retained ID $runtimeId"
+        }
         Save-Window $hwnd (Join-Path $evidence "$Mode.png")
         if ($Mode -eq 'hosted') {
+            Read-ConnectUia $root 'zoomed-visible' | Out-Null
+            if ($RequireClipEvents) {
+                $changes = New-Object ProbeChanges
+                [Windows.Automation.Automation]::AddAutomationPropertyChangedEventHandler(
+                    $connect, [Windows.Automation.TreeScope]::Element, $changes.Handler,
+                    @([Windows.Automation.AutomationElement]::IsOffscreenProperty))
+                $eventTarget = $connect
+                $connectId = $connect.GetRuntimeId() -join ','
+            }
             $before = Read-Geometry $log
+            $partial = Native-Size $hwnd 915 550
+            Wait-Observation 'partially clipped layout' {
+                $geometry = Read-Geometry $log
+                if ($geometry -and $geometry.Viewport -ne $before.Viewport -and
+                    (Select-String -Path $log -Pattern "^physical_resize $partial$" -Quiet)) { $geometry }
+            } | Out-Null
+            Read-ConnectUia $root 'zoomed-partial' | Out-Null
+            if ($RequireClipEvents) { Check ($changes.Offscreen -eq 0) 'Partial visibility leaves Connect IsOffscreen unchanged' }
             $physical = Native-Size $hwnd 850 550
             Wait-Observation 'host client resized' { Select-String -Path $log -Pattern "^physical_resize $physical$" -Quiet } | Out-Null
             $after = Wait-Observation 'resized viewport laid out' {
@@ -267,19 +345,62 @@ function Test-Mode([string]$Mode) {
                 if ($geometry -and $geometry.Viewport -ne $before.Viewport) { $geometry }
             }
             Check ($after.Form -eq $before.Form) 'host resize changes clipping while zoomed form layout stays fixed'
-            $clipped = Find-Control $root 'Connect' $buttonRole
-            if ($clipped) {
-                Note "clipped Connect UIA offscreen=$($clipped.Current.IsOffscreen) bounds=$($clipped.Current.BoundingRectangle)"
-            } else {
-                Note 'clipped Connect absent from queried UIA descendants'
+            $clipped = Read-ConnectUia $root 'zoomed-full-clip'
+            if ($RequireClipEvents) {
+                Wait-Observation 'Connect off-screen notification after viewport resize' { $changes.Offscreen -ge 1 } | Out-Null
             }
             Save-Window $hwnd (Join-Path $evidence 'hosted-clipped.png')
+            $remember.SetFocus()
+            Wait-Observation 'checkbox has native focus after resize' { $remember.Current.HasKeyboardFocus } | Out-Null
+            Key '{TAB}' $hwnd
+            Wait-Observation 'clipped Connect remains in keyboard navigation' { $clipped.Current.HasKeyboardFocus } | Out-Null
+            Key '{ENTER}' $hwnd
+            Wait-Observation 'clipped Connect remains keyboard operable' { Select-String -Path $log -Pattern "^connect .*count=4 utf8=$fixtureHex " -Quiet } | Out-Null
+            Invoke-Control $clipped
+            Wait-Observation 'clipped Connect remains programmatically operable' { Select-String -Path $log -Pattern "^connect .*count=5 utf8=$fixtureHex " -Quiet } | Out-Null
+            Note 'PASS clipped Connect stays in keyboard navigation and accepts Enter and UIA Invoke'
+            $restored = Native-Size $hwnd 1060 650
+            Wait-Observation 'host restored before pan' {
+                $last = Select-String -Path $log -Pattern '^physical_resize ' | Select-Object -Last 1
+                $last.Line -eq "physical_resize $restored"
+            } | Out-Null
+            if ($RequireClipEvents) {
+                Wait-Observation 'Connect back on-screen notification after viewport restore' { $changes.Offscreen -ge 2 } | Out-Null
+                $expected = "$($connectId):False>True;$($connectId):True>False"
+                $observed = $changes.Visibility.ToArray() -join ';'
+                Check ($observed -ceq $expected) "Hosted resize emitted exactly two ordered notifications for the same Connect ($observed)"
+                [Windows.Automation.Automation]::RemoveAutomationPropertyChangedEventHandler($eventTarget, $changes.Handler)
+                $eventTarget = $null
+            }
+            $region = (Find-Control $root 'Form viewport').Current.BoundingRectangle
             $design = Find-Control $root 'Design'
             Invoke-Control $design
             Wait-Observation 'Design recovers focus' { $design.Current.HasKeyboardFocus } | Out-Null
+            $start = [Drawing.Point]::new([int]($region.Left + $region.Width * 0.10), [int]($region.Top + $region.Height * 0.20))
+            $end = [Drawing.Point]::new([int]($region.Left + $region.Width * 0.51), $start.Y)
+            Move-Point $start $hwnd $log
+            $pressed = @(Select-String -Path $log -Pattern '^os_pointer_button Pressed Right').Count
+            [M0Window]::mouse_event(8, 0, 0, 0, [UIntPtr]::Zero)
+            try {
+                Wait-Observation 'native right-button capture' {
+                    @(Select-String -Path $log -Pattern '^os_pointer_button Pressed Right').Count -gt $pressed
+                } | Out-Null
+                Move-Point $end $hwnd $log
+                Wait-Observation 'Design camera pans' {
+                    Select-String -Path $log -Pattern '^camera zoom=1.25 pan=Vec2 \{ x: [1-9]' -Quiet
+                } | Out-Null
+            } finally {
+                [M0Window]::mouse_event(16, 0, 0, 0, [UIntPtr]::Zero)
+            }
+            Invoke-Control (Find-Control $root 'Preview')
+            Wait-Observation 'panned Preview publishes Connect' { Find-Control $root 'Connect' $buttonRole } | Out-Null
+            Read-ConnectUia $root 'zoomed-panned' | Out-Null
         }
         Note "PASS $Mode native procedure"
     } finally {
+        if ($eventTarget) {
+            [Windows.Automation.Automation]::RemoveAutomationPropertyChangedEventHandler($eventTarget, $changes.Handler)
+        }
         if (!$process.HasExited -and $hwnd) {
             [void]$process.CloseMainWindow()
         }

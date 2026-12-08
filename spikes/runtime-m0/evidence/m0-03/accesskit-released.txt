@@ -1,0 +1,8 @@
+name='Username' (semantic label association)
+name='' help='Placeholder only' (placeholder only)
+case='Fully visible' offscreen=False provider_value=False bounds=314,347,30,30
+case='Partially clipped' offscreen=False provider_value=False bounds=384,347,40,30
+case='Fully clipped' offscreen=False provider_value=False bounds=434,347,30,30
+ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+ancestor_clip right=180

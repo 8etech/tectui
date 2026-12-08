@@ -1,0 +1,2 @@
+*.tectui text eol=lf
+crates/tectui-core/tests/fixtures/invalid-utf8.bin -text

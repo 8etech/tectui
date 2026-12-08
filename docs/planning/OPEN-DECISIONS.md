@@ -1,6 +1,6 @@
 # Open architecture decisions
 
-All entries are **open**. Defaults below are proposals. Create ADRs using the [decision register and template](../adr/README.md) after the relevant evidence exists. The maintainer decides foundational changes and licensing or publication matters.
+The table records proposals and remaining decision gates. See the evidence updates below it for implemented choices. Create ADRs using the [decision register and template](../adr/README.md) after the relevant evidence exists. The maintainer decides foundational changes and licensing or publication matters.
 
 | Topic and decision point | Proposed default and alternatives | Evidence and approval |
 | --- | --- | --- |
@@ -24,4 +24,16 @@ All entries are **open**. Defaults below are proposals. Create ADRs using the [d
 - **Bindings and roadmap.** Specify commit and IME timing, ownership, event order, initialization, safe UI-thread updates and close behavior. Clarify when code generation lands and how dynamic contract evidence supports it.
 - **CLI and acceptance.** Clarify binding versus event mapping, version machine output, document actual command support and backend limitations, and map claims to native evidence.
 
-The [M0-01 result](M0-01-REPORT.md) narrows D01 and D02 to a plausible same-tree Masonry path on Windows. Keep D01–D03 open while verifying real IME, text naming, clipped native accessibility state and additional native platforms. Update the decision register only after the owner reviews follow-up evidence.
+The [M0-01 result](M0-01-REPORT.md) narrows D01 and D02 to a plausible same-tree Masonry path on Windows. [M0-01A](M0-01A-REPORT.md) reproduced the accessible-name correction with a temporary label relation and localized the clipped off-screen issue to the AccessKit Windows provider. Keep D01–D03 open while establishing supported upstream paths, real IME, and independent native platform evidence.
+
+[M0-02](M0-02-REPORT.md) records the provisional preference in [ADR 002](../adr/002-runtime-foundation.md), the proposed host in [ADR 003](../adr/003-preview-hosting.md), and the proposed dependency policy in [ADR 004](../adr/004-dependency-containment.md). Final foundation acceptance is still open.
+
+[M1-01](M1-01-REPORT.md) verified the portable part of D03 with a single crate and Rust 1.94 floor. The implemented [V1 decision](../adr/005-document-v1.md) records source choices for D04, the headless registry and authored layout fields for D06, declarations and type checks for D07, and parser limits and lexical path validation for D09. Future migrations, runtime layout and binding execution, and actual asset containment and decoding remain open.
+
+[M1-02](M1-02-REPORT.md) records the core D05 choices for strict transaction commits, snapshot history, exact-byte conflicts, create-only Save As and filesystem guarantees. It also records D04's duplicate ID generation. Draft presentation, conflict resolution in Studio, stronger concurrent-writer guarantees and crash durability remain open. [Editing and persistence decision](../adr/006-editing-and-persistence.md)
+
+[M1-03](M1-03-REPORT.md) resolves D10's read-first CLI syntax, JSON envelope and exit behavior. The public schema export, edits, runtime harness and packaging remain open. D11 still requires owner approval of the proposed MPL-2.0 designation for the standalone CLI. [CLI source contract decision](../adr/007-cli-source-contract.md)
+
+[M0-03](M0-03-REPORT.md) adds Windows evidence for D01–D03. Live Name updates and clipping reads work in an isolated graph. An ancestor-only clip change still lacks descendant UIA notifications. D01 and D02 remain open pending a supported dependency path, real composition, native scale checks and independent desktops. D03 retains the verified portable boundary and leaves production native pins and target coverage open. [Native gate register](M0-03-REPORT.md#9-outstanding-blocker-register)
+
+The [external verification follow-up](M0-EXTERNAL-VERIFICATION.md#blocker-register) demonstrates a targeted correction for the Windows descendant notification gap. It supplies a pinned build, native checklist and archive workflow for the remaining D01–D03 evidence. The correction stays experimental and the foundation decision remains open.

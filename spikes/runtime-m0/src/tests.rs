@@ -251,3 +251,100 @@ fn focus_text_selection_and_accessibility_survive_an_unrelated_update() {
         harness.get_widget(form.connect).id()
     );
 }
+
+#[test]
+fn clipped_accessibility_keeps_semantics_and_distinguishes_visible_geometry() {
+    let form = Form::new();
+    let mut shell = Shell::new();
+    let mut harness = TestHarness::create_with(
+        default_property_set(),
+        shell.build(&form),
+        TestHarnessParams::default()
+            .with_size((1080, 650))
+            .with_scale(1.5),
+    );
+    shell.set_mode(harness.render_root(), true);
+    let clip = harness.get_widget(shell.canvas);
+    let clip = clip
+        .ctx()
+        .window_transform()
+        .transform_rect_bbox(clip.ctx().border_box());
+    let id = harness.get_widget(form.connect).id();
+
+    harness.edit_widget(shell.canvas, |mut canvas| {
+        Canvas::set_camera(&mut canvas, 1.25, Vec2::ZERO);
+    });
+    let zoomed = form.bounds(harness.render_root())[3].1;
+    let cases = [
+        (1.0, 0.0, 1.0),
+        (1.25, 0.0, 1.0),
+        (1.25, clip.x1 - zoomed.center().x, 0.5),
+        (1.25, clip.x1 - zoomed.x0 + 12.0, 0.0),
+    ];
+    for (zoom, pan, visible_fraction) in cases {
+        harness.edit_widget(shell.canvas, |mut canvas| {
+            Canvas::set_camera(&mut canvas, zoom, Vec2::new(pan, 0.0));
+        });
+        harness.redraw();
+        assert!(harness.access_node(shell.canvas).unwrap().clips_children());
+        let connect = harness.access_node(form.connect).unwrap();
+        let a11y = connect.bounding_box().unwrap();
+        let (_, full) = form.bounds(harness.render_root())[3];
+        let visible = full.intersect(clip);
+        close_rect(
+            Rect::new(a11y.x0, a11y.y0, a11y.x1, a11y.y1),
+            masonry::kurbo::Affine::scale(1.5).transform_rect_bbox(full),
+        );
+        assert!((visible.width() / full.width() - visible_fraction).abs() < 0.06);
+        assert_eq!(harness.get_widget(form.connect).id(), id);
+        if visible.width() > 0.0 {
+            click(&mut harness, visible.center());
+            assert_eq!(harness.pop_action::<ButtonPress>().unwrap().1, id);
+        } else {
+            click(&mut harness, full.center());
+            while let Some((_, source)) = harness.pop_action::<ButtonPress>() {
+                assert_ne!(source, id);
+            }
+        }
+    }
+    harness.focus_on(form.remember);
+    harness.press_tab_key(false);
+    assert_eq!(harness.render_root().focused_widget(), Some(id));
+    harness.accessibility_click_on(form.connect);
+    harness.mouse_move((2.0, 2.0));
+    assert_eq!(harness.pop_action::<ButtonPress>().unwrap().1, id);
+}
+
+#[test]
+fn synthetic_preedit_is_excluded_from_value_and_focus_returns_to_shell() {
+    let form = Form::new();
+    let mut shell = Shell::new();
+    let mut harness = TestHarness::create_with(
+        default_property_set(),
+        shell.build(&form),
+        TestHarnessParams::default()
+            .with_size((1080, 650))
+            .with_scale(1.5),
+    );
+    shell.set_mode(harness.render_root(), true);
+    harness.focus_on(form.text);
+    harness.keyboard_type_chars("seed");
+    let caret = harness.ime_rect();
+    assert!(caret.1.height > 0.0);
+    harness.edit_widget(shell.canvas, |mut canvas| {
+        Canvas::set_camera(&mut canvas, 1.25, Vec2::new(14.0, 5.0));
+    });
+    let moved_caret = harness.ime_rect();
+    assert!(moved_caret.0.x > caret.0.x);
+    assert!(moved_caret.1.height > caret.1.height);
+
+    harness.process_text_event(TextEvent::Ime(Ime::Preedit("に".to_owned(), Some((3, 3)))));
+    assert_eq!(form.username(harness.render_root()), "seed");
+    harness.process_text_event(TextEvent::Ime(Ime::Preedit(String::new(), None)));
+    assert_eq!(form.username(harness.render_root()), "seed");
+    harness.process_text_event(TextEvent::Ime(Ime::Preedit("か".to_owned(), Some((3, 3)))));
+    let text_id = harness.get_widget(form.text).id();
+    shell.set_mode(harness.render_root(), false);
+    assert_ne!(harness.render_root().focused_widget(), Some(text_id));
+    assert_eq!(form.username(harness.render_root()), "seed");
+}

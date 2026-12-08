@@ -24,4 +24,27 @@ Start with [AGENTS.md](AGENTS.md), the governing repository instructions. See [t
 
 ## Project status
 
-The repository contains planning documents and an isolated [M0-01 experiment](spikes/runtime-m0/README.md). The production runtime foundation, package API and release platform support remain open.
+The portable Rust core loads, validates and canonically serializes V1 `.tectui` documents. The checked-in [Connection Form](crates/tectui-core/tests/fixtures/connection-form.tectui) shows a responsive layout and its typed application contract. Build and run the headless tests from the repository root with Rust 1.94 or later.
+
+```sh
+cargo check --locked --workspace --all-targets
+cargo test --locked --workspace
+```
+
+A Rust caller can use `tectui_core::load(&bytes)` and read the validated model or its canonical bytes. The default editing feature adds validated document transactions, undo/redo, dirty-state tracking, and file sessions with guarded Save and create-only Save As. See the [V1 document specification](docs/specification/DOCUMENT.md), [editing API](docs/specification/EDITING.md), and [M1-02 results](docs/planning/M1-02-REPORT.md).
+
+Native feasibility work is isolated in the [M0 experiment](spikes/runtime-m0/README.md). Production runtime, Studio and release platform support remain future work.
+
+## Command-line tool
+
+Build the local `tectui` executable with Rust 1.94 or later.
+
+```sh
+cargo build --locked -p tectui-cli
+cargo run --locked -q -p tectui-cli -- --help
+cargo run --locked -q -p tectui-cli -- new demo.tectui
+cargo run --locked -q -p tectui-cli -- inspect demo.tectui --json
+cargo run --locked -q -p tectui-cli -- validate demo.tectui
+```
+
+The debug executable is `target/debug/tectui` on Linux and `target\debug\tectui.exe` on Windows. Creation requires an unused path. Inspection and validation leave source bytes untouched. Use the executable directly to test exit codes. [CLI syntax and JSON contract](docs/specification/CLI.md) · [M1-03 verification](docs/planning/M1-03-REPORT.md)

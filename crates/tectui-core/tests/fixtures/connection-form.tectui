@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "name": "Connection Form",
+  "interface": {
+    "properties": {
+      "remember": "bool",
+      "status": "string",
+      "username": "string"
+    },
+    "actions": {
+      "connect": {
+        "arguments": [
+          "string"
+        ]
+      }
+    }
+  },
+  "root": {
+    "id": "window",
+    "type": "Window",
+    "properties": {
+      "height": 320,
+      "title": "Connection Form",
+      "width": 480
+    },
+    "children": [
+      {
+        "id": "form",
+        "type": "Column",
+        "layout": {
+          "padding": 16,
+          "gap": 8,
+          "align": "stretch"
+        },
+        "children": [
+          {
+            "id": "prompt",
+            "type": "Label",
+            "properties": {
+              "text": "Username"
+            }
+          },
+          {
+            "id": "username_input",
+            "type": "TextInput",
+            "properties": {
+              "labelled_by": "prompt"
+            },
+            "bindings": {
+              "value": {
+                "property": "username",
+                "mode": "two_way"
+              }
+            }
+          },
+          {
+            "id": "controls",
+            "type": "Row",
+            "layout": {
+              "gap": 8,
+              "align": "center"
+            },
+            "children": [
+              {
+                "id": "remember_check",
+                "type": "Checkbox",
+                "layout": {
+                  "grow": 1
+                },
+                "properties": {
+                  "text": "Remember username"
+                },
+                "bindings": {
+                  "checked": {
+                    "property": "remember",
+                    "mode": "two_way"
+                  }
+                }
+              },
+              {
+                "id": "connect_button",
+                "type": "Button",
+                "properties": {
+                  "text": "Connect"
+                },
+                "events": {
+                  "clicked": {
+                    "action": "connect",
+                    "arguments": [
+                      {
+                        "property": "username"
+                      }
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "status_label",
+            "type": "Label",
+            "bindings": {
+              "text": {
+                "property": "status"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

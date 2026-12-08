@@ -1,0 +1,21 @@
+Windows x86_64-pc-windows-msvc locked release vs isolated candidate
+Release packages: 263
+Candidate packages: 263
+Only source changes (versions stayed fixed):
+
+InputObject                                                                     SideIndicator
+-----------                                                                     -------------
+accesskit_windows@0.35.3:                                                       =>
+masonry@0.5.0:                                                                  =>
+accesskit_windows@0.35.3: registry+https://github.com/rust-lang/crates.io-index <=
+masonry@0.5.0: registry+https://github.com/rust-lang/crates.io-index            <=
+
+
+Candidate local package declarations:
+
+name              version license           rust_version
+----              ------- -------           ------------
+accesskit_windows 0.35.3  MIT OR Apache-2.0 1.87
+masonry           0.5.0   Apache-2.0        1.100
+
+

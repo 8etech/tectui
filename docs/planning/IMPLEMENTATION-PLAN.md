@@ -2,7 +2,9 @@
 
 The first product slice is a Connection Form authored from an empty Studio document, saved and reopened, then run as a standalone Rust app. A user edits the username, toggles Remember, submits the latest committed input, and sees status change when a local worker completes. The CLI can inspect and modify the same source. Work beyond the experiment remains proposed. See the [governing requirements](../../AGENTS.md), [product fixture](../PRODUCT.md#reference-application), and [acceptance traceability](ACCEPTANCE-TRACEABILITY.md).
 
-[M0-01](M0-01-REPORT.md) executed with a **conditionally viable** recommendation. Native Windows hosting is demonstrated. Real OS composition, accessibility naming and clipped bounds, and cross-platform behavior remain open. M0-02 and later work await authorization.
+[M0-01](M0-01-REPORT.md) demonstrated native Windows hosting. [M0-02](M0-02-REPORT.md) provisionally prefers Masonry. [M0-03](M0-03-REPORT.md) proved live accessible naming and raw off-screen reads with temporary patches and reproduced missing descendant notifications. The [external verification suite](M0-EXTERNAL-VERIFICATION.md) demonstrates a notification correction in the isolated Windows graph. Production runtime work remains gated on supported accessibility fixes, genuine composition, native scaling, independent native platform verification and owner acceptance.
+
+[M1-01](M1-01-REPORT.md) delivered and verified the portable source, registry, diagnostics and canonical Connection Form. [M1-02](M1-02-REPORT.md) delivered document transactions, history and guarded saves. [M1-03](M1-03-REPORT.md) verified the local read-first CLI on NTFS and ext4 under WSL2. M1 meets its portable exit criteria. The runtime foundation gates still apply before M2.
 
 ## Proposed boundaries
 
@@ -32,7 +34,8 @@ The diagram shows data and service flow. In Cargo, the native runtime depends on
 | Work item | Prerequisites | Scope, likely paths and outputs | Completion and risk |
 | --- | --- | --- | --- |
 | **M0-01** Prove one runtime in two hosts | Authorization; native session, backend and toolchain | `spikes/runtime-m0/`, fixture and README. Build the Masonry experiment for standalone and in-canvas rendering and platform interaction. Keep it isolated. | Produce locked dependencies and F-01–12 observations under the [spike procedure](FEASIBILITY-PLAN.md). Highest risk is focus, IME and accessibility across the canvas boundary. |
-| **M0-02** Compare and decide | M0-01 evidence | `docs/adr/`, architecture/format notes and spike evidence. If needed, use the same fixture to isolate a shell interop or building-block alternative. Confirm toolchain/backend/license assumptions, package dependencies and the way the test harness will share runtime paths. | Show hard-gate status by backend/OS, rejected alternatives, known limitations and the selected route if approved. Obtain missing native evidence before treating a hard gate as passed. |
+| **M0-02** Compare and propose a decision | M0-01 and M0-01A evidence | [Report](M0-02-REPORT.md) and [proposed ADRs](../adr/README.md) compare the runtime candidates and record a reference graph, supported fixes, and remaining evidence. | Evaluation complete. Production selection remains open until the acceptance conditions in the report are met and the maintainer approves. |
+| **M0-03** Test remaining foundation gates | M0-02, portable M1, native desktop access | Isolated Masonry and AccessKit probes, native Windows regressions and portable procedures for remaining hosts. | Experiments complete. Foundation acceptance is blocked on a supported dependency configuration and remaining native evidence. [Blocker register](M0-03-REPORT.md#9-outstanding-blocker-register) |
 
 **Exit.** A reproducible feasibility result, dependency/hosting decision backed by evidence, and initial architecture and format notes. An unresolved hard gate yields a follow-up experiment and an open foundation decision.
 

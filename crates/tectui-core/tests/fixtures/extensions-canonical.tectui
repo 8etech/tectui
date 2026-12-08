@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "name": "Extension fixture",
+  "resources": {
+    "icon": {
+      "path": "assets/icon.png"
+    }
+  },
+  "root": {
+    "id": "w",
+    "type": "Window"
+  },
+  "extensions": {
+    "org.example": {
+      "data": {
+        "$serde_json::private::Number": {
+          "value": 0.12345678901234567890123456789
+        },
+        "a": 123456789012345678901234567890,
+        "z": [
+          3,
+          null,
+          true
+        ]
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # Rust application contract and bindings
 
-Status: proposed semantics, not a finalized API. See [AGENTS.md](../../AGENTS.md).
+M1-01 implements the source declarations, binding directions and action mapping checks. Execution semantics and the Rust application API remain proposals. [V1 document specification](DOCUMENT.md#bindings-and-mappings) · [AGENTS.md](../../AGENTS.md)
 
 ## Contract
 

@@ -1,0 +1,13 @@
+name='Username' (semantic label association)
+name='' help='Placeholder only' (placeholder only)
+case='Fully visible' offscreen=False provider_value=True bounds=340,373,30,30
+case='Partially clipped' offscreen=False provider_value=True bounds=410,373,40,30
+case='Fully clipped' offscreen=True provider_value=True bounds=460,373,30,30
+PASS ancestor-only clip update offscreen=False stable_id=42,4721810,4,0,8,0,0 bounds=460,373,30,30
+PASS ancestor-only clip update offscreen=True stable_id=42,4721810,4,0,8,0,0 bounds=460,373,30,30
+ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+ancestor_clip right=180
+ActionRequest { action: Focus, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+ActionRequest { action: Click, target_tree: TreeId(00000000-0000-0000-0000-000000000000), target_node: #8, data: None }
+ancestor_clip right=110

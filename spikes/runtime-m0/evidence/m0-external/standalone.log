@@ -1,0 +1,11 @@
+
+$ <run>\build\debug\tectui-runtime-m0.exe --mode standalone
+platform_backend=windows
+started TectUI M0 - Standalone
+adapter "NVIDIA GeForce RTX 4090" backend=Vulkan driver="NVIDIA"
+physical_resize 480x320
+physical_resize 480x320
+redraw 1 elapsed_ms=602 handler_us=3338
+geometry scale=1 viewport=None [("prompt", Rect { x0: 16.0, y0: 16.0, x1: 464.0, y1: 34.0 }), ("username_input", Rect { x0: 16.0, y0: 62.0, x1: 464.0, y1: 94.0 }), ("remember_check", Rect { x0: 16.0, y0: 128.0, x1: 347.0, y1: 148.0 }), ("connect_button", Rect { x0: 375.0, y0: 122.0, x1: 464.0, y1: 154.0 }), ("status_label", Rect { x0: 16.0, y0: 182.0, x1: 464.0, y1: 200.0 }), ("form", Rect { x0: 0.0, y0: 0.0, x1: 480.0, y1: 320.0 })]
+frame_state mode=standalone logical=480x320 physical=480x320 scale=1 zoom=1 pan=0,0 focus=None actions=0
+redraw 2 elapsed_ms=605 handler_us=1947

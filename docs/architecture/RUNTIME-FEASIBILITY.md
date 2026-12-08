@@ -1,6 +1,6 @@
 # Runtime foundation evaluation
 
-Status: no foundation selected. This is a test plan, not a claim about current upstream capabilities.
+The foundation decision remains open. [M0-02](../planning/M0-02-REPORT.md) provisionally prefers Masonry. [M0-03](../planning/M0-03-REPORT.md) verifies accessible-name changes and raw Windows clipping reads with isolated dependency overrides. Supported property-change propagation, genuine native IME, native DPI and independent native platforms remain outstanding.
 
 ## Candidates
 

@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "name": "Duplicate extension data",
+  "root": {"id":"w","type":"Window"},
+  "extensions": {
+    "org.example": {
+      "data": {
+        "a/b~": 1,
+        "a\u002fb~": 2
+      }
+    }
+  }
+}

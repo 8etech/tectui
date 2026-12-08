@@ -1,0 +1,6 @@
+"field","observation"
+"desktop_and_compositor","Native Windows interactive desktop"
+"input_method_and_version","Configured input profiles en-US 0409:00000409. No composing method available."
+"actual_scale_and_monitors","Both fixture modes measured 96 DPI (100%) in the automated native procedure."
+"graphics_backend_and_driver","NVIDIA GeForce RTX 4090, Vulkan, NVIDIA driver as reported by the fixture."
+"accessibility_client_and_permissions","Windows PowerShell STA and UI Automation client. No extra permission change."
